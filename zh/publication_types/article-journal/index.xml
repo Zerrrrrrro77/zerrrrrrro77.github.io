@@ -1,3 +1,10 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Article-Journal | 林俊杰</title><link>https://zerrrrrrro77.github.io/zh/publication_types/article-journal/</link><atom:link href="https://zerrrrrrro77.github.io/zh/publication_types/article-journal/index.xml" rel="self" type="application/rss+xml"/><description>Article-Journal</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-Hans</language><lastBuildDate>Fri, 10 Apr 2026 00:00:00 +0000</lastBuildDate><image><url>https://zerrrrrrro77.github.io/media/icon_hu_1c0e9cb08cfb822a.png</url><title>Article-Journal</title><link>https://zerrrrrrro77.github.io/zh/publication_types/article-journal/</link></image><item><title>An automated segmentation and biometry method for mouse axial OCT images based on Longitudinal Intensity Profile Analysis (LIPA) in mouse</title><link>https://zerrrrrrro77.github.io/zh/publications/mouse-axial-oct-biometry/</link><pubDate>Fri, 10 Apr 2026 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/publications/mouse-axial-oct-biometry/</guid><description>&lt;p&gt;本文用纵向强度剖面分析定位小鼠轴向 OCT 图像中的眼部结构边界，并实现相关生物参数的自动测量。我是这篇论文的第二作者。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_25a5be28ef5624a2.webp" srcset="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_25a5be28ef5624a2.webp 480w, https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_7ea4f8a4e6dce403.webp 800w, https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_fe728eed4be11e37.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1566" height="725" alt="示意曲线沿深度方向标出五个小鼠眼部组织界面。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;根据论文公开摘要绘制的方法示意图。LIPA 沿深度分析 OCT 信号强度，在限定的搜索范围内依次定位五个组织界面。&lt;/figcaption&gt;
+&lt;/figure&gt;
 &lt;p&gt;
 &lt;/p&gt;</description></item></channel></rss>

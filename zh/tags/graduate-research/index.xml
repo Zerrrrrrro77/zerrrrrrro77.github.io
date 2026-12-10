@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>硕士阶段 | 林俊杰</title><link>https://zerrrrrrro77.github.io/zh/tags/graduate-research/</link><atom:link href="https://zerrrrrrro77.github.io/zh/tags/graduate-research/index.xml" rel="self" type="application/rss+xml"/><description>硕士阶段</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-Hans</language><lastBuildDate>Sun, 01 Mar 2026 00:00:00 +0000</lastBuildDate><image><url>https://zerrrrrrro77.github.io/media/icon_hu_1c0e9cb08cfb822a.png</url><title>硕士阶段</title><link>https://zerrrrrrro77.github.io/zh/tags/graduate-research/</link></image><item><title>视网膜光凝手术智能教学系统</title><link>https://zerrrrrrro77.github.io/zh/projects/retinal-photocoagulation-teaching/</link><pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/projects/retinal-photocoagulation-teaching/</guid><description>&lt;p&gt;&lt;em&gt;2026 年 3 月至今&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;我研究怎样为光凝教学生成病灶图像。一项具体问题是，在改变病灶外观的同时，怎样保留学员判读时所依赖的周围血管与眼底解剖结构。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/featured.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/featured_hu_816d744a74d8db75.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/featured_hu_816d744a74d8db75.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/featured_hu_5b58144e332f2fc0.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/featured_hu_c9f46875cf6dcb16.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1595" height="710" alt="三步概念图把参考血管结构、目标病灶区域和教学病例联系起来。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;根据项目任务说明绘制的概念图。目标是在指定区域改变病灶，同时保留周围血管走向，为学员构造可比较的病例。&lt;/figcaption&gt;
+&lt;/figure&gt;
 &lt;p&gt;整个系统把眼底影像、解剖标注与治疗相关信息组织成教学病例。我目前主要参与其中的病灶图像生成工作。&lt;/p&gt;</description></item><item><title>从结构到功能的跨模态医学图像生成</title><link>https://zerrrrrrro77.github.io/zh/projects/structure-to-function-imaging/</link><pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/projects/structure-to-function-imaging/</guid><description>&lt;p&gt;&lt;em&gt;2025 年 9 月至 2026 年 2 月&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;我研究从结构影像中推断功能影像时，哪些信息能从输入中得到，哪些细节最难恢复。项目涵盖脑部 MRI 到 PET 的合成，也探索眼部 OCT 到 OCTA 的生成。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/featured.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/featured_hu_c190d27e9ffa3e38.webp" srcset="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/featured_hu_c190d27e9ffa3e38.webp 480w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/featured_hu_80e30caf64bf14ca.webp 800w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/featured_hu_a746e0d12d46e36a.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1338" height="906" alt="FA-Diff 流程图展示 MRI 到 PET 的扩散过程、跨频注意力和训练目标。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;项目论文图 2。流程图把 MRI 与 PET 之间的扩散桥、频率分支和训练目标放在一起。&lt;/figcaption&gt;
+&lt;/figure&gt;
 &lt;p&gt;在 MRI 到 PET 的工作中，我研究频率感知扩散模型，利用低频解剖结构引导高频细节重建。这项工作形成了我作为第一作者的 ICIMH 2026 论文。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;相关论文&lt;/strong&gt; ·
 &lt;/p&gt;</description></item></channel></rss>
