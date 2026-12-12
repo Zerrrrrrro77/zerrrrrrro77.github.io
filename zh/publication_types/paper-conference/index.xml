@@ -5,7 +5,32 @@
 width="1338" height="396" alt="两行 PET 影像以矢状、冠状和轴向切面对照参考图像及五种合成方法。" loading="lazy" decoding="async"&gt;
 &lt;/a&gt;
 &lt;figcaption&gt;论文图 3 比较了参考 PET 和五种方法的合成结果。两行分别展示认知正常对照和阿尔茨海默病病例。&lt;/figcaption&gt;
-&lt;/figure&gt;</description></item><item><title>Multi-Scale Retina Vessel Segmentation in OCTA with a Vascular Connectivity Module in the Convolutional Neural Network</title><link>https://zerrrrrrro77.github.io/zh/publications/retina-vessel-octa/</link><pubDate>Tue, 18 Apr 2023 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/publications/retina-vessel-octa/</guid><description>&lt;p&gt;本文研究如何在 OCT 血管成像分割中保留视网膜细小血管的连续性，在卷积网络中结合多尺度特征提取和血管连通性模块。我是这篇论文的第一作者。&lt;/p&gt;
+&lt;/figure&gt;
+&lt;h2 id="从频域差异出发"&gt;从频域差异出发&lt;/h2&gt;
+&lt;p&gt;论文首先比较 MRI、参考 PET 和合成 PET 在不同频段中的表现。经过多尺度高斯分解，可以分别观察整体结构和局部残差信息。这个分析把合成图像中细节过度平滑的问题，转化为不同频段的建模与重建问题。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_908577c52d9950fa.webp" srcset="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_908577c52d9950fa.webp 480w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_bc40c97f4ef3e746.webp 800w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_db0a2314f29d685.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1216" height="313" alt="不同高斯尺度下的低频和高频相似度曲线，以及影像残差图。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;论文图 1。曲线与残差图共同展示跨模态差异随频段和空间尺度的变化。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="fa-diff-的三个组成部分"&gt;FA-Diff 的三个组成部分&lt;/h2&gt;
+&lt;p&gt;模型以三维 Brownian Bridge Diffusion 为基础，在 MRI 和 PET 之间学习图像空间映射。频率信息同时进入网络、训练目标和采样过程。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;跨频注意力 CFAM&lt;/strong&gt; 分解低频与高频特征，用低频结构信息引导高频特征建模。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;高频强调损失 HFEL&lt;/strong&gt; 在频域中监督重建误差，增加模型对细节的关注。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;自频率引导采样 SFGS&lt;/strong&gt; 在推理时结合低频引导与高频对齐，逐步细化生成结果。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_c190d27e9ffa3e38.webp" srcset="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_c190d27e9ffa3e38.webp 480w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_80e30caf64bf14ca.webp 800w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_a746e0d12d46e36a.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1338" height="906" alt="MRI 到 PET 的扩散桥，连接跨频注意力、高频损失和自频率引导采样。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;论文图 2。训练与推理两个阶段共同构成 FA-Diff 的完整流程。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="实验如何评价生成质量"&gt;实验如何评价生成质量&lt;/h2&gt;
+&lt;p&gt;论文在 ADNI 数据上与 ResDM、PASTA、IL-CLDM 和 CoCoLIT 比较。评价覆盖空间域和高低频图像的 NMAE、PSNR、SSIM，也检查皮层及海马区域的误差、影像相关指标和下游 AD 分类表现。消融实验分别考察三个组件及其组合，分析细节恢复与整体结构保持之间的权衡。&lt;/p&gt;</description></item><item><title>Multi-Scale Retina Vessel Segmentation in OCTA with a Vascular Connectivity Module in the Convolutional Neural Network</title><link>https://zerrrrrrro77.github.io/zh/publications/retina-vessel-octa/</link><pubDate>Tue, 18 Apr 2023 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/publications/retina-vessel-octa/</guid><description>&lt;p&gt;本文研究如何在 OCT 血管成像分割中保留视网膜细小血管的连续性，在卷积网络中结合多尺度特征提取和血管连通性模块。我是这篇论文的第一作者。&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
 &lt;a href="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured_hu_2775758f9007371d.webp" srcset="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured_hu_2775758f9007371d.webp 480w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured_hu_606cb632fb3cad9c.webp 800w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured_hu_c3d34cae6d418545.webp 1200w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured_hu_2f969dcc50d765c0.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
@@ -13,5 +38,25 @@ width="1963" height="711" alt="两幅 OCTA 图像旁列出人工标注、U-Net �
 &lt;/a&gt;
 &lt;figcaption&gt;ISBI 2023 团队海报图 3。把人工标注、U-Net 和本文方法并排，可以在放大框中比较细血管是否连贯。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="多尺度与连通性"&gt;多尺度与连通性&lt;/h2&gt;
+&lt;p&gt;OCTA 中的粗血管和毛细血管在宽度、长度与局部对比度上差异明显。分割结果需要覆盖血管区域，也需要保留分叉及末端的连接关系。本文以 U-Net 为基础，在编码阶段引入多尺度学习模块，用不同感受野提取血管特征，再通过 BAM 注意力模块融合这些信息。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_711b52f7e29304b0.webp" srcset="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_711b52f7e29304b0.webp 480w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_795539d2b01c8f5c.webp 800w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_7795f13fcb98379e.webp 1200w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_b21eed075f934c87.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="2108" height="893" alt="U-Net 编解码网络及多尺度、血管连通性模块的展开结构。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;ISBI 2023 海报图 2。主干网络旁展开了多尺度特征融合与血管连通性模块。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;血管连通性模块借鉴形态学膨胀与腐蚀的思路，为相邻像素之间的血管连接提供约束。这使模型能够同时考虑局部区域的预测和血管网络的整体形态。&lt;/p&gt;
+&lt;h2 id="怎样检查分割结果"&gt;怎样检查分割结果&lt;/h2&gt;
+&lt;p&gt;我们将预测图与人工标注逐项对照，在局部放大图中观察细血管的断裂、遗漏和连接情况，并通过模型比较与消融实验检查各模块的作用。除了像素层面的分割指标，海报还给出了连通分量数量的分布，用于观察预测血管网络被分成多少个独立部分。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity_hu_6cac9d60987ad4b7.webp" srcset="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity_hu_6cac9d60987ad4b7.webp 480w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity_hu_632dd06519c49a23.webp 800w" sizes="(max-width: 800px) 90vw, 800px"
+width="1098" height="694" alt="不同分割模型的血管连通分量数量箱线图。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;ISBI 2023 海报图 4。箱线图呈现不同模型的连通分量分布，需结合人工标注和分割图共同解读。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;这项工作发表于 IEEE ISBI 2023，也是我本科阶段围绕 OCTA 血管结构开展研究的重要成果。&lt;/p&gt;
 &lt;p&gt;
 &lt;/p&gt;</description></item></channel></rss>

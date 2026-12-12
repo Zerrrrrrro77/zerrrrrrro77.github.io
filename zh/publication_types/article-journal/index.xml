@@ -6,5 +6,16 @@ width="1566" height="725" alt="示意曲线沿深度方向标出五个小鼠眼�
 &lt;/a&gt;
 &lt;figcaption&gt;根据论文公开摘要绘制的方法示意图。LIPA 沿深度分析 OCT 信号强度，在限定的搜索范围内依次定位五个组织界面。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="自动测量流程"&gt;自动测量流程&lt;/h2&gt;
+&lt;p&gt;LIPA 根据解剖先验定位感兴趣区域，构建纵向强度剖面，在动态搜索窗口中依次寻找五个界面，再结合各组织折射率计算轴向长度。下图依据公开摘要梳理这一流程。&lt;/p&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[小鼠轴向 OCT] --&gt; B[定位感兴趣区域]
+B --&gt; C[构建纵向强度剖面]
+C --&gt; D[约束窗口内依次定位五个界面]
+D --&gt; E[结合组织折射率计算长度]
+E --&gt; F[与人工测量比较]
+&lt;/div&gt;
+&lt;h2 id="验证方式"&gt;验证方式&lt;/h2&gt;
+&lt;p&gt;研究使用两套独立扫频 OCT 系统的数据，与人工测量比较，通过 Pearson 相关、组内相关系数及 Bland–Altman 分析检查一致性。上述配图为依据摘要整理的方法示意。&lt;/p&gt;
 &lt;p&gt;
 &lt;/p&gt;</description></item></channel></rss>

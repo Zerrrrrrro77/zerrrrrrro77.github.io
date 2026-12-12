@@ -5,7 +5,32 @@
 width="1338" height="396" alt="两行 PET 影像以矢状、冠状和轴向切面对照参考图像及五种合成方法。" loading="lazy" decoding="async"&gt;
 &lt;/a&gt;
 &lt;figcaption&gt;论文图 3 比较了参考 PET 和五种方法的合成结果。两行分别展示认知正常对照和阿尔茨海默病病例。&lt;/figcaption&gt;
-&lt;/figure&gt;</description></item><item><title>An automated segmentation and biometry method for mouse axial OCT images based on Longitudinal Intensity Profile Analysis (LIPA) in mouse</title><link>https://zerrrrrrro77.github.io/zh/publications/mouse-axial-oct-biometry/</link><pubDate>Fri, 10 Apr 2026 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/publications/mouse-axial-oct-biometry/</guid><description>&lt;p&gt;本文用纵向强度剖面分析定位小鼠轴向 OCT 图像中的眼部结构边界，并实现相关生物参数的自动测量。我是这篇论文的第二作者。&lt;/p&gt;
+&lt;/figure&gt;
+&lt;h2 id="从频域差异出发"&gt;从频域差异出发&lt;/h2&gt;
+&lt;p&gt;论文首先比较 MRI、参考 PET 和合成 PET 在不同频段中的表现。经过多尺度高斯分解，可以分别观察整体结构和局部残差信息。这个分析把合成图像中细节过度平滑的问题，转化为不同频段的建模与重建问题。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_908577c52d9950fa.webp" srcset="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_908577c52d9950fa.webp 480w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_bc40c97f4ef3e746.webp 800w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_db0a2314f29d685.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1216" height="313" alt="不同高斯尺度下的低频和高频相似度曲线，以及影像残差图。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;论文图 1。曲线与残差图共同展示跨模态差异随频段和空间尺度的变化。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="fa-diff-的三个组成部分"&gt;FA-Diff 的三个组成部分&lt;/h2&gt;
+&lt;p&gt;模型以三维 Brownian Bridge Diffusion 为基础，在 MRI 和 PET 之间学习图像空间映射。频率信息同时进入网络、训练目标和采样过程。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;跨频注意力 CFAM&lt;/strong&gt; 分解低频与高频特征，用低频结构信息引导高频特征建模。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;高频强调损失 HFEL&lt;/strong&gt; 在频域中监督重建误差，增加模型对细节的关注。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;自频率引导采样 SFGS&lt;/strong&gt; 在推理时结合低频引导与高频对齐，逐步细化生成结果。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_c190d27e9ffa3e38.webp" srcset="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_c190d27e9ffa3e38.webp 480w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_80e30caf64bf14ca.webp 800w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_a746e0d12d46e36a.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1338" height="906" alt="MRI 到 PET 的扩散桥，连接跨频注意力、高频损失和自频率引导采样。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;论文图 2。训练与推理两个阶段共同构成 FA-Diff 的完整流程。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="实验如何评价生成质量"&gt;实验如何评价生成质量&lt;/h2&gt;
+&lt;p&gt;论文在 ADNI 数据上与 ResDM、PASTA、IL-CLDM 和 CoCoLIT 比较。评价覆盖空间域和高低频图像的 NMAE、PSNR、SSIM，也检查皮层及海马区域的误差、影像相关指标和下游 AD 分类表现。消融实验分别考察三个组件及其组合，分析细节恢复与整体结构保持之间的权衡。&lt;/p&gt;</description></item><item><title>An automated segmentation and biometry method for mouse axial OCT images based on Longitudinal Intensity Profile Analysis (LIPA) in mouse</title><link>https://zerrrrrrro77.github.io/zh/publications/mouse-axial-oct-biometry/</link><pubDate>Fri, 10 Apr 2026 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/publications/mouse-axial-oct-biometry/</guid><description>&lt;p&gt;本文用纵向强度剖面分析定位小鼠轴向 OCT 图像中的眼部结构边界，并实现相关生物参数的自动测量。我是这篇论文的第二作者。&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
 &lt;a href="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_25a5be28ef5624a2.webp" srcset="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_25a5be28ef5624a2.webp 480w, https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_7ea4f8a4e6dce403.webp 800w, https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_fe728eed4be11e37.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
@@ -13,6 +38,17 @@ width="1566" height="725" alt="示意曲线沿深度方向标出五个小鼠眼�
 &lt;/a&gt;
 &lt;figcaption&gt;根据论文公开摘要绘制的方法示意图。LIPA 沿深度分析 OCT 信号强度，在限定的搜索范围内依次定位五个组织界面。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="自动测量流程"&gt;自动测量流程&lt;/h2&gt;
+&lt;p&gt;LIPA 根据解剖先验定位感兴趣区域，构建纵向强度剖面，在动态搜索窗口中依次寻找五个界面，再结合各组织折射率计算轴向长度。下图依据公开摘要梳理这一流程。&lt;/p&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[小鼠轴向 OCT] --&gt; B[定位感兴趣区域]
+B --&gt; C[构建纵向强度剖面]
+C --&gt; D[约束窗口内依次定位五个界面]
+D --&gt; E[结合组织折射率计算长度]
+E --&gt; F[与人工测量比较]
+&lt;/div&gt;
+&lt;h2 id="验证方式"&gt;验证方式&lt;/h2&gt;
+&lt;p&gt;研究使用两套独立扫频 OCT 系统的数据，与人工测量比较，通过 Pearson 相关、组内相关系数及 Bland–Altman 分析检查一致性。上述配图为依据摘要整理的方法示意。&lt;/p&gt;
 &lt;p&gt;
 &lt;/p&gt;</description></item><item><title>视网膜光凝手术智能教学系统</title><link>https://zerrrrrrro77.github.io/zh/projects/retinal-photocoagulation-teaching/</link><pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/projects/retinal-photocoagulation-teaching/</guid><description>&lt;p&gt;&lt;em&gt;2026 年 3 月至今&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;我研究怎样为光凝教学生成病灶图像。一项具体问题是，在改变病灶外观的同时，怎样保留学员判读时所依赖的周围血管与眼底解剖结构。&lt;/p&gt;
@@ -23,6 +59,36 @@ width="1595" height="710" alt="三步概念图把参考血管结构、目标病�
 &lt;/a&gt;
 &lt;figcaption&gt;根据项目任务说明绘制的概念图。目标是在指定区域改变病灶，同时保留周围血管走向，为学员构造可比较的病例。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="围绕同一眼底构造教学病例"&gt;围绕同一眼底构造教学病例&lt;/h2&gt;
+&lt;p&gt;任务以健康眼底彩照为起点，希望在保留视盘、黄斑区域及主干血管关系的同时，改变指定区域的病灶外观。图像、病灶位置与解剖结构之间需要保持可解释的对应关系，便于在教学病例中展示变化发生在哪里。&lt;/p&gt;
+&lt;p&gt;下面三张图来自项目任务说明，依次说明参考图像、病灶图像和病灶掩码之间的关系，属于任务定义中的示例。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_d39d08923f88a08f.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_d39d08923f88a08f.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_20cc9fbf2f26a058.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_f621b7ca46d3c0a1.webp 1200w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_b492e0046e2d8db8.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="1956" height="1934" alt="任务说明中作为输入参考的眼底彩照。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;任务说明示例，参考眼底图像。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_a6b6a287a22df269.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_a6b6a287a22df269.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_ab1c9b0c78aaf836.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_54124dd99ef7ea34.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1254" height="1254" alt="任务说明中展示目标病灶外观的眼底图像。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;任务说明示例，带有目标病灶的图像。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_5e3982efb00dbc89.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_5e3982efb00dbc89.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_28c2657fd630ae2f.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_af73d63e1daf20ca.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1254" height="1254" alt="任务说明中与病灶位置对应的二值掩码。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;任务说明示例，用于表达病灶位置的掩码。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;
+&lt;h2 id="我的研究内容"&gt;我的研究内容&lt;/h2&gt;
+&lt;p&gt;我主要研究病灶图像生成，关注解剖结构条件、目标区域与生成结果之间的约束关系。位置和分布涉及解剖结构，数量、大小及形态则涉及希望呈现的病灶表现。这些因素需要进入条件设计和结果检查，才能形成可以解释和比较的病例变化。&lt;/p&gt;
+&lt;h2 id="评价关注点"&gt;评价关注点&lt;/h2&gt;
+&lt;p&gt;任务说明将图像保真度、目标标签一致性、下游任务表现和专家评价列为评估方向。对教学应用而言，还需要关注目标区域外的结构是否稳定、病灶条件是否得到表达，以及不同病例之间的变化是否清楚。这些构成当前研究的目标与检查维度。&lt;/p&gt;
 &lt;p&gt;整个系统把眼底影像、解剖标注与治疗相关信息组织成教学病例。我目前主要参与其中的病灶图像生成工作。&lt;/p&gt;</description></item><item><title>从结构到功能的跨模态医学图像生成</title><link>https://zerrrrrrro77.github.io/zh/projects/structure-to-function-imaging/</link><pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/projects/structure-to-function-imaging/</guid><description>&lt;p&gt;&lt;em&gt;2025 年 9 月至 2026 年 2 月&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;我研究从结构影像中推断功能影像时，哪些信息能从输入中得到，哪些细节最难恢复。项目涵盖脑部 MRI 到 PET 的合成，也探索眼部 OCT 到 OCTA 的生成。&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -31,6 +97,26 @@ width="1595" height="710" alt="三步概念图把参考血管结构、目标病�
 width="1338" height="906" alt="FA-Diff 流程图展示 MRI 到 PET 的扩散过程、跨频注意力和训练目标。" loading="lazy" decoding="async"&gt;
 &lt;/a&gt;
 &lt;figcaption&gt;项目论文图 2。流程图把 MRI 与 PET 之间的扩散桥、频率分支和训练目标放在一起。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="两组跨模态任务"&gt;两组跨模态任务&lt;/h2&gt;
+&lt;p&gt;这个方向围绕脑部 MRI→PET 和眼部 OCT→OCTA 展开。前者连接解剖结构与功能影像，后者连接断层结构与微血管成像。我的关注点是输入中的结构线索怎样参与生成，以及生成过程如何处理细节和模态间差异。下面的实验图来自其中的 MRI→PET 工作。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_908577c52d9950fa.webp" srcset="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_908577c52d9950fa.webp 480w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_bc40c97f4ef3e746.webp 800w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_db0a2314f29d685.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1216" height="313" alt="MRI 与 PET 的低频、高频分解，以及不同尺度下的相似度和误差曲线。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;MRI→PET 论文图 1。频段分析用于检查跨模态差异和合成图像的平滑现象。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="把频率信息贯穿生成过程"&gt;把频率信息贯穿生成过程&lt;/h2&gt;
+&lt;p&gt;FA-Diff 从三维扩散桥出发，让跨频注意力参与特征提取，用高频强调损失监督重建，再通过自频率引导采样细化输出。三个部分分别作用于网络结构、训练和推理，围绕同一问题展开实验。&lt;/p&gt;
+&lt;h2 id="从图像到任务的评价"&gt;从图像到任务的评价&lt;/h2&gt;
+&lt;p&gt;我比较参考 PET 与生成 PET 在三个解剖切面上的局部差异，也考察空间域、高低频域和特定脑区的误差。下游分类实验进一步检查合成影像用于 AD 分类时的表现。这样可以同时看到图像重建和具体分析任务两个层面的结果。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_9c2952aab7a78bc2.webp" srcset="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_9c2952aab7a78bc2.webp 480w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_90725d5a381358a5.webp 800w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_7c2b1157a5d82c90.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1338" height="396" alt="认知正常与 AD 两个示例中，不同方法的 PET 合成结果。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;MRI→PET 论文图 3。所有 PET 图像采用同一显示窗口，便于比较边界和局部强度。&lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;p&gt;在 MRI 到 PET 的工作中，我研究频率感知扩散模型，利用低频解剖结构引导高频细节重建。这项工作形成了我作为第一作者的 ICIMH 2026 论文。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;相关论文&lt;/strong&gt; ·
@@ -43,6 +129,32 @@ width="2400" height="1447" alt="MRI 与 PET 的分支分别提取空间和频率
 &lt;/a&gt;
 &lt;figcaption&gt;我的本科毕业论文图 3。左边拆分 MRI 与 PET 的共有及特异特征，右边展示缺失模态条件下的蒸馏框架。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="怎样利用可得模态"&gt;怎样利用可得模态&lt;/h2&gt;
+&lt;p&gt;毕业设计提出 DDAD 解纠缠与蒸馏框架。训练时利用 MRI 与 PET 的互补信息，分别学习两种模态共有的表示和各自特有的表示，再将完整多模态信息迁移到可用的单模态分支。这里同时涉及跨模态表示学习和缺失模态条件下的知识迁移。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views_hu_86ba3d3fc90e53d.webp" srcset="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views_hu_86ba3d3fc90e53d.webp 480w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views_hu_b6f693d531c8bc48.webp 800w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views_hu_6a6ec8af414b1450.webp 1200w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views_hu_d55037ec25aa45ba.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="2400" height="1798" alt="MRI、PET 及其高低频图像并排展示。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;毕业论文图 5。空间图像与频率分解为分析两种模态的互补信息提供不同视角。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="特征解纠缠与插补"&gt;特征解纠缠与插补&lt;/h2&gt;
+&lt;p&gt;空间与频域感知模块联合建模局部结构、整体形态和不同频率成分。跨模态共有特征通过分布对齐进行约束，模态内特有信息则通过正交约束减少与共有特征的重叠。联合模态特征插补进一步结合全局映射和个体映射，为蒸馏阶段提供补充信息。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder_hu_9a6fceb11984eb32.webp" srcset="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder_hu_9a6fceb11984eb32.webp 480w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder_hu_1ece640344b6c60b.webp 800w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder_hu_279216b84fc33889.webp 1200w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder_hu_68b70b10d66b89cf.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="2123" height="2348" alt="空间和频域感知模块中的特征提取及融合连接。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;毕业论文图 4a。该模块把空间特征与频率特征组织到同一表示学习过程。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation_hu_9408664311a8c31e.webp" srcset="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation_hu_9408664311a8c31e.webp 480w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation_hu_ef27eb4e273c147.webp 800w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation_hu_842bd594a2c98aa8.webp 1200w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation_hu_4914c22afa8ede86.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="2182" height="2317" alt="联合模态特征插补模块的全局映射和个体映射分支。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;毕业论文图 4b。两类映射共同参与缺失模态特征的建模。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;这项毕业设计把我之前对医学影像细节的关注，延伸到信息不完整时的表示学习。论文围绕模态共享与特有信息、特征插补和蒸馏三个环节组织方法与实验。&lt;/p&gt;
 &lt;p&gt;我在空间域和频率域区分跨模态共有特征与模态特异特征，再通过知识蒸馏学习缺失模态条件下的表征。该论文获南方科技大学计算机科学与工程系优秀本科毕业论文。&lt;/p&gt;</description></item><item><title>多模态视网膜血管图像的自监督预训练</title><link>https://zerrrrrrro77.github.io/zh/projects/retinal-vessel-pretraining/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/projects/retinal-vessel-pretraining/</guid><description>&lt;p&gt;&lt;em&gt;2024 年 9 月至 2025 年 7 月&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;精细标注视网膜血管十分耗时，而不同成像方式下的血管外观又有差异。我参与研究怎样利用无标注的眼底彩照和 OCTA 图像学习共有的血管表征。&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -52,6 +164,35 @@ width="2400" height="1801" alt="两排图像将眼底彩照和 OCTA 分别转换
 &lt;/a&gt;
 &lt;figcaption&gt;项目报告图 4。我们从两种模态估计局部血管密度，用这个信号指导预训练时的掩码选择。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="让预训练关注血管结构"&gt;让预训练关注血管结构&lt;/h2&gt;
+&lt;p&gt;眼底彩照与 OCTA 的外观不同，但都包含稀疏而细长的血管结构。项目利用局部梯度和血管密度估计为图像块分配权重，再结合随机性选择掩码区域。重建任务因此更多涉及血管相关区域，同时保留部分上下文供模型推断。&lt;/p&gt;
+&lt;h2 id="重建与自蒸馏"&gt;重建与自蒸馏&lt;/h2&gt;
+&lt;p&gt;团队探索像素重建、结构信息重建和教师—学生表征对齐。自蒸馏分支让教师接收较干净的视图，学生接收经过模糊、噪声等增强的视图，并在对应图像块上对齐特征，以研究成像质量变化下的表征稳定性。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/teacher-student.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/teacher-student_hu_58ea5d7f2e2c0a78.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/teacher-student_hu_58ea5d7f2e2c0a78.webp 480w" sizes="(max-width: 800px) 90vw, 800px"
+width="701" height="551" alt="教师和学生处理不同增强视图，并通过掩码索引对齐局部特征。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;项目报告图 7。非对称视图与局部语义对齐构成自蒸馏分支。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="分模态观察实验"&gt;分模态观察实验&lt;/h2&gt;
+&lt;p&gt;实验分别在眼底彩照和 OCTA 数据上观察不同设计的效果。下面两张图记录结构掩码及双流设计相对基线的 Dice 变化，可以看到同一设计在不同数据集上的增益并不完全相同。报告还使用模糊、噪声条件下的预测图检查血管结构的稳定性。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/cfp-results.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/cfp-results_hu_ad21c36c5042cc8f.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/cfp-results_hu_ad21c36c5042cc8f.webp 480w" sizes="(max-width: 800px) 90vw, 800px"
+width="663" height="363" alt="眼底彩照数据集上不同设计相对基线的 Dice 增益。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;报告图 8，眼底彩照实验的增益比较。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/octa-results.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/octa-results_hu_d41bc14241b02d65.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/octa-results_hu_d41bc14241b02d65.webp 480w" sizes="(max-width: 800px) 90vw, 800px"
+width="629" height="347" alt="OCTA 数据集上不同设计相对基线的 Dice 增益。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;报告图 9，OCTA 实验的增益比较。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;
 &lt;p&gt;在这项校级大学生创新项目中，我们探索血管结构感知掩码与自蒸馏，使预训练过程更多关注细小血管及其走向。&lt;/p&gt;</description></item><item><title>融合时序眼动信息的糖尿病视网膜病变辅助诊断</title><link>https://zerrrrrrro77.github.io/zh/projects/gaze-guided-retinopathy/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/projects/gaze-guided-retinopathy/</guid><description>&lt;p&gt;&lt;em&gt;2024 年 9 月至 2025 年 2 月&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;眼底图像中的微动脉瘤很小，图像降采样容易丢失这些细节。在创新实践 III 中，我们研究医生读片时先看哪里、随后移向何处，并将这些眼动线索作为模型的先验信息。&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -61,6 +202,26 @@ width="1284" height="412" alt="眼底图像和注视热图按五个时间段排�
 &lt;/a&gt;
 &lt;figcaption&gt;创新实践 III 团队报告图 6。把一次读片划成五个等长时段后，可以看到医生何时把目光移向不同的眼底区域。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="把一次读片拆成时间序列"&gt;把一次读片拆成时间序列&lt;/h2&gt;
+&lt;p&gt;我们将一次读片过程分成五个等长时段，分别生成注视分布，并比较不同时段与模型注意力的关系。研究问题包括医生在什么阶段关注病灶、这些阶段的重要性是否相同，以及时序监督能否帮助模型关注局部异常。&lt;/p&gt;
+&lt;h2 id="用眼动信息引导模型"&gt;用眼动信息引导模型&lt;/h2&gt;
+&lt;p&gt;团队先比较图像分类骨干，再围绕 Swin Transformer 研究眼动引导。实验对照包括仅使用图像、加入静态注视信息、加入时序注视信息等设置，用来检查读片顺序所提供的额外信息。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/temporal-model.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/temporal-model_hu_eb9599b83e17929c.webp" srcset="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/temporal-model_hu_eb9599b83e17929c.webp 480w, https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/temporal-model_hu_931d0e645b48e978.webp 800w" sizes="(max-width: 800px) 90vw, 800px"
+width="1070" height="420" alt="眼底图像特征与多个时间段眼动监督相连接的分类框架。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;创新实践 III 报告中的时序眼动引导框架，对应图 8 的模型结构。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/guided-attention.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/guided-attention_hu_d2e29e4187d54747.webp" srcset="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/guided-attention_hu_d2e29e4187d54747.webp 480w, https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/guided-attention_hu_ca930b85bf5df39.webp 800w" sizes="(max-width: 800px) 90vw, 800px"
+width="951" height="397" alt="不同眼动引导方式下的眼底图像注意力可视化。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告图 9。对照图像监督、静态眼动和时序眼动条件下的注意力分布。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="从已有眼动到眼动预测"&gt;从已有眼动到眼动预测&lt;/h2&gt;
+&lt;p&gt;项目还探索由眼底图像预测时序注视图，以便研究缺少眼动记录时的处理方式。团队使用相关性、KL 散度、NSS 和相似度等指标评价预测，并按时间片分别检查结果。这使项目形成了注视数据分析、眼动引导分类和时序注视预测三个相互关联的部分。&lt;/p&gt;
 &lt;p&gt;项目获广东省「攀登计划」支持，并获「挑战杯」竞赛省级一等奖。&lt;/p&gt;</description></item><item><title>智能健身魔镜</title><link>https://zerrrrrrro77.github.io/zh/projects/fitness-magic-mirror/</link><pubDate>Mon, 01 Jul 2024 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/projects/fitness-magic-mirror/</guid><description>&lt;p&gt;&lt;em&gt;2024 年 7 月&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;我们把摄像头、端侧计算设备和网页连接成一面可以反馈动作的健身魔镜。在深蹲、平板支撑等练习中，系统提取身体关键点，再用关节角度规则识别姿态问题。&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -70,6 +231,26 @@ width="1719" height="945" alt="健身魔镜的黑色屏幕上列出平板支撑�
 &lt;/a&gt;
 &lt;figcaption&gt;NUS 暑期研讨会团队海报中的原型截图。练习者在镜面菜单上选择动作，也可以先打开动作演示。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="从传感器到镜面界面"&gt;从传感器到镜面界面&lt;/h2&gt;
+&lt;p&gt;原型由摄像头、心率传感器、Micro:bit、树莓派、扬声器和网页前端组成。不同部件通过串口、UART 和 HTTP 交换数据，分别承担采集、处理、传输和反馈任务。前端提供动作选择与演示入口，训练时显示摄像头画面、姿态信息和提示。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/hardware.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/hardware_hu_9f5ba512b03b6c2c.webp" srcset="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/hardware_hu_9f5ba512b03b6c2c.webp 480w" sizes="(max-width: 800px) 90vw, 800px"
+width="557" height="281" alt="健身魔镜的摄像头、传感器、Micro:bit、树莓派、网页和扬声器连接图。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队答辩图 4。连接图说明硬件部件及其通信方式。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="姿态判断与反馈"&gt;姿态判断与反馈&lt;/h2&gt;
+&lt;p&gt;团队使用 OpenPose 提取身体关键点，再依据关节角度和相对位置编写动作规则。以平板支撑为例，头部、肩部、髋部和脚踝的关系用于判断躯干与髋部姿态，并转化为文字与语音反馈。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback_hu_44f7a92106b69cd7.webp" srcset="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback_hu_44f7a92106b69cd7.webp 480w, https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback_hu_c90f3b08f2ca21d2.webp 800w, https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback_hu_2a8e89ffd668195e.webp 1200w, https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback_hu_b378a10ff92d74ac.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="1719" height="945" alt="健身魔镜训练界面中的动作画面、姿态骨架和反馈信息。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队海报中的训练界面。使用者在同一画面中查看动作及反馈。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="原型实现"&gt;原型实现&lt;/h2&gt;
+&lt;p&gt;软件部分使用 Vue 前端和 Flask 后端，结合 OpenCV 处理图像。摄像头采集、姿态识别与图像显示分线程组织。答辩记录中的显示刷新频率高于姿态识别频率，这也体现了端侧原型在画面流畅度和推理耗时之间的实现考虑。&lt;/p&gt;
 &lt;p&gt;使用者可以边训练边查看画面，并听到语音提示。这是我在新加坡国立大学计算机学院暑期研讨会参与完成的团队项目。&lt;/p&gt;</description></item><item><title>基于多模态眼科影像的多疾病辅助诊断</title><link>https://zerrrrrrro77.github.io/zh/projects/multimodal-ophthalmic-diagnosis/</link><pubDate>Fri, 01 Sep 2023 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/projects/multimodal-ophthalmic-diagnosis/</guid><description>&lt;p&gt;&lt;em&gt;2023 年 9 月至 2024 年 7 月&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;我们的团队结合 OCT 与 OCTA 图像，分析眼部结构和微血管特征，探索它们在眼科疾病及神经退行性疾病辅助评估中的作用。&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -79,6 +260,33 @@ width="796" height="419" alt="系统首页并排展示眼底彩照、OCTA 血管
 &lt;/a&gt;
 &lt;figcaption&gt;创新实践 II 团队报告图 19。这个原型把不同眼科成像方式放进同一工作界面。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="连接不同成像方式"&gt;连接不同成像方式&lt;/h2&gt;
+&lt;p&gt;团队研究包括缺失模态生成、多模态信息融合和结果展示。OCT 提供断层结构，OCTA 提供微血管信息，眼底彩照呈现另一种观察视角。项目尝试把这些信息组织到可共同分析的流程中，并通过原型界面展示输入与处理结果。&lt;/p&gt;
+&lt;h2 id="从-oct-提取血管相关线索"&gt;从 OCT 提取血管相关线索&lt;/h2&gt;
+&lt;p&gt;在 OCT→OCTA 的探索中，先利用断层图像和层结构提取血管相关特征，再压缩、组织这些信息，作为生成模型的条件。团队报告记录了从特征提取到 OCTA 生成的步骤，以及生成图像在血管分析中的实验表现。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/vessel-features.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/vessel-features_hu_481a53bc1c713b25.webp" srcset="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/vessel-features_hu_481a53bc1c713b25.webp 480w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/vessel-features_hu_4f6a3fdbbf3d7784.webp 800w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/vessel-features_hu_147fbb970f033269.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1590" height="514" alt="OCT 断层序列进入特征提取网络，形成血管相关特征。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;创新实践 II 报告图 3。该步骤从 OCT 中提取后续生成所需的信息。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/octa-generation.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/octa-generation_hu_7bdb03c85ab8a23.webp" srcset="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/octa-generation_hu_7bdb03c85ab8a23.webp 480w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/octa-generation_hu_5488950ff10eebb3.webp 800w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/octa-generation_hu_3cd870ca2de03381.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1215" height="620" alt="OCTA 重建及条件生成结果的并排示例。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告图 7。展示原图、重建和不同条件生成结果，便于检查微血管结构。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="多模态融合与原型"&gt;多模态融合与原型&lt;/h2&gt;
+&lt;p&gt;另一部分工作围绕三维 OCT 与眼底图像的联合表示展开，利用层次结构和跨模态关系组织特征。报告通过注意力可视化和分类实验观察融合后的信息，再将不同图像入口整合到前端原型。这里展示的是我参与的团队研究，方法与系统展示对应同一项目的不同环节。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion_hu_f9e82f6a8ffc68a7.webp" srcset="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion_hu_f9e82f6a8ffc68a7.webp 480w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion_hu_bdac22e23ae2f2c4.webp 800w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion_hu_cb8ddd2ab86c0f9f.webp 1200w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion_hu_1f4ad2c64e00b155.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="2400" height="1246" alt="三维 OCT 与眼底图像的特征分支和融合模块。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告图 15。融合框架展示了两类图像特征如何进入联合分析。&lt;/figcaption&gt;
+&lt;/figure&gt;
 &lt;p&gt;这项研究获国家级大学生创新项目支持，也使我的关注点从单一图像上的血管分割，扩展到不同成像方式之间可以互相补充的信息。&lt;/p&gt;</description></item><item><title>Multi-Scale Retina Vessel Segmentation in OCTA with a Vascular Connectivity Module in the Convolutional Neural Network</title><link>https://zerrrrrrro77.github.io/zh/publications/retina-vessel-octa/</link><pubDate>Tue, 18 Apr 2023 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/publications/retina-vessel-octa/</guid><description>&lt;p&gt;本文研究如何在 OCT 血管成像分割中保留视网膜细小血管的连续性，在卷积网络中结合多尺度特征提取和血管连通性模块。我是这篇论文的第一作者。&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
 &lt;a href="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured.webp" title="查看大图"&gt;
@@ -87,6 +295,26 @@ width="1963" height="711" alt="两幅 OCTA 图像旁列出人工标注、U-Net �
 &lt;/a&gt;
 &lt;figcaption&gt;ISBI 2023 团队海报图 3。把人工标注、U-Net 和本文方法并排，可以在放大框中比较细血管是否连贯。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="多尺度与连通性"&gt;多尺度与连通性&lt;/h2&gt;
+&lt;p&gt;OCTA 中的粗血管和毛细血管在宽度、长度与局部对比度上差异明显。分割结果需要覆盖血管区域，也需要保留分叉及末端的连接关系。本文以 U-Net 为基础，在编码阶段引入多尺度学习模块，用不同感受野提取血管特征，再通过 BAM 注意力模块融合这些信息。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_711b52f7e29304b0.webp" srcset="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_711b52f7e29304b0.webp 480w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_795539d2b01c8f5c.webp 800w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_7795f13fcb98379e.webp 1200w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_b21eed075f934c87.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="2108" height="893" alt="U-Net 编解码网络及多尺度、血管连通性模块的展开结构。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;ISBI 2023 海报图 2。主干网络旁展开了多尺度特征融合与血管连通性模块。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;血管连通性模块借鉴形态学膨胀与腐蚀的思路，为相邻像素之间的血管连接提供约束。这使模型能够同时考虑局部区域的预测和血管网络的整体形态。&lt;/p&gt;
+&lt;h2 id="怎样检查分割结果"&gt;怎样检查分割结果&lt;/h2&gt;
+&lt;p&gt;我们将预测图与人工标注逐项对照，在局部放大图中观察细血管的断裂、遗漏和连接情况，并通过模型比较与消融实验检查各模块的作用。除了像素层面的分割指标，海报还给出了连通分量数量的分布，用于观察预测血管网络被分成多少个独立部分。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity_hu_6cac9d60987ad4b7.webp" srcset="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity_hu_6cac9d60987ad4b7.webp 480w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity_hu_632dd06519c49a23.webp 800w" sizes="(max-width: 800px) 90vw, 800px"
+width="1098" height="694" alt="不同分割模型的血管连通分量数量箱线图。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;ISBI 2023 海报图 4。箱线图呈现不同模型的连通分量分布，需结合人工标注和分割图共同解读。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;这项工作发表于 IEEE ISBI 2023，也是我本科阶段围绕 OCTA 血管结构开展研究的重要成果。&lt;/p&gt;
 &lt;p&gt;
 &lt;/p&gt;</description></item><item><title>OCTA 视网膜血管分割</title><link>https://zerrrrrrro77.github.io/zh/projects/octa-vessel-segmentation/</link><pubDate>Thu, 01 Sep 2022 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/projects/octa-vessel-segmentation/</guid><description>&lt;p&gt;&lt;em&gt;2022 年 9 月至 2023 年 7 月&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;我从 OCT 血管成像中的视网膜血管分割开始本科科研。当血管细到只占几个像素时，模型容易把同一条血管预测成互不相连的片段。&lt;/p&gt;
@@ -97,6 +325,32 @@ width="2108" height="893" alt="改进的 U-Net 主干连接多尺度分支和血
 &lt;/a&gt;
 &lt;figcaption&gt;ISBI 2023 团队海报图 2。多尺度分支处理不同粗细的血管，连通性模块引入形状信息。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="从细血管断裂问题开始"&gt;从细血管断裂问题开始&lt;/h2&gt;
+&lt;p&gt;同一幅 OCTA 图像中同时存在主干血管、细小分支和低对比度毛细血管。研究初期，我们将 U-Net 的预测与人工标注并排查看，重点观察末端分支和相邻血管之间的断点。这些局部现象帮助我们明确了多尺度建模与连通性约束的切入点。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps_hu_c238f691af0550a0.webp" srcset="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps_hu_c238f691af0550a0.webp 480w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps_hu_3f3f5002fca2de4e.webp 800w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps_hu_685e9ac3c3eb946f.webp 1200w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps_hu_ba674a14227b7d02.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="1693" height="581" alt="原始 OCTA、人工标注和 U-Net 预测的局部放大对比。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队海报图 1。局部放大区域展示了基线模型在细小血管处的预测差异。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="模型与实验"&gt;模型与实验&lt;/h2&gt;
+&lt;p&gt;模型在 U-Net 编码阶段融合不同尺度的特征，并加入血管连通性模块。多尺度分支覆盖不同粗细的血管，注意力融合帮助保留局部细节，连通性模块则引入形状约束。实验通过基线比较、组件消融和局部图像检查来分析各部分的作用。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results_hu_2775758f9007371d.webp" srcset="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results_hu_2775758f9007371d.webp 480w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results_hu_606cb632fb3cad9c.webp 800w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results_hu_c3d34cae6d418545.webp 1200w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results_hu_2f969dcc50d765c0.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="1963" height="711" alt="两组 OCTA 图像中，人工标注与不同模型预测的血管连接对比。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队海报图 3。图中的放大区域用于检查细血管、分叉和局部连续性。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/connectivity.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/connectivity_hu_6cac9d60987ad4b7.webp" srcset="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/connectivity_hu_6cac9d60987ad4b7.webp 480w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/connectivity_hu_632dd06519c49a23.webp 800w" sizes="(max-width: 800px) 90vw, 800px"
+width="1098" height="694" alt="分割模型对应的血管连通分量统计。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队海报图 4。连通分量数量提供了观察血管网络碎片化程度的补充视角。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;这段研究覆盖了从问题观察、模块设计到分割结果分析的过程。以下论文页进一步整理了方法和实验展示。&lt;/p&gt;
 &lt;p&gt;我研究如何把多尺度特征与血管连通性信息引入卷积网络。相关成果形成了我的第一篇第一作者论文，发表于 IEEE ISBI 2023。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;相关论文&lt;/strong&gt; ·
 &lt;/p&gt;</description></item><item><title>经历</title><link>https://zerrrrrrro77.github.io/zh/experience/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/experience/</guid><description/></item></channel></rss>

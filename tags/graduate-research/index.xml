@@ -7,6 +7,36 @@ width="1595" height="710" alt="A schematic links a reference vessel pattern and 
 &lt;/a&gt;
 &lt;figcaption&gt;Concept diagram based on the project brief. The aim is to vary the lesion in a target region while preserving nearby vessels so that trainees can compare cases.&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="building-teaching-cases-around-the-same-eye"&gt;Building teaching cases around the same eye&lt;/h2&gt;
+&lt;p&gt;The task starts with a healthy fundus photograph and aims to change lesions in a target region while preserving relationships among the optic disc, macular region, and major vessels. Images, lesion locations, and anatomical structure need an interpretable correspondence so that a teaching case can show where a change occurs.&lt;/p&gt;
+&lt;p&gt;The three images below come from the project brief. They illustrate the relationship between a reference image, a lesion-bearing image, and a lesion mask as part of the task definition.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_d39d08923f88a08f.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_d39d08923f88a08f.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_20cc9fbf2f26a058.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_f621b7ca46d3c0a1.webp 1200w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_b492e0046e2d8db8.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="1956" height="1934" alt="Reference fundus photograph from the project brief." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Task-definition example of a reference image.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_a6b6a287a22df269.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_a6b6a287a22df269.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_ab1c9b0c78aaf836.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_54124dd99ef7ea34.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1254" height="1254" alt="Fundus image illustrating the target lesion appearance in the brief." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Task-definition example of a lesion-bearing image.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_5e3982efb00dbc89.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_5e3982efb00dbc89.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_28c2657fd630ae2f.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_af73d63e1daf20ca.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1254" height="1254" alt="Binary mask illustrating lesion locations in the brief." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Task-definition example of a lesion-location mask.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;
+&lt;h2 id="my-research-focus"&gt;My research focus&lt;/h2&gt;
+&lt;p&gt;I work on lesion-image generation, particularly the constraints linking anatomy, target regions, and output appearance. Anatomy conditions lesion location and distribution, while the requested phenotype involves lesion number, size, and shape. These factors inform both conditioning and inspection of the generated case.&lt;/p&gt;
+&lt;h2 id="evaluation-considerations"&gt;Evaluation considerations&lt;/h2&gt;
+&lt;p&gt;The brief identifies fidelity, label consistency, downstream performance, and expert assessment as evaluation directions. For teaching cases, relevant questions also include stability outside the edited region, expression of the requested condition, and clarity of the differences between cases. These are the objectives and inspection dimensions of the current work.&lt;/p&gt;
 &lt;p&gt;The project brings retinal images, anatomical annotations, and treatment information together as teaching cases. My current work focuses on the image-generation part of that system.&lt;/p&gt;</description></item><item><title>From Structural to Functional Medical Images</title><link>https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/</link><pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/</guid><description>&lt;p&gt;&lt;em&gt;Sep 2025 – Feb 2026&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;I studied what functional information can be inferred from a structural scan. The project included synthesizing PET from brain MRI and investigating OCT-to-OCT angiography generation.&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -15,6 +45,26 @@ width="1595" height="710" alt="A schematic links a reference vessel pattern and 
 width="1338" height="906" alt="FA-Diff workflow with the MRI-to-PET diffusion bridge, cross-frequency attention, and training objectives." loading="lazy" decoding="async"&gt;
 &lt;/a&gt;
 &lt;figcaption&gt;Figure 2 from the project manuscript. It shows how the diffusion bridge, frequency branches, and training objectives fit together.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="two-cross-modal-tasks"&gt;Two cross-modal tasks&lt;/h2&gt;
+&lt;p&gt;This direction covers brain MRI-to-PET synthesis and ocular OCT-to-OCTA generation. The first connects anatomical and functional imaging, while the second connects sectional structure with vascular imaging. I study how structural cues can guide generation and how the model handles local detail and modality differences. The experiments shown here come from the MRI-to-PET work.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_908577c52d9950fa.webp" srcset="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_908577c52d9950fa.webp 480w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_bc40c97f4ef3e746.webp 800w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_db0a2314f29d685.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1216" height="313" alt="Frequency decomposition of MRI and PET with similarity and error curves across scales." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 1 from the MRI-to-PET manuscript examines spectral differences and smoothing in synthesized images.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="frequency-information-throughout-generation"&gt;Frequency information throughout generation&lt;/h2&gt;
+&lt;p&gt;FA-Diff starts from a three-dimensional diffusion bridge. Cross-frequency attention supports feature extraction, a high-frequency emphasis loss supervises reconstruction, and self-frequency guidance refines the output during sampling. These components address the architecture, training objective, and inference procedure.&lt;/p&gt;
+&lt;h2 id="evaluating-images-and-downstream-tasks"&gt;Evaluating images and downstream tasks&lt;/h2&gt;
+&lt;p&gt;I compare generated and reference PET in three anatomical planes, examine errors in spatial and spectral domains, and consider specific brain regions. Downstream experiments assess AD classification using synthesized images, connecting reconstruction quality with a concrete analysis task.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_9c2952aab7a78bc2.webp" srcset="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_9c2952aab7a78bc2.webp 480w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_90725d5a381358a5.webp 800w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_7c2b1157a5d82c90.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1338" height="396" alt="PET synthesis comparisons for a cognitively normal subject and an AD case." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 3 uses the same display window for all PET images to support comparison of boundaries and local intensities.&lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;p&gt;For the MRI-to-PET study, I worked on a frequency-aware diffusion model. It uses low-frequency anatomical structure to guide how the model reconstructs finer image detail.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Related publication&lt;/strong&gt; ·

@@ -5,7 +5,32 @@
 width="1338" height="396" alt="Reference and synthesized PET slices grouped by method across two subjects and three anatomical views." loading="lazy" decoding="async"&gt;
 &lt;/a&gt;
 &lt;figcaption&gt;Figure 3 compares reference PET with five synthesis methods in sagittal, coronal, and axial views for a cognitively normal control and an Alzheimer’s disease case.&lt;/figcaption&gt;
-&lt;/figure&gt;</description></item><item><title>Multi-Scale Retina Vessel Segmentation in OCTA with a Vascular Connectivity Module in the Convolutional Neural Network</title><link>https://zerrrrrrro77.github.io/publications/retina-vessel-octa/</link><pubDate>Tue, 18 Apr 2023 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/publications/retina-vessel-octa/</guid><description>&lt;p&gt;This work investigates how to preserve the continuity of small retinal vessels during OCT angiography segmentation. It combines multi-scale feature extraction with a vascular connectivity module in a convolutional network. I am the first author on this paper.&lt;/p&gt;
+&lt;/figure&gt;
+&lt;h2 id="starting-with-frequency-dependent-differences"&gt;Starting with frequency-dependent differences&lt;/h2&gt;
+&lt;p&gt;The study compares MRI, reference PET, and synthesized PET across frequency bands. Multi-scale Gaussian decomposition separates coarse structure from local residual information. This analysis connects the over-smoothing of synthesized images to how different spectral components are represented and reconstructed.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_908577c52d9950fa.webp" srcset="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_908577c52d9950fa.webp 480w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_bc40c97f4ef3e746.webp 800w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/frequency-analysis_hu_db0a2314f29d685.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1216" height="313" alt="Low- and high-frequency similarity curves across Gaussian scales, alongside residual maps." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 1 examines cross-modal differences across frequency bands and spatial scales.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="three-components-of-fa-diff"&gt;Three components of FA-Diff&lt;/h2&gt;
+&lt;p&gt;The framework builds on a three-dimensional Brownian Bridge Diffusion Model to learn an image-space mapping between MRI and PET. Frequency information enters the architecture, training objective, and inference procedure.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Cross-Frequency Attention, CFAM&lt;/strong&gt;, separates spectral features and uses low-frequency structure to guide high-frequency modeling.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;High-Frequency Emphasis Loss, HFEL&lt;/strong&gt;, supervises reconstruction errors in the frequency domain.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Self-Frequency Guidance Sampling, SFGS&lt;/strong&gt;, combines low-frequency guidance with high-frequency alignment during iterative generation.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_c190d27e9ffa3e38.webp" srcset="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_c190d27e9ffa3e38.webp 480w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_80e30caf64bf14ca.webp 800w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/architecture_hu_a746e0d12d46e36a.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1338" height="906" alt="The MRI-to-PET diffusion bridge, frequency attention, training objectives, and guided sampling." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 2 brings together the training and inference stages of FA-Diff.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="evaluating-the-generated-images"&gt;Evaluating the generated images&lt;/h2&gt;
+&lt;p&gt;Experiments on ADNI compare FA-Diff with ResDM, PASTA, IL-CLDM, and CoCoLIT. Evaluation includes NMAE, PSNR, and SSIM in spatial and frequency domains, cortical and hippocampal errors, imaging correlations, and downstream AD classification. Component ablations examine how the architecture, objective, and sampling procedure balance anatomical consistency and local detail.&lt;/p&gt;</description></item><item><title>Multi-Scale Retina Vessel Segmentation in OCTA with a Vascular Connectivity Module in the Convolutional Neural Network</title><link>https://zerrrrrrro77.github.io/publications/retina-vessel-octa/</link><pubDate>Tue, 18 Apr 2023 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/publications/retina-vessel-octa/</guid><description>&lt;p&gt;This work investigates how to preserve the continuity of small retinal vessels during OCT angiography segmentation. It combines multi-scale feature extraction with a vascular connectivity module in a convolutional network. I am the first author on this paper.&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
 &lt;a href="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured.webp" title="View full-size figure"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured_hu_2775758f9007371d.webp" srcset="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured_hu_2775758f9007371d.webp 480w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured_hu_606cb632fb3cad9c.webp 800w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured_hu_c3d34cae6d418545.webp 1200w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/featured_hu_2f969dcc50d765c0.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
@@ -13,5 +38,25 @@ width="1963" height="711" alt="Two OCTA examples with reference masks and enlarg
 &lt;/a&gt;
 &lt;figcaption&gt;Figure 3 from our ISBI 2023 poster. The insets compare small-vessel continuity in the reference masks, U-Net predictions, and our predictions.&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="multi-scale-features-and-vascular-connectivity"&gt;Multi-scale features and vascular connectivity&lt;/h2&gt;
+&lt;p&gt;Large vessels and capillaries vary substantially in width, length, and local contrast in OCTA. A segmentation needs to capture their extent while preserving junctions and terminal branches. Starting from U-Net, we introduce multi-scale learning at the encoder stages. Features from different receptive fields are combined with a bottleneck attention module, BAM.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_711b52f7e29304b0.webp" srcset="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_711b52f7e29304b0.webp 480w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_795539d2b01c8f5c.webp 800w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_7795f13fcb98379e.webp 1200w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/architecture_hu_b21eed075f934c87.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="2108" height="893" alt="U-Net architecture with expanded multi-scale and vascular connectivity modules." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 2 from our ISBI 2023 poster shows the backbone and the two added modules.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;The vascular connectivity module draws on morphological dilation and erosion to constrain connections between adjacent vessel pixels. It brings vascular shape into the model alongside local pixel predictions.&lt;/p&gt;
+&lt;h2 id="examining-the-predictions"&gt;Examining the predictions&lt;/h2&gt;
+&lt;p&gt;We compare predictions with manual reference masks, using enlarged regions to inspect missing branches and broken connections. Model comparisons and ablations examine the contributions of the individual modules. The poster also reports connected-component counts, describing how many separate pieces remain in the predicted vessel network.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity_hu_6cac9d60987ad4b7.webp" srcset="https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity_hu_6cac9d60987ad4b7.webp 480w, https://zerrrrrrro77.github.io/publications/retina-vessel-octa/connectivity_hu_632dd06519c49a23.webp 800w" sizes="(max-width: 800px) 90vw, 800px"
+width="1098" height="694" alt="Box plots compare connected-component counts across segmentation models." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 4 from our ISBI 2023 poster. Connected-component distributions complement the reference masks and pixel-level evaluation.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;Published at IEEE ISBI 2023, this paper was a central outcome of my undergraduate work on OCTA vessel structure.&lt;/p&gt;
 &lt;p&gt;
 &lt;/p&gt;</description></item></channel></rss>

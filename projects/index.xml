@@ -7,6 +7,36 @@ width="1595" height="710" alt="A schematic links a reference vessel pattern and 
 &lt;/a&gt;
 &lt;figcaption&gt;Concept diagram based on the project brief. The aim is to vary the lesion in a target region while preserving nearby vessels so that trainees can compare cases.&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="building-teaching-cases-around-the-same-eye"&gt;Building teaching cases around the same eye&lt;/h2&gt;
+&lt;p&gt;The task starts with a healthy fundus photograph and aims to change lesions in a target region while preserving relationships among the optic disc, macular region, and major vessels. Images, lesion locations, and anatomical structure need an interpretable correspondence so that a teaching case can show where a change occurs.&lt;/p&gt;
+&lt;p&gt;The three images below come from the project brief. They illustrate the relationship between a reference image, a lesion-bearing image, and a lesion mask as part of the task definition.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_d39d08923f88a08f.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_d39d08923f88a08f.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_20cc9fbf2f26a058.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_f621b7ca46d3c0a1.webp 1200w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_b492e0046e2d8db8.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="1956" height="1934" alt="Reference fundus photograph from the project brief." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Task-definition example of a reference image.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_a6b6a287a22df269.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_a6b6a287a22df269.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_ab1c9b0c78aaf836.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_54124dd99ef7ea34.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1254" height="1254" alt="Fundus image illustrating the target lesion appearance in the brief." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Task-definition example of a lesion-bearing image.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_5e3982efb00dbc89.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_5e3982efb00dbc89.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_28c2657fd630ae2f.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_af73d63e1daf20ca.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1254" height="1254" alt="Binary mask illustrating lesion locations in the brief." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Task-definition example of a lesion-location mask.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;
+&lt;h2 id="my-research-focus"&gt;My research focus&lt;/h2&gt;
+&lt;p&gt;I work on lesion-image generation, particularly the constraints linking anatomy, target regions, and output appearance. Anatomy conditions lesion location and distribution, while the requested phenotype involves lesion number, size, and shape. These factors inform both conditioning and inspection of the generated case.&lt;/p&gt;
+&lt;h2 id="evaluation-considerations"&gt;Evaluation considerations&lt;/h2&gt;
+&lt;p&gt;The brief identifies fidelity, label consistency, downstream performance, and expert assessment as evaluation directions. For teaching cases, relevant questions also include stability outside the edited region, expression of the requested condition, and clarity of the differences between cases. These are the objectives and inspection dimensions of the current work.&lt;/p&gt;
 &lt;p&gt;The project brings retinal images, anatomical annotations, and treatment information together as teaching cases. My current work focuses on the image-generation part of that system.&lt;/p&gt;</description></item><item><title>From Structural to Functional Medical Images</title><link>https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/</link><pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/</guid><description>&lt;p&gt;&lt;em&gt;Sep 2025 – Feb 2026&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;I studied what functional information can be inferred from a structural scan. The project included synthesizing PET from brain MRI and investigating OCT-to-OCT angiography generation.&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -15,6 +45,26 @@ width="1595" height="710" alt="A schematic links a reference vessel pattern and 
 width="1338" height="906" alt="FA-Diff workflow with the MRI-to-PET diffusion bridge, cross-frequency attention, and training objectives." loading="lazy" decoding="async"&gt;
 &lt;/a&gt;
 &lt;figcaption&gt;Figure 2 from the project manuscript. It shows how the diffusion bridge, frequency branches, and training objectives fit together.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="two-cross-modal-tasks"&gt;Two cross-modal tasks&lt;/h2&gt;
+&lt;p&gt;This direction covers brain MRI-to-PET synthesis and ocular OCT-to-OCTA generation. The first connects anatomical and functional imaging, while the second connects sectional structure with vascular imaging. I study how structural cues can guide generation and how the model handles local detail and modality differences. The experiments shown here come from the MRI-to-PET work.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_908577c52d9950fa.webp" srcset="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_908577c52d9950fa.webp 480w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_bc40c97f4ef3e746.webp 800w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_db0a2314f29d685.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1216" height="313" alt="Frequency decomposition of MRI and PET with similarity and error curves across scales." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 1 from the MRI-to-PET manuscript examines spectral differences and smoothing in synthesized images.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="frequency-information-throughout-generation"&gt;Frequency information throughout generation&lt;/h2&gt;
+&lt;p&gt;FA-Diff starts from a three-dimensional diffusion bridge. Cross-frequency attention supports feature extraction, a high-frequency emphasis loss supervises reconstruction, and self-frequency guidance refines the output during sampling. These components address the architecture, training objective, and inference procedure.&lt;/p&gt;
+&lt;h2 id="evaluating-images-and-downstream-tasks"&gt;Evaluating images and downstream tasks&lt;/h2&gt;
+&lt;p&gt;I compare generated and reference PET in three anatomical planes, examine errors in spatial and spectral domains, and consider specific brain regions. Downstream experiments assess AD classification using synthesized images, connecting reconstruction quality with a concrete analysis task.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_9c2952aab7a78bc2.webp" srcset="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_9c2952aab7a78bc2.webp 480w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_90725d5a381358a5.webp 800w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_7c2b1157a5d82c90.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1338" height="396" alt="PET synthesis comparisons for a cognitively normal subject and an AD case." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 3 uses the same display window for all PET images to support comparison of boundaries and local intensities.&lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;p&gt;For the MRI-to-PET study, I worked on a frequency-aware diffusion model. It uses low-frequency anatomical structure to guide how the model reconstructs finer image detail.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Related publication&lt;/strong&gt; ·
@@ -27,6 +77,32 @@ width="2400" height="1447" alt="Parallel MRI and PET branches feed a disentangle
 &lt;/a&gt;
 &lt;figcaption&gt;Figure 3 from my undergraduate thesis. The two branches separate shared and modality-specific features before distillation for incomplete inputs.&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="learning-from-the-available-modalities"&gt;Learning from the available modalities&lt;/h2&gt;
+&lt;p&gt;My thesis proposes DDAD, a decoupling and distillation framework. During training, MRI and PET provide complementary information for learning shared and modality-specific representations. Knowledge from complete multimodal inputs is then transferred to an available single-modality branch.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views_hu_86ba3d3fc90e53d.webp" srcset="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views_hu_86ba3d3fc90e53d.webp 480w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views_hu_b6f693d531c8bc48.webp 800w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views_hu_6a6ec8af414b1450.webp 1200w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/frequency-views_hu_d55037ec25aa45ba.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="2400" height="1798" alt="MRI and PET alongside their low- and high-frequency representations." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 5 from my thesis gives spatial and spectral views of the complementary information.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="disentanglement-and-feature-imputation"&gt;Disentanglement and feature imputation&lt;/h2&gt;
+&lt;p&gt;The spatial and frequency domain-aware module models local structure, global shape, and different spectral components. Distribution alignment constrains shared features, while orthogonality constraints reduce overlap with modality-specific features. Unified modality feature imputation combines global and individual mappings to provide additional information for distillation.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder_hu_9a6fceb11984eb32.webp" srcset="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder_hu_9a6fceb11984eb32.webp 480w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder_hu_1ece640344b6c60b.webp 800w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder_hu_279216b84fc33889.webp 1200w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/feature-encoder_hu_68b70b10d66b89cf.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="2123" height="2348" alt="Feature extraction and fusion inside the spatial and frequency domain-aware module." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 4a combines spatial and frequency features in the representation-learning process.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation_hu_9408664311a8c31e.webp" srcset="https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation_hu_9408664311a8c31e.webp 480w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation_hu_ef27eb4e273c147.webp 800w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation_hu_842bd594a2c98aa8.webp 1200w, https://zerrrrrrro77.github.io/projects/alzheimer-incomplete-imaging/modality-imputation_hu_4914c22afa8ede86.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="2182" height="2317" alt="Global and individual mappings in the modality feature-imputation module." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 4b shows the two mappings used to model features of the missing modality.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;The thesis extends my work on imaging detail to representation learning with incomplete information. Its method and experiments are organized around shared and specific features, feature imputation, and knowledge distillation.&lt;/p&gt;
 &lt;p&gt;I developed a framework that separates shared and modality-specific features in the spatial and frequency domains, then uses distillation to learn from incomplete inputs. The thesis received the outstanding undergraduate thesis award from SUSTech’s Department of Computer Science and Engineering.&lt;/p&gt;</description></item><item><title>Eye Movements in Diabetic Retinopathy Screening</title><link>https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/</guid><description>&lt;p&gt;&lt;em&gt;Sep 2024 – Feb 2025&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Small lesions such as microaneurysms can disappear when a fundus image is downsampled. In Innovation Practice III, our team studied how the order and location of a doctor’s fixations during image reading could guide a diagnostic model.&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -36,6 +112,26 @@ width="1284" height="412" alt="Fundus overlays and corresponding gaze maps show 
 &lt;/a&gt;
 &lt;figcaption&gt;Figure 6 from our project report. Dividing a reading session into five equal intervals shows when the clinician’s gaze shifted across the fundus.&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="treating-a-reading-session-as-a-sequence"&gt;Treating a reading session as a sequence&lt;/h2&gt;
+&lt;p&gt;We divide each reading session into five equal intervals, construct a gaze map for each interval, and examine its relationship with model attention. The questions include when clinicians focus on lesions, whether different intervals matter equally, and how temporal supervision influences local attention.&lt;/p&gt;
+&lt;h2 id="guiding-the-model-with-gaze"&gt;Guiding the model with gaze&lt;/h2&gt;
+&lt;p&gt;After comparing image-classification backbones, the team investigates gaze guidance with Swin Transformer. The experiments compare image-only supervision, static gaze information, and temporal gaze information to study the additional value of reading order.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/temporal-model.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/temporal-model_hu_eb9599b83e17929c.webp" srcset="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/temporal-model_hu_eb9599b83e17929c.webp 480w, https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/temporal-model_hu_931d0e645b48e978.webp 800w" sizes="(max-width: 800px) 90vw, 800px"
+width="1070" height="420" alt="A classification framework combines image features with supervision from multiple gaze intervals." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;The temporal gaze-guided architecture in Figure 8 of our project report.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/guided-attention.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/guided-attention_hu_d2e29e4187d54747.webp" srcset="https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/guided-attention_hu_d2e29e4187d54747.webp 480w, https://zerrrrrrro77.github.io/projects/gaze-guided-retinopathy/guided-attention_hu_ca930b85bf5df39.webp 800w" sizes="(max-width: 800px) 90vw, 800px"
+width="951" height="397" alt="Fundus attention maps under different gaze-guidance settings." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 9 compares attention with image-only, static-gaze, and temporal-gaze supervision.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="predicting-gaze-when-recordings-are-unavailable"&gt;Predicting gaze when recordings are unavailable&lt;/h2&gt;
+&lt;p&gt;The project also explores prediction of sequential gaze maps from fundus images. Correlation, KL divergence, NSS, and similarity are evaluated both across the sequence and for individual intervals. The work therefore connects gaze-data analysis, gaze-guided classification, and temporal gaze prediction.&lt;/p&gt;
 &lt;p&gt;The project received support from the Guangdong Climbing Program and won a provincial first prize in the Challenge Cup competition.&lt;/p&gt;</description></item><item><title>Self-Supervised Pretraining for Multimodal Retinal Vessels</title><link>https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/</guid><description>&lt;p&gt;&lt;em&gt;Sep 2024 – Jul 2025&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Vessel annotations are expensive, and different imaging modalities show the same vasculature in different ways. I studied how to learn shared representations from unlabeled fundus photographs and OCT angiography.&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -45,6 +141,35 @@ width="2400" height="1801" alt="Color fundus and OCTA inputs are shown with thei
 &lt;/a&gt;
 &lt;figcaption&gt;Figure 4 from the project report. Local vessel-density estimates help decide which regions to mask during pretraining.&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="directing-pretraining-toward-vessel-structure"&gt;Directing pretraining toward vessel structure&lt;/h2&gt;
+&lt;p&gt;Color fundus photography and OCTA differ in appearance but both contain sparse, elongated vessels. The project estimates local gradients and vascular density to weight image patches, then combines these weights with randomness when selecting masked regions. The reconstruction task targets vessel-rich information while retaining context.&lt;/p&gt;
+&lt;h2 id="reconstruction-and-self-distillation"&gt;Reconstruction and self-distillation&lt;/h2&gt;
+&lt;p&gt;The team explores pixel reconstruction, structural reconstruction, and teacher–student feature alignment. The teacher receives a cleaner view, while the student receives a view affected by augmentations such as blur and noise. Corresponding patches are aligned to investigate representation stability under changing image quality.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/teacher-student.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/teacher-student_hu_58ea5d7f2e2c0a78.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/teacher-student_hu_58ea5d7f2e2c0a78.webp 480w" sizes="(max-width: 800px) 90vw, 800px"
+width="701" height="551" alt="Teacher and student branches process asymmetric views and align local patch features." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 7 shows the asymmetric self-distillation branch and mask-guided local alignment.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="examining-results-by-modality"&gt;Examining results by modality&lt;/h2&gt;
+&lt;p&gt;Experiments examine the designs separately on fundus photography and OCTA. The plots report Dice changes relative to a baseline for structural masking and dual-stream designs. Their gains vary across datasets. The report also uses predictions under blur and noise to inspect the stability of vascular structure.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/cfp-results.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/cfp-results_hu_ad21c36c5042cc8f.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/cfp-results_hu_ad21c36c5042cc8f.webp 480w" sizes="(max-width: 800px) 90vw, 800px"
+width="663" height="363" alt="Dice gains over baseline on color fundus datasets." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 8 compares gains on color fundus photography.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/octa-results.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/octa-results_hu_d41bc14241b02d65.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-vessel-pretraining/octa-results_hu_d41bc14241b02d65.webp 480w" sizes="(max-width: 800px) 90vw, 800px"
+width="629" height="347" alt="Dice gains over baseline on OCTA datasets." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 9 compares gains on OCTA.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;
 &lt;p&gt;In this university-level undergraduate innovation project, we explored vessel-aware masking and self-distillation to retain fine vascular structures during pretraining.&lt;/p&gt;</description></item><item><title>Fitness Magic Mirror</title><link>https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/</link><pubDate>Mon, 01 Jul 2024 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/</guid><description>&lt;p&gt;&lt;em&gt;Jul 2024&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;During the National University of Singapore School of Computing summer workshop, my team built an interactive fitness mirror. A camera tracked body keypoints, and joint-angle rules helped identify posture issues during squats and planks.&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -54,6 +179,26 @@ width="1719" height="945" alt="The mirror menu lists five exercises, each with a
 &lt;/a&gt;
 &lt;figcaption&gt;Prototype screenshot from our NUS summer workshop poster. A user can select an exercise on the mirror or first open its demonstration.&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="from-sensors-to-the-mirror-interface"&gt;From sensors to the mirror interface&lt;/h2&gt;
+&lt;p&gt;The prototype connects a camera, heart-rate sensor, Micro:bit, Raspberry Pi, speaker, and web front end. Serial, UART, and HTTP links carry data between capture, processing, transmission, and feedback components. The interface offers exercise selection and demonstrations, then presents the camera image and feedback during a session.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/hardware.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/hardware_hu_9f5ba512b03b6c2c.webp" srcset="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/hardware_hu_9f5ba512b03b6c2c.webp 480w" sizes="(max-width: 800px) 90vw, 800px"
+width="557" height="281" alt="Connections between the camera, sensors, Micro:bit, Raspberry Pi, web interface, and speaker." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 4 from the team presentation shows the components and communication protocols.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="pose-assessment-and-feedback"&gt;Pose assessment and feedback&lt;/h2&gt;
+&lt;p&gt;The team uses OpenPose for body-keypoint detection and implements exercise rules based on joint angles and relative positions. For a forearm plank, relationships between the head, shoulders, hips, and ankles support trunk and hip posture checks, which are translated into text and audio feedback.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback_hu_44f7a92106b69cd7.webp" srcset="https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback_hu_44f7a92106b69cd7.webp 480w, https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback_hu_c90f3b08f2ca21d2.webp 800w, https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback_hu_2a8e89ffd668195e.webp 1200w, https://zerrrrrrro77.github.io/projects/fitness-magic-mirror/feedback_hu_b378a10ff92d74ac.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="1719" height="945" alt="Exercise footage, pose information, and feedback in the mirror interface." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;The training interface from our team poster presents the exercise and its feedback together.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="implementation"&gt;Implementation&lt;/h2&gt;
+&lt;p&gt;The software combines a Vue front end with Flask and OpenCV. Capture, pose recognition, and image display are organized in separate threads. The presentation records a faster display rate than pose-recognition rate, illustrating how the prototype handles the different costs of video display and inference.&lt;/p&gt;
 &lt;p&gt;We connected the camera and edge hardware to a web interface that returned visual and spoken feedback while the user exercised.&lt;/p&gt;</description></item><item><title>Multimodal Ophthalmic Imaging for Disease Assessment</title><link>https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/</link><pubDate>Fri, 01 Sep 2023 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/</guid><description>&lt;p&gt;&lt;em&gt;Sep 2023 – Jul 2024&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;In Innovation Practice I and II, our team examined complementary signals in structural OCT and OCT angiography. We studied how retinal structure and microvasculature might help characterize differences associated with ocular and neurodegenerative diseases.&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -62,6 +207,33 @@ width="1719" height="945" alt="The mirror menu lists five exercises, each with a
 width="796" height="419" alt="Prototype dashboard with side-by-side fundus, OCT angiography, and OCT scan panels." loading="lazy" decoding="async"&gt;
 &lt;/a&gt;
 &lt;figcaption&gt;Figure 19 from our project report. The prototype brings the different ocular imaging modalities into a single interface.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="connecting-ocular-imaging-modalities"&gt;Connecting ocular imaging modalities&lt;/h2&gt;
+&lt;p&gt;Our team explored missing-modality generation, multimodal fusion, and presentation of the outputs. OCT provides sectional structure, OCTA depicts microvasculature, and color fundus photography offers another view. The project brings these inputs into a shared analysis workflow and a prototype interface.&lt;/p&gt;
+&lt;h2 id="vascular-cues-from-oct"&gt;Vascular cues from OCT&lt;/h2&gt;
+&lt;p&gt;In the OCT-to-OCTA investigation, sectional images and retinal layer information are used to extract vascular cues. These features are compressed and organized as conditions for a generative model. The team report documents the extraction and generation stages and evaluates the generated images in vessel analysis.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/vessel-features.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/vessel-features_hu_481a53bc1c713b25.webp" srcset="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/vessel-features_hu_481a53bc1c713b25.webp 480w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/vessel-features_hu_4f6a3fdbbf3d7784.webp 800w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/vessel-features_hu_147fbb970f033269.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1590" height="514" alt="OCT sections enter a feature-extraction network to produce vascular cues." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 3 from our Innovation Practice II report shows the feature-extraction stage.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/octa-generation.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/octa-generation_hu_7bdb03c85ab8a23.webp" srcset="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/octa-generation_hu_7bdb03c85ab8a23.webp 480w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/octa-generation_hu_5488950ff10eebb3.webp 800w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/octa-generation_hu_3cd870ca2de03381.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1215" height="620" alt="Examples of OCTA reconstruction and conditional generation." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 7 compares source, reconstructed, and generated images for visual inspection of the vascular structure.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="fusion-and-the-interface"&gt;Fusion and the interface&lt;/h2&gt;
+&lt;p&gt;Another part of the project investigates joint representations of volumetric OCT and fundus images. The report examines the resulting features through attention visualization and classification experiments. A front-end prototype brings the image inputs together. The methods and interface shown here represent different parts of the team project in which I participated.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion_hu_f9e82f6a8ffc68a7.webp" srcset="https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion_hu_f9e82f6a8ffc68a7.webp 480w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion_hu_bdac22e23ae2f2c4.webp 800w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion_hu_cb8ddd2ab86c0f9f.webp 1200w, https://zerrrrrrro77.github.io/projects/multimodal-ophthalmic-diagnosis/fusion_hu_1f4ad2c64e00b155.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="2400" height="1246" alt="Feature branches and fusion modules for volumetric OCT and fundus images." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 15 shows how features from the two image types enter joint analysis.&lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;p&gt;This work was supported as a national undergraduate innovation project. It broadened my research from segmenting individual vessels to comparing features across imaging modalities.&lt;/p&gt;</description></item><item><title>Retinal Vessel Segmentation in OCT Angiography</title><link>https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/</link><pubDate>Thu, 01 Sep 2022 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/</guid><description>&lt;p&gt;&lt;em&gt;Sep 2022 – Jul 2023&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;I began my undergraduate research with retinal vessel segmentation in OCT angiography. The smallest vessels are especially prone to breaks in the predicted vessel map.&lt;/p&gt;
@@ -72,6 +244,32 @@ width="2108" height="893" alt="Modified U-Net with separate insets for multi-sca
 &lt;/a&gt;
 &lt;figcaption&gt;Figure 2 from our ISBI 2023 poster. Multi-scale branches capture vessels of different widths, and the connectivity module introduces shape information.&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="investigating-broken-small-vessels"&gt;Investigating broken small vessels&lt;/h2&gt;
+&lt;p&gt;A single OCTA image contains large trunks, fine branches, and low-contrast capillaries. We compared U-Net predictions with manual masks and inspected terminal branches and gaps between neighboring vessel segments. These observations motivated the focus on multi-scale modeling and connectivity constraints.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps_hu_c238f691af0550a0.webp" srcset="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps_hu_c238f691af0550a0.webp 480w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps_hu_3f3f5002fca2de4e.webp 800w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps_hu_685e9ac3c3eb946f.webp 1200w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/vessel-gaps_hu_ba674a14227b7d02.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="1693" height="581" alt="OCTA image, reference mask, and U-Net prediction with enlarged regions." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 1 from our poster illustrates local differences in the baseline predictions.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="model-development-and-evaluation"&gt;Model development and evaluation&lt;/h2&gt;
+&lt;p&gt;The model combines features at different scales in the U-Net encoder and adds a vascular connectivity module. Multi-scale branches cover different vessel widths, attention supports feature fusion, and the connectivity module introduces a shape constraint. Baseline comparisons, component ablations, and visual inspection examine the contribution of each part.&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results_hu_2775758f9007371d.webp" srcset="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results_hu_2775758f9007371d.webp 480w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results_hu_606cb632fb3cad9c.webp 800w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results_hu_c3d34cae6d418545.webp 1200w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/segmentation-results_hu_2f969dcc50d765c0.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="1963" height="711" alt="Reference masks and model predictions for two OCTA examples with enlarged vessel junctions." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 3 from our poster supports inspection of fine branches and local continuity.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/connectivity.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/connectivity_hu_6cac9d60987ad4b7.webp" srcset="https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/connectivity_hu_6cac9d60987ad4b7.webp 480w, https://zerrrrrrro77.github.io/projects/octa-vessel-segmentation/connectivity_hu_632dd06519c49a23.webp 800w" sizes="(max-width: 800px) 90vw, 800px"
+width="1098" height="694" alt="Connected-component distributions for different segmentation models." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 4 adds a complementary view of fragmentation in the predicted vessel networks.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;This project covered problem analysis, model design, and examination of segmentation outputs. The related paper page provides further method and evaluation details.&lt;/p&gt;
 &lt;p&gt;I studied multi-scale feature extraction and vascular connectivity in a convolutional network. The work led to my first-author paper at IEEE ISBI 2023.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Related publication&lt;/strong&gt; ·
 &lt;/p&gt;</description></item></channel></rss>

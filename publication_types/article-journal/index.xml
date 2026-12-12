@@ -6,5 +6,16 @@ width="1566" height="725" alt="An illustrative intensity profile along the depth
 &lt;/a&gt;
 &lt;figcaption&gt;Method schematic based on the published abstract. LIPA uses a longitudinal OCT intensity profile and constrained search windows to locate five tissue interfaces.&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="automated-measurement"&gt;Automated measurement&lt;/h2&gt;
+&lt;p&gt;LIPA locates a region of interest, constructs a longitudinal intensity profile, and searches for five interfaces in anatomically constrained windows. Tissue-specific refractive indices are used to calculate axial lengths. This workflow summarizes the published abstract.&lt;/p&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[Mouse axial OCT] --&gt; B[Locate region of interest]
+B --&gt; C[Construct intensity profile]
+C --&gt; D[Locate five interfaces in constrained windows]
+D --&gt; E[Calculate refractive-index-corrected lengths]
+E --&gt; F[Compare with manual measurements]
+&lt;/div&gt;
+&lt;h2 id="validation"&gt;Validation&lt;/h2&gt;
+&lt;p&gt;Data from two independent swept-source OCT systems were compared with manual measurements using Pearson correlation, intraclass correlation, and Bland–Altman analysis. Both visuals here are method schematics based on the abstract.&lt;/p&gt;
 &lt;p&gt;
 &lt;/p&gt;</description></item></channel></rss>

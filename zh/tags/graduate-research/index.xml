@@ -7,6 +7,36 @@ width="1595" height="710" alt="三步概念图把参考血管结构、目标病�
 &lt;/a&gt;
 &lt;figcaption&gt;根据项目任务说明绘制的概念图。目标是在指定区域改变病灶，同时保留周围血管走向，为学员构造可比较的病例。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;h2 id="围绕同一眼底构造教学病例"&gt;围绕同一眼底构造教学病例&lt;/h2&gt;
+&lt;p&gt;任务以健康眼底彩照为起点，希望在保留视盘、黄斑区域及主干血管关系的同时，改变指定区域的病灶外观。图像、病灶位置与解剖结构之间需要保持可解释的对应关系，便于在教学病例中展示变化发生在哪里。&lt;/p&gt;
+&lt;p&gt;下面三张图来自项目任务说明，依次说明参考图像、病灶图像和病灶掩码之间的关系，属于任务定义中的示例。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_d39d08923f88a08f.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_d39d08923f88a08f.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_20cc9fbf2f26a058.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_f621b7ca46d3c0a1.webp 1200w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/reference-example_hu_b492e0046e2d8db8.webp 1600w" sizes="(max-width: 800px) 90vw, 800px"
+width="1956" height="1934" alt="任务说明中作为输入参考的眼底彩照。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;任务说明示例，参考眼底图像。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_a6b6a287a22df269.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_a6b6a287a22df269.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_ab1c9b0c78aaf836.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/lesion-example_hu_54124dd99ef7ea34.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1254" height="1254" alt="任务说明中展示目标病灶外观的眼底图像。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;任务说明示例，带有目标病灶的图像。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_5e3982efb00dbc89.webp" srcset="https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_5e3982efb00dbc89.webp 480w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_28c2657fd630ae2f.webp 800w, https://zerrrrrrro77.github.io/projects/retinal-photocoagulation-teaching/mask-example_hu_af73d63e1daf20ca.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1254" height="1254" alt="任务说明中与病灶位置对应的二值掩码。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;任务说明示例，用于表达病灶位置的掩码。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;
+&lt;h2 id="我的研究内容"&gt;我的研究内容&lt;/h2&gt;
+&lt;p&gt;我主要研究病灶图像生成，关注解剖结构条件、目标区域与生成结果之间的约束关系。位置和分布涉及解剖结构，数量、大小及形态则涉及希望呈现的病灶表现。这些因素需要进入条件设计和结果检查，才能形成可以解释和比较的病例变化。&lt;/p&gt;
+&lt;h2 id="评价关注点"&gt;评价关注点&lt;/h2&gt;
+&lt;p&gt;任务说明将图像保真度、目标标签一致性、下游任务表现和专家评价列为评估方向。对教学应用而言，还需要关注目标区域外的结构是否稳定、病灶条件是否得到表达，以及不同病例之间的变化是否清楚。这些构成当前研究的目标与检查维度。&lt;/p&gt;
 &lt;p&gt;整个系统把眼底影像、解剖标注与治疗相关信息组织成教学病例。我目前主要参与其中的病灶图像生成工作。&lt;/p&gt;</description></item><item><title>从结构到功能的跨模态医学图像生成</title><link>https://zerrrrrrro77.github.io/zh/projects/structure-to-function-imaging/</link><pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/projects/structure-to-function-imaging/</guid><description>&lt;p&gt;&lt;em&gt;2025 年 9 月至 2026 年 2 月&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;我研究从结构影像中推断功能影像时，哪些信息能从输入中得到，哪些细节最难恢复。项目涵盖脑部 MRI 到 PET 的合成，也探索眼部 OCT 到 OCTA 的生成。&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
@@ -15,6 +45,26 @@ width="1595" height="710" alt="三步概念图把参考血管结构、目标病�
 width="1338" height="906" alt="FA-Diff 流程图展示 MRI 到 PET 的扩散过程、跨频注意力和训练目标。" loading="lazy" decoding="async"&gt;
 &lt;/a&gt;
 &lt;figcaption&gt;项目论文图 2。流程图把 MRI 与 PET 之间的扩散桥、频率分支和训练目标放在一起。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="两组跨模态任务"&gt;两组跨模态任务&lt;/h2&gt;
+&lt;p&gt;这个方向围绕脑部 MRI→PET 和眼部 OCT→OCTA 展开。前者连接解剖结构与功能影像，后者连接断层结构与微血管成像。我的关注点是输入中的结构线索怎样参与生成，以及生成过程如何处理细节和模态间差异。下面的实验图来自其中的 MRI→PET 工作。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_908577c52d9950fa.webp" srcset="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_908577c52d9950fa.webp 480w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_bc40c97f4ef3e746.webp 800w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/frequency-analysis_hu_db0a2314f29d685.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1216" height="313" alt="MRI 与 PET 的低频、高频分解，以及不同尺度下的相似度和误差曲线。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;MRI→PET 论文图 1。频段分析用于检查跨模态差异和合成图像的平滑现象。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="把频率信息贯穿生成过程"&gt;把频率信息贯穿生成过程&lt;/h2&gt;
+&lt;p&gt;FA-Diff 从三维扩散桥出发，让跨频注意力参与特征提取，用高频强调损失监督重建，再通过自频率引导采样细化输出。三个部分分别作用于网络结构、训练和推理，围绕同一问题展开实验。&lt;/p&gt;
+&lt;h2 id="从图像到任务的评价"&gt;从图像到任务的评价&lt;/h2&gt;
+&lt;p&gt;我比较参考 PET 与生成 PET 在三个解剖切面上的局部差异，也考察空间域、高低频域和特定脑区的误差。下游分类实验进一步检查合成影像用于 AD 分类时的表现。这样可以同时看到图像重建和具体分析任务两个层面的结果。&lt;/p&gt;
+&lt;figure class="work-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_9c2952aab7a78bc2.webp" srcset="https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_9c2952aab7a78bc2.webp 480w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_90725d5a381358a5.webp 800w, https://zerrrrrrro77.github.io/projects/structure-to-function-imaging/synthesis-results_hu_7c2b1157a5d82c90.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
+width="1338" height="396" alt="认知正常与 AD 两个示例中，不同方法的 PET 合成结果。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;MRI→PET 论文图 3。所有 PET 图像采用同一显示窗口，便于比较边界和局部强度。&lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;p&gt;在 MRI 到 PET 的工作中，我研究频率感知扩散模型，利用低频解剖结构引导高频细节重建。这项工作形成了我作为第一作者的 ICIMH 2026 论文。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;相关论文&lt;/strong&gt; ·
