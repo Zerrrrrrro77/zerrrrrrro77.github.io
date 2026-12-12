@@ -1,1 +1,312 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>课程学习 | 林俊杰</title><link>https://zerrrrrrro77.github.io/zh/coursework/</link><atom:link href="https://zerrrrrrro77.github.io/zh/coursework/index.xml" rel="self" type="application/rss+xml"/><description>课程学习</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-Hans</language><image><url>https://zerrrrrrro77.github.io/media/icon_hu_1c0e9cb08cfb822a.png</url><title>课程学习</title><link>https://zerrrrrrro77.github.io/zh/coursework/</link></image></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>课程学习 | 林俊杰</title><link>https://zerrrrrrro77.github.io/zh/coursework/</link><atom:link href="https://zerrrrrrro77.github.io/zh/coursework/index.xml" rel="self" type="application/rss+xml"/><description>课程学习</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-Hans</language><image><url>https://zerrrrrrro77.github.io/media/icon_hu_1c0e9cb08cfb822a.png</url><title>课程学习</title><link>https://zerrrrrrro77.github.io/zh/coursework/</link></image><item><title>深度学习前沿</title><link>https://zerrrrrrro77.github.io/zh/coursework/cse5023/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cse5023/</guid><description>&lt;p&gt;我撰写了一篇关于大型视觉语言模型用于医学视觉问答的课程综述。另一项实验从零实现 PyTorch Transformer，用于英译中和情感分类，并在 CIFAR-10 上比较了 ViT 与 ResNet-50。&lt;/p&gt;
+&lt;p&gt;在 Transformer 实验中，我检查了学习率、warmup、网络层数、注意力头数和隐藏维度对训练的影响，并把不同配置的损失曲线放在一起比较。翻译、情感分类和视觉分类三个任务，提供了观察同类架构在不同输入与目标下表现的机会。&lt;/p&gt;
+&lt;p&gt;课程记录同时包含文献综述和实验报告。医学视觉问答综述梳理应用问题与模型路线，VGGT 课堂汇报则围绕已有论文展开。下面的曲线来自作业二，分别展示视觉模型对照、学习率配置与模型容量实验。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5023.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cse5023_hu_45408e138e0b35b8.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5023_hu_45408e138e0b35b8.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5023_hu_9682401cb2b3d980.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5023_hu_83034eafdb4cf2ff.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1740" height="721" alt="ViT 和 ResNet-50 在 CIFAR-10 上的训练损失与测试准确率曲线。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;作业二的训练曲线比较了从零训练的 ViT 和预训练的 ResNet-50。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_2bb707c307832e93.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_2bb707c307832e93.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_28beecf0991f7760.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_c870f4bc25947998.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1650" height="825" alt="不同学习率与 warmup 配置的训练损失曲线。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;作业二第 21 页，学习率配置实验。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5023-model-capacity.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cse5023-model-capacity_hu_af08b492e1ce772f.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5023-model-capacity_hu_af08b492e1ce772f.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5023-model-capacity_hu_9fc01fe14ffde767.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5023-model-capacity_hu_2b4c17bdf19159e0.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1650" height="825" alt="网络层数、注意力头数及隐藏维度变化后的损失曲线。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;作业二第 29 页，模型容量实验。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>人脑智能与机器智能</title><link>https://zerrrrrrro77.github.io/zh/coursework/bme5012/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/bme5012/</guid><description>&lt;p&gt;我和组员在课程海报中展示了受人脑视觉启发的多模态视网膜血管自监督学习方法。我们根据血管结构选择遮盖区域，并通过非对称自蒸馏学习不同成像方式之间共有的血管特征。&lt;/p&gt;
+&lt;p&gt;课程项目把结构感知掩码、图像重建和教师—学生学习放进同一预训练思路中。掩码选择利用血管结构信息，学习目标同时关注局部细节和不同视图之间的表示一致性。&lt;/p&gt;
+&lt;p&gt;团队海报按照预训练与下游分割两个阶段展示方案，并用原图、人工标注、基线预测及团队方法的结果进行对照。我在这门课中参与的是团队方案与海报工作，图中的比较对应课程项目的实验展示。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/bme5012.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/bme5012_hu_9a36ef44735ea255.webp" srcset="https://zerrrrrrro77.github.io/coursework/bme5012_hu_9a36ef44735ea255.webp 400w, https://zerrrrrrro77.github.io/coursework/bme5012_hu_f321c217b203c83d.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1160" height="570" alt="两排视网膜图像分别对照人工标注、基线分割和团队方法的分割结果。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队海报图 3。从左至右为原图、人工标注、基线预测与团队方法的预测。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/bme5012-architecture.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_623b3468573d1195.webp" srcset="https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_623b3468573d1195.webp 400w, https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_c939c4428c63430b.webp 800w, https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_c172396cd53bafc1.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1536" height="827" alt="团队海报中预训练和下游微调两个阶段的结构图。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;课程海报图 1，预训练到分割的完整流程。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>高级人工智能</title><link>https://zerrrrrrro77.github.io/zh/coursework/cse5001/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cse5001/</guid><description>&lt;p&gt;我们研究了高维、小样本表格数据在不同域上的分类。我负责数据预处理和稳定性选择，并在同域分类任务中将 TabPFN 与 CatBoost 的预测集成。&lt;/p&gt;
+&lt;p&gt;我的数据处理部分包括缺失值填补、异常值处理、常量特征过滤与标准化。特征选择先利用互信息缩小候选集合，再通过重复采样检查特征的入选稳定性，减少高维、小样本条件下偶然相关带来的影响。&lt;/p&gt;
+&lt;p&gt;同域任务把关注精选特征的 TabPFN、覆盖更广特征集合的预测和正则化 CatBoost 组合起来。团队另研究了 CORAL 与最优传输等跨域对齐方法，由队友负责该部分。第二张图展示团队的域对齐分析，个人分工对应前面的预处理、特征选择与同域集成。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5001.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cse5001_hu_b682ead5b8925916.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5001_hu_b682ead5b8925916.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5001_hu_c2822180654ea31a.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5001_hu_ffc0ddbe542d4c8d.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1200" height="800" alt="多条曲线显示候选特征在稳定性选择过程中的入选概率。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;项目报告图 1。我用稳定性选择检查哪些特征在重复采样后仍被选中。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_bf3ce42afa7ff7d8.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_bf3ce42afa7ff7d8.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_8141860929803c9e.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_de440795cb78093a.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1600" height="700" alt="域对齐前后源域与目标域的特征分布。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告中的域对齐可视化，该部分由队友负责。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>高级非线性优化技术</title><link>https://zerrrrrrro77.github.io/zh/coursework/eee5021/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/eee5021/</guid><description>&lt;p&gt;我和一位同学用深圳南山区的路网模拟快递末端配送。我们把总里程、按优先级加权的延误和严重服务违约纳入同一模型，并比较了混合启发式算法与 NSGA-III 的优化结果。&lt;/p&gt;
+&lt;p&gt;项目将配送问题表达为多个相互影响的目标。更短的总里程、较低的优先级加权延误和较少的严重服务违约，可能对应不同的路线和停靠顺序。团队在同一路网与任务设置下比较 GA、PSO、SA 组成的混合方法和 NSGA-III。&lt;/p&gt;
+&lt;p&gt;结果通过路线地图、目标空间中的候选解及 Pareto 前沿一起呈现。路线图帮助理解车辆怎样移动，目标空间则显示不同方案在效率与服务质量之间的取舍。这里的路网实验属于课程模拟。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/eee5021.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/eee5021_hu_da14ac831fbf1320.webp" srcset="https://zerrrrrrro77.github.io/coursework/eee5021_hu_da14ac831fbf1320.webp 400w, https://zerrrrrrro77.github.io/coursework/eee5021_hu_16f628105d53f9a6.webp 800w, https://zerrrrrrro77.github.io/coursework/eee5021_hu_383cb04e75c5fda1.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1343" height="629" alt="三幅南山区路网图显示课程项目模拟出的不同配送路线。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告图 6。在同一路网上比较配送方案，可以看出路线和停靠顺序的差异。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/eee5021-optimization.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_be6a40db868bb90e.webp" srcset="https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_be6a40db868bb90e.webp 400w, https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_42890fff0b75fbcd.webp 800w, https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_31d27347a5d15cad.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="2400" height="1491" alt="从输入数据、优化算法到候选路径与 Pareto 前沿的流程。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告图 2，多目标优化流程。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/eee5021-pareto.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/eee5021-pareto_hu_d1eb5b63552559e5.webp" srcset="https://zerrrrrrro77.github.io/coursework/eee5021-pareto_hu_d1eb5b63552559e5.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
+width="614" height="500" alt="三维目标空间中的 Pareto 候选方案。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告中的 Pareto 前沿可视化，用于比较目标之间的取舍。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>计算机操作系统</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs302/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs302/</guid><description>&lt;p&gt;我在三次作业中分析了操作系统怎样把虚拟地址映射到物理内存、怎样处理缺页，以及设备如何与内存交换数据，并比较了轮询、中断和直接内存访问的适用场景。&lt;/p&gt;
+&lt;p&gt;地址转换作业从虚拟地址的位划分入手，跟踪页表索引和页内偏移如何参与物理地址定位。缺页作业继续分析页面暂不在内存时的处理过程，涉及合法性检查、调入页面、更新映射与恢复指令。&lt;/p&gt;
+&lt;p&gt;设备 I/O 部分比较 CPU 主动查询设备状态与设备通过中断通知 CPU 的过程，再讨论程序控制数据搬运和 DMA 的分工。下面的地址拆分来自作业例题，流程图按缺页作业的内容整理。&lt;/p&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs302.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs302_hu_39d5e9bd0ccd1f02.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs302_hu_39d5e9bd0ccd1f02.webp 400w, https://zerrrrrrro77.github.io/coursework/cs302_hu_afdde83e833c9601.webp 800w, https://zerrrrrrro77.github.io/coursework/cs302_hu_6282b0b66aa5aed2.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1522" height="623" alt="虚拟地址 0xC302C302 按 10、10、12 位拆成两级页号和页内偏移。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;根据我的作业四例题重绘。两个页表索引分别为 780 和 44，页内偏移为 770。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[访问页面] --&gt; B{页面在内存中吗}
+B --&gt;|是| C[完成地址转换与访问]
+B --&gt;|否| D[触发缺页异常]
+D --&gt; E{访问是否合法}
+E --&gt;|是| F[调入页面并更新页表]
+E --&gt;|否| H[报告访问错误]
+F --&gt; G[重新执行被中断的指令]
+&lt;/div&gt;</description></item><item><title>软件工程</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs304/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs304/</guid><description>&lt;p&gt;我为南科大学业助手搭建了 Vue 3 和 TypeScript 前端，配置页面路由和 Pinia 状态管理，编写登录、注册和密码重置界面，并封装了这些操作的 API 请求。在另一项课程练习中，我为 Teedy 配置了 Jenkins 的 Maven 构建流程。&lt;/p&gt;
+&lt;p&gt;学业助手的团队设计包含课程信息、学习建议与咨询相关功能。我负责的前端工作聚焦页面基础结构与账户流程，把 Vue 组件、路由、Pinia 状态和 API 请求连接起来。登录、注册与密码重置需要各自的输入、校验和页面切换逻辑。&lt;/p&gt;
+&lt;p&gt;下方三张图分别展示这些账户界面的初始状态。课程中的 Teedy 练习还涉及把 Maven 构建接入 Jenkins，补充了从本地开发到自动化构建的实践。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs304.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs304_hu_ac8bdf35176a40c9.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs304_hu_ac8bdf35176a40c9.webp 400w, https://zerrrrrrro77.github.io/coursework/cs304_hu_1fb650cd1c997ac8.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1100" height="605" alt="南科大学业辅助系统的空白登录表单和学习插图。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;从我参与开发的 Vue 前端截取的登录页，包含账号、密码和验证码输入框。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs304-registration.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs304-registration_hu_ec79600a8013d802.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs304-registration_hu_ec79600a8013d802.webp 400w, https://zerrrrrrro77.github.io/coursework/cs304-registration_hu_64d1bff2a2bd5cb.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1100" height="574" alt="学业助手的注册界面与步骤提示。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;原始 Vue 前端的注册页面，展示空白表单状态。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs304-password.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs304-password_hu_22e4bd139f3a2eb3.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs304-password_hu_22e4bd139f3a2eb3.webp 400w, https://zerrrrrrro77.github.io/coursework/cs304-password_hu_768f6bbb6b4c3566.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1000" height="554" alt="学业助手的密码重置表单。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;原始 Vue 前端的密码重置页面，展示空白表单状态。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>多媒体信息处理</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs330/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs330/</guid><description>&lt;p&gt;在「眼睛里有你」课程项目中，我们把眼前节 OCT 图像检索与匹配做成了微信小程序原型。我和一位队友共同设计界面，并参与实现了单图、双图输入以及匹配结果页的交互。&lt;/p&gt;
+&lt;p&gt;前端把两种输入组织成不同流程。单图模式接收一张眼前节 OCT 图像，用于检索匹配结果，双图模式接收两张图像并展示比较结果。页面需要完成选图、上传、提交请求和结果展示，输入方式与返回内容保持对应。&lt;/p&gt;
+&lt;p&gt;我参与的工作覆盖界面视觉设计以及这些页面之间的交互连接。模式选择页和图像输入、结果页共同构成了团队在终期答辩中展示的小程序原型。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs330.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs330_hu_3cccc59628ec995e.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs330_hu_3cccc59628ec995e.webp 400w, https://zerrrrrrro77.github.io/coursework/cs330_hu_a94cf3ab5bd1ec37.webp 800w, https://zerrrrrrro77.github.io/coursework/cs330_hu_8520e896be21aa24.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1711" height="839" alt="小程序的双图上传、OCT 预览与匹配结果页面并排展示。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队答辩中的三张界面节选，展示两张眼前节 OCT 图像从上传到结果页的操作过程。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs330-mode-selection.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs330-mode-selection_hu_ae83bc64a726ed55.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs330-mode-selection_hu_ae83bc64a726ed55.webp 400w, https://zerrrrrrro77.github.io/coursework/cs330-mode-selection_hu_da618f28a1a730e6.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1109" height="2400" alt="小程序中的单图和双图模式入口。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;终期答辩中的模式选择页，与图像输入及结果页相连接。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>人工智能</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs303/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs303/</guid><description>&lt;p&gt;我在实验课上用 A* 搜索观察启发函数如何影响图的探索顺序。三个项目分别研究社交网络中的信息曝光最大化、从数据中学习和知识图谱推荐，其中推荐实验用 AUC 和 nDCG 评估效果。&lt;/p&gt;
+&lt;p&gt;三个项目分别对应搜索与优化、监督学习与检索，以及推荐系统。信息曝光项目关注怎样在网络传播任务中选择方案，学习项目实现 Softmax 回归、近邻搜索和特征选择，知识图谱项目则把用户偏好与图结构信息结合起来。&lt;/p&gt;
+&lt;p&gt;我用各项目对应的实验设置检查方法效果，推荐任务中同时使用 AUC 和 nDCG 观察判别与排序表现。下面两张图来自项目二，分别说明特征选择的位置和查询图像进入检索流程的方式。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs303.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs303_hu_275e8696c55a0231.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs303_hu_275e8696c55a0231.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
+width="790" height="225" alt="课程报告中的流程图将图像库、特征选择、模型和检索结果连接起来。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;项目二报告图 4，展示特征选择在图像检索流程中的位置。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs303-retrieval.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs303-retrieval_hu_4fa1feee60275d16.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs303-retrieval_hu_4fa1feee60275d16.webp 400w, https://zerrrrrrro77.github.io/coursework/cs303-retrieval_hu_569adc89ffadae1a.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="837" height="193" alt="查询图像经过模型进入图库检索，输出图像编号。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;项目二报告图 3，图像检索流程。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>计算机网络</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs305/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs305/</guid><description>&lt;p&gt;我们实现了一个 HTTP 文件服务器并用 Wireshark 核对请求和响应。我参与编写了请求分发、基于 Cookie 的会话处理，以及浏览服务器文件的网页。&lt;/p&gt;
+&lt;p&gt;服务器把收到的 HTTP 消息解析成请求方法、路径、请求头和请求体，再分发到文件浏览、下载、上传或删除等处理逻辑。Cookie 和会话标识用于连接连续请求，连接管理则需要考虑多个客户端及持久连接。&lt;/p&gt;
+&lt;p&gt;我参与请求分发、会话处理和文件浏览页面。团队用抓包核对 HEAD、GET、POST 请求及其状态响应，并在答辩中展示相关代码。第二张图是团队代码中的 POST 分发示例，可与实际网络请求对照阅读。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs305.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs305_hu_9cf0ad0d3f292976.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs305_hu_9cf0ad0d3f292976.webp 400w, https://zerrrrrrro77.github.io/coursework/cs305_hu_43616ca78516ad9d.webp 800w, https://zerrrrrrro77.github.io/coursework/cs305_hu_1df086764f5fc495.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="2400" height="486" alt="Wireshark 抓包中的本地 HTTP 请求及状态响应。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队答辩中的实际抓包节选。HEAD、GET 和 POST 请求旁可以看到服务器返回的状态码。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs305-routing.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs305-routing_hu_a56a29d97281b494.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs305-routing_hu_a56a29d97281b494.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
+width="582" height="316" alt="按路径将 POST 请求分发到上传或删除处理函数的代码。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队答辩中的 POST 请求分发代码示例。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>面向对象分析与设计</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs309/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs309/</guid><description>&lt;p&gt;我参与开发了南方科技大学研究生宿舍选房系统的 Vue 3 前端，编写了队伍首页和宿舍查询、点评界面，并对接学生组队相关接口，让学生可以查找队伍、申请加入和浏览宿舍信息。&lt;/p&gt;
+&lt;p&gt;选房系统围绕学生组队与宿舍信息组织功能。学生可以浏览队伍、提出加入申请，也可以查询宿舍并查看点评。前端需要把队伍状态、房源信息和接口返回结果转化为可操作的页面。&lt;/p&gt;
+&lt;p&gt;我参与队伍首页、宿舍查询与点评界面，以及学生组队接口的对接。用例图展示团队对系统角色和功能的设计，下面的流程图依据这些用例整理学生端的主要操作。&lt;/p&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs309.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs309_hu_83e6115cb76b070b.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs309_hu_83e6115cb76b070b.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
+width="691" height="393" alt="研究生宿舍选择系统用例图分别列出学生和管理人员的宿舍操作。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队方案中的用例图。学生可以查询、收藏、点评和选择宿舍，管理端负责维护房源。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[学生端入口] --&gt; B[浏览队伍与申请加入]
+A --&gt; C[查询宿舍与查看点评]
+B --&gt; D[组队状态与成员信息]
+C --&gt; E[房源信息与选择条件]
+D --&gt; F[组队选房流程]
+E --&gt; F
+&lt;/div&gt;</description></item><item><title>计算机组成原理</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs202/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs202/</guid><description>&lt;p&gt;我们设计了一颗单周期 MIPS 处理器。我参与 CPU 硬件设计，负责实现 UART 串口、数码管显示和 VGA 接口，将处理器连接到板上的输入输出设备。&lt;/p&gt;
+&lt;p&gt;处理器项目把指令执行与外设连接起来。单周期数据通路需要协调取指、译码、运算、访存和写回，控制信号决定每条指令怎样经过这些模块。外设则提供程序与板上输入输出设备之间的通路。&lt;/p&gt;
+&lt;p&gt;我参与 CPU 硬件设计，并实现 UART、数码管和 VGA 接口。报告同时保留了综合后的电路图和板上显示照片，可以从模块连接一路看到实际输出。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs202.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs202.webp"
+width="307" height="102" alt="实物 FPGA 板上的数码管显示处理器输出。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告中记录的板载数码管。数码管显示是我在单周期 MIPS 项目中实现的外设之一。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs202-cpu-design.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_99eaff3d432b21b1.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_99eaff3d432b21b1.webp 400w, https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_abc004c679ddebad.webp 800w, https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_c0bfe8d0513a1b6c.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1288" height="1022" alt="单周期 CPU 综合后的模块连接电路。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告中的 CPU 综合电路，展示各硬件模块的连接。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs202-vga.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs202-vga_hu_7413fcf9672e6944.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs202-vga_hu_7413fcf9672e6944.webp 400w, https://zerrrrrrro77.github.io/coursework/cs202-vga_hu_644794e300d686d5.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1109" height="2400" alt="开发板连接显示器后的 VGA 输出照片。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告中的 VGA 输出记录。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>计算机系统设计及应用 A</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs209a/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs209a/</guid><description>&lt;p&gt;我用 JavaFX、Socket 和多线程实现了支持私聊、群聊和文件传输的聊天室。期末我和同学合作分析 Stack Overflow 上的 Java 问答，我负责统计和可视化，考察了回答数量、问题解决时间和用户参与度。&lt;/p&gt;
+&lt;p&gt;聊天室把界面交互与网络通信连接起来。客户端负责输入与消息显示，服务端维护连接并分发私聊和群聊消息，文件传输扩展了需要交换的数据类型。多线程处理与界面更新构成了这项作业中的主要实现问题。&lt;/p&gt;
+&lt;p&gt;期末项目另以 Stack Overflow 数据为对象。我负责对采集结果进行统计和可视化，比较回答情况、解决时间及用户参与度。下方统计图对应团队报告中的样本，通信流程图依据聊天室的客户端、消息与服务端模块整理。&lt;/p&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs209a.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs209a_hu_3d4959bf3baffc14.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs209a_hu_3d4959bf3baffc14.webp 400w, https://zerrrrrrro77.github.io/coursework/cs209a_hu_89c3edc05713de92.webp 800w, https://zerrrrrrro77.github.io/coursework/cs209a_hu_bda7c5c788479cc4.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1522" height="623" alt="柱状图显示课程样本中 168 个 Java 问题有回答，332 个没有回答。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;按团队报告重绘。我们采集了 500 个 Stack Overflow Java 问题，我负责这部分数据分析和可视化。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[JavaFX 客户端] --&gt; B[消息对象与 Socket 连接]
+B --&gt; C[多线程服务端]
+C --&gt; D{消息类型}
+D --&gt; E[私聊目标客户端]
+D --&gt; F[群聊成员客户端]
+E --&gt; G[接收消息并更新界面]
+F --&gt; G
+&lt;/div&gt;</description></item><item><title>C/C++ 程序设计</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs205/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs205/</guid><description>&lt;p&gt;我先写了一个支持科学计数法的命令行乘法器，再扩展成能处理变量和运算优先级的计算器。后续作业从 C 语言矩阵库入手，用 OpenMP 和 SIMD 改写矩阵乘法，最后用 C++ 模板与运算符重载实现矩阵类。&lt;/p&gt;
+&lt;p&gt;乘法器首先处理整数、小数和科学计数法的输入表示，再完成格式检查、数值计算和输出整理。表达式计算器进一步加入变量与运算优先级，使输入从两个操作数扩展为有结构的表达式。&lt;/p&gt;
+&lt;p&gt;矩阵作业把关注点转向数据表示、内存管理和计算性能。C 语言版本组织矩阵结构及运算接口，性能实验探索 OpenMP 与 SIMD，C++ 版本再用模板支持不同元素类型。下面的流程图总结第一项乘法器作业的处理步骤。&lt;/p&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs205.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs205_hu_954f6ea30e4605e5.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs205_hu_954f6ea30e4605e5.webp 400w, https://zerrrrrrro77.github.io/coursework/cs205_hu_b13fb0789ffa38.webp 800w, https://zerrrrrrro77.github.io/coursework/cs205_hu_49cc6d63f561e57.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1522" height="623" alt="两组示例输入与对应的规范化科学计数法表示。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;按我的乘法器报告例题重排，展示程序怎样把不同输入转换成统一的科学计数法。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[读取两个操作数] --&gt; B[检查输入格式]
+B --&gt; C[统一数值与指数表示]
+C --&gt; D[进行乘法运算]
+D --&gt; E[整理有效数字与指数]
+E --&gt; F[按用户选择的格式输出]
+&lt;/div&gt;</description></item><item><title>数字逻辑</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs207/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs207/</guid><description>&lt;p&gt;我们在 EGO1 开发板上实现了一个支持手动和自动驾驶的小车项目。我绘制了状态图，并设计、实现了 VGA 显示模块。&lt;/p&gt;
+&lt;p&gt;小车项目将方向、运行模式与待机等行为组织为有限状态机。输入信号触发状态变化，输出逻辑再把当前状态映射到运动控制和显示信息。状态图用于明确不同操作之间允许的转换。&lt;/p&gt;
+&lt;p&gt;我负责的 VGA 模块把项目状态转成屏幕可见的信息，需要协调同步、像素扫描与显示内容。下面的状态图和 VGA 电路图分别呈现行为设计与显示实现两个层面。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs207.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs207_hu_85c4f0b45b983504.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs207_hu_85c4f0b45b983504.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
+width="708" height="1029" alt="FPGA 驾驶项目的状态图展示手动、半自动、自动模式及其切换。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告中的状态图。转向、直行、倒车和待机属于不同状态。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs207-vga-circuit.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs207-vga-circuit.webp"
+width="325" height="745" alt="驾驶项目 VGA 显示模块的电路连接。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告第 22 页，VGA 显示相关电路。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>数据库原理</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs307/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs307/</guid><description>&lt;p&gt;我们为一家集装箱运输公司的管理部门设计了数据库。我参与设计并绘制实体关系图，设计数据库用户与权限方案，也参与编写了基础 API 规范。&lt;/p&gt;
+&lt;p&gt;项目从集装箱运输业务中的实体与联系出发，先用 E–R 图表达业务概念，再转换成关系表、键与约束。这样可以把业务叙述落实到数据库结构，并为后续查询与操作接口提供依据。&lt;/p&gt;
+&lt;p&gt;我参与 E–R 设计与绘制，同时设计数据库用户及权限方案，并参与基础 API 规范。两张图分别展示概念设计和关系结构，体现项目从业务建模到数据库实现的过程。&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs307.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs307_hu_c3a9ef0bf1dcc99e.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs307_hu_c3a9ef0bf1dcc99e.webp 400w, https://zerrrrrrro77.github.io/coursework/cs307_hu_499c13e96b8e957b.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1016" height="884" alt="集装箱物流数据库的实体关系图用连线展示实体之间的联系。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;项目二报告图 1。这是我参与设计和绘制的 E–R 图，用来确定物流数据库的表和关系。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs307-relations.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_3a2a5667d5429971.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_3a2a5667d5429971.webp 400w, https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_1e93af609d485b6d.webp 800w, https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_8aa38b0baf2da473.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1734" height="1800" alt="由业务实体关系转换得到的数据库关系结构。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;项目二报告第 6 页，关系结构设计。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>计算机程序设计基础 A</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs102a/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs102a/</guid><description>&lt;p&gt;我和一位同学用 Java Swing 做了一款国际象棋游戏。我编写了棋局载入逻辑，并把存档、读档和悔棋操作接入图形界面。&lt;/p&gt;
+&lt;p&gt;国际象棋项目把棋子表示、棋盘状态、游戏控制和 Swing 界面组合起来。用户通过图形界面操作棋局，控制器把按钮与棋盘上的变化连接起来，棋子相关类表达不同棋子的行为。&lt;/p&gt;
+&lt;p&gt;我实现棋局载入，并接入存档、读档和悔棋按钮。这些功能需要在文件内容、内部状态与界面显示之间传递信息。下方结构图按项目中的窗口、控制器和棋盘组件整理，配合开局棋盘展示程序的组织方式。&lt;/p&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs102a.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs102a_hu_8e72b9317e2f4cb2.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs102a_hu_8e72b9317e2f4cb2.webp 400w, https://zerrrrrrro77.github.io/coursework/cs102a_hu_693167d42f219ff1.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="800" height="800" alt="两组项目棋子按国际象棋开局排列在棕色棋盘上。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;按项目中的棋子图像和棋盘配色重建的开局局面。原程序用 Java Swing 实现。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[Swing 窗口与操作按钮] --&gt; B[GameController]
+B --&gt; C[棋盘状态与棋子组件]
+C --&gt; D[棋盘显示更新]
+B --&gt; E[棋局文件读取与保存]
+E --&gt; C
+&lt;/div&gt;</description></item></channel></rss>

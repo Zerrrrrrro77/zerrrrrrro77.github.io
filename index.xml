@@ -1,4 +1,315 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Junjie Lin</title><link>https://zerrrrrrro77.github.io/</link><atom:link href="https://zerrrrrrro77.github.io/index.xml" rel="self" type="application/rss+xml"/><description>Junjie Lin</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 13 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://zerrrrrrro77.github.io/media/icon_hu_1c0e9cb08cfb822a.png</url><title>Junjie Lin</title><link>https://zerrrrrrro77.github.io/</link></image><item><title>Frequency-Aware Diffusion for MRI-to-PET Synthesis in Alzheimer's Disease</title><link>https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/</link><pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/</guid><description>&lt;p&gt;I studied how low-frequency anatomy can guide the reconstruction of higher-frequency detail in synthetic PET. This first-author paper was accepted at the 7th International Conference on Intelligent Medicine and Health (ICIMH 2026).&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Junjie Lin</title><link>https://zerrrrrrro77.github.io/</link><atom:link href="https://zerrrrrrro77.github.io/index.xml" rel="self" type="application/rss+xml"/><description>Junjie Lin</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 13 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://zerrrrrrro77.github.io/media/icon_hu_1c0e9cb08cfb822a.png</url><title>Junjie Lin</title><link>https://zerrrrrrro77.github.io/</link></image><item><title>Recent Advances in Deep Learning</title><link>https://zerrrrrrro77.github.io/coursework/cse5023/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cse5023/</guid><description>&lt;p&gt;I wrote a course survey on large vision-language models for medical visual question answering. A second assignment covered a Transformer built from scratch in PyTorch for English-to-Chinese translation and sentiment classification, and compared ViT with ResNet-50 on CIFAR-10.&lt;/p&gt;
+&lt;p&gt;In the Transformer experiments, I examined learning rate, warmup, layer count, attention heads, and hidden dimension, comparing the loss curves across configurations. Translation, sentiment classification, and image classification offered different settings in which to study related architectures.&lt;/p&gt;
+&lt;p&gt;The course also included a medical visual-question-answering survey and a presentation on the published VGGT model. The figures below come from my second assignment and cover the vision-model comparison, learning-rate schedules, and model capacity.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5023.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cse5023_hu_45408e138e0b35b8.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5023_hu_45408e138e0b35b8.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5023_hu_9682401cb2b3d980.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5023_hu_83034eafdb4cf2ff.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1740" height="721" alt="CIFAR-10 training loss and test accuracy curves for ViT and ResNet-50." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;My second assignment compared a ViT trained from scratch with a pretrained ResNet-50.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_2bb707c307832e93.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_2bb707c307832e93.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_28beecf0991f7760.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_c870f4bc25947998.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1650" height="825" alt="Training loss for different learning rates and warmup settings." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Learning-rate experiments on page 21 of Assignment 2.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5023-model-capacity.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cse5023-model-capacity_hu_af08b492e1ce772f.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5023-model-capacity_hu_af08b492e1ce772f.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5023-model-capacity_hu_9fc01fe14ffde767.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5023-model-capacity_hu_2b4c17bdf19159e0.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1650" height="825" alt="Training loss for different depths, attention heads, and hidden dimensions." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Model-capacity experiments on page 29 of Assignment 2.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>Brain Intelligence and Machine Learning</title><link>https://zerrrrrrro77.github.io/coursework/bme5012/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/bme5012/</guid><description>&lt;p&gt;My teammates and I presented a brain-inspired approach to self-supervised learning for multimodal retinal vessel images. It uses vessel structure to choose which regions to mask and asymmetric self-distillation to learn features shared across imaging modalities.&lt;/p&gt;
+&lt;p&gt;The project connects structure-aware masking, image reconstruction, and teacher–student learning in a common pretraining approach. Mask selection uses vascular information, while the objectives address local detail and consistency between views.&lt;/p&gt;
+&lt;p&gt;Our poster presents pretraining and downstream segmentation as two stages. It compares input images, manual masks, baseline predictions, and our predictions. My participation was part of the team project and poster, and the displayed results belong to that course work.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/bme5012.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/bme5012_hu_9a36ef44735ea255.webp" srcset="https://zerrrrrrro77.github.io/coursework/bme5012_hu_9a36ef44735ea255.webp 400w, https://zerrrrrrro77.github.io/coursework/bme5012_hu_f321c217b203c83d.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1160" height="570" alt="Two rows of retinal images and vessel masks from the course poster." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 3 from our poster. Each row shows the input, reference mask, baseline prediction, and our prediction.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/bme5012-architecture.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_623b3468573d1195.webp" srcset="https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_623b3468573d1195.webp 400w, https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_c939c4428c63430b.webp 800w, https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_c172396cd53bafc1.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1536" height="827" alt="Pretraining and downstream fine-tuning stages from the team poster." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 1 from the course poster shows the learning pipeline.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>Advanced Artificial Intelligence</title><link>https://zerrrrrrro77.github.io/coursework/cse5001/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cse5001/</guid><description>&lt;p&gt;We studied classification of high-dimensional tabular data with few examples across domains. I implemented preprocessing and stability selection, then combined TabPFN and CatBoost for the within-domain classification task.&lt;/p&gt;
+&lt;p&gt;My preprocessing covered missing-value imputation, outlier handling, constant-feature removal, and standardization. Feature selection first narrowed candidates with mutual information, then examined selection stability under repeated sampling to reduce dependence on accidental correlations.&lt;/p&gt;
+&lt;p&gt;For the in-domain task, we combined TabPFN models using selected and broader feature sets with regularized CatBoost. My teammate handled the domain-adaptation components, including CORAL and optimal transport. The second figure shows that team analysis, while my contributions were preprocessing, feature selection, and the in-domain ensemble.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5001.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cse5001_hu_b682ead5b8925916.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5001_hu_b682ead5b8925916.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5001_hu_c2822180654ea31a.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5001_hu_ffc0ddbe542d4c8d.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1200" height="800" alt="Selection probability paths for candidate features in the tabular classification project." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 1 from our report. I used stability selection to examine which features kept being selected across samples.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_bf3ce42afa7ff7d8.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_bf3ce42afa7ff7d8.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_8141860929803c9e.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_de440795cb78093a.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1600" height="700" alt="Source and target feature distributions before and after alignment." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Domain-alignment visualization from our team report. This component was handled by my teammate.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>Advanced Nonlinear Optimization</title><link>https://zerrrrrrro77.github.io/coursework/eee5021/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/eee5021/</guid><description>&lt;p&gt;A classmate and I modeled last-mile delivery on the road network of Shenzhen’s Nanshan District. We studied trade-offs among distance, priority-weighted delays, and severe service violations using a hybrid of genetic algorithms, particle swarm optimization, and simulated annealing, alongside a hybrid NSGA-III approach.&lt;/p&gt;
+&lt;p&gt;The delivery problem combines interacting objectives. Shorter distance, lower priority-weighted delay, and fewer severe service violations can favor different routes and stop sequences. We compared a hybrid of GA, PSO, and SA with NSGA-III under the same road-network and task settings.&lt;/p&gt;
+&lt;p&gt;Route maps explain vehicle movement, while candidate solutions and the Pareto front show trade-offs in objective space. Together they connect the optimization procedure with differences in efficiency and service quality. These experiments are course simulations.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/eee5021.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/eee5021_hu_da14ac831fbf1320.webp" srcset="https://zerrrrrrro77.github.io/coursework/eee5021_hu_da14ac831fbf1320.webp 400w, https://zerrrrrrro77.github.io/coursework/eee5021_hu_16f628105d53f9a6.webp 800w, https://zerrrrrrro77.github.io/coursework/eee5021_hu_383cb04e75c5fda1.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1343" height="629" alt="Three maps of simulated delivery routes on the Nanshan road network." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 6 from our report. Plotting delivery plans on the same road network reveals differences in routes and stop order.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/eee5021-optimization.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_be6a40db868bb90e.webp" srcset="https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_be6a40db868bb90e.webp 400w, https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_42890fff0b75fbcd.webp 800w, https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_31d27347a5d15cad.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="2400" height="1491" alt="Pipeline from input data to optimization, routes, and a Pareto front." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 2 from the team report shows the optimization pipeline.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/eee5021-pareto.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/eee5021-pareto_hu_d1eb5b63552559e5.webp" srcset="https://zerrrrrrro77.github.io/coursework/eee5021-pareto_hu_d1eb5b63552559e5.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
+width="614" height="500" alt="Candidate Pareto solutions in three-dimensional objective space." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Pareto visualization from the team report shows trade-offs between objectives.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>Operating Systems</title><link>https://zerrrrrrro77.github.io/coursework/cs302/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs302/</guid><description>&lt;p&gt;In three assignments I traced address translation, bounds checks, and page-fault handling. I also compared polling with interrupts and examined how programmed I/O and direct memory access move data between devices and memory.&lt;/p&gt;
+&lt;p&gt;The address-translation assignment follows how page-table indices and the page offset locate physical memory. The page-fault assignment then traces what happens when a page is absent, including validity checks, loading, mapping updates, and resuming the instruction.&lt;/p&gt;
+&lt;p&gt;The I/O work compares CPU polling with device interrupts and examines the division of work between programmed data transfer and DMA. The address split below comes from an assignment example, and the flow diagram summarizes my page-fault notes.&lt;/p&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs302.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs302_hu_39d5e9bd0ccd1f02.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs302_hu_39d5e9bd0ccd1f02.webp 400w, https://zerrrrrrro77.github.io/coursework/cs302_hu_afdde83e833c9601.webp 800w, https://zerrrrrrro77.github.io/coursework/cs302_hu_6282b0b66aa5aed2.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1522" height="623" alt="The virtual address 0xC302C302 is split into two 10-bit page indices and a 12-bit offset." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Redrawn from my fourth assignment. The page-table indices are 780 and 44, and the offset is 770.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[Access a page] --&gt; B{Page present in memory}
+B --&gt;|Yes| C[Translate and access]
+B --&gt;|No| D[Raise a page fault]
+D --&gt; E{Valid memory access}
+E --&gt;|Yes| F[Load the page and update its mapping]
+E --&gt;|No| H[Report an access error]
+F --&gt; G[Restart the interrupted instruction]
+&lt;/div&gt;</description></item><item><title>Software Engineering</title><link>https://zerrrrrrro77.github.io/coursework/cs304/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs304/</guid><description>&lt;p&gt;For the SUSTech Academic Assistant, I set up the Vue 3 and TypeScript front end with routing and Pinia state management. I built the sign-in, registration, and password-reset forms and their API calls. In a separate course exercise, I configured a Jenkins pipeline to build Teedy with Maven.&lt;/p&gt;
+&lt;p&gt;The team design includes course information, study advice, and consultation features. My front-end work focused on the application structure and account flows, connecting Vue components, routing, Pinia state, and API requests. Sign-in, registration, and password reset each require their own inputs, validation, and navigation.&lt;/p&gt;
+&lt;p&gt;The three figures show the initial states of those account forms. A separate Teedy exercise connected Maven builds to Jenkins, extending the course work from local development to automated builds.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs304.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs304_hu_ac8bdf35176a40c9.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs304_hu_ac8bdf35176a40c9.webp 400w, https://zerrrrrrro77.github.io/coursework/cs304_hu_1fb650cd1c997ac8.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1100" height="605" alt="The academic assistant’s sign-in form with empty account, password, and verification fields." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Screenshot of the Vue frontend I worked on. The form was captured locally with all fields empty.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs304-registration.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs304-registration_hu_ec79600a8013d802.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs304-registration_hu_ec79600a8013d802.webp 400w, https://zerrrrrrro77.github.io/coursework/cs304-registration_hu_64d1bff2a2bd5cb.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1100" height="574" alt="Academic Assistant registration form with step indicators." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Registration screen rendered from the original Vue front end with empty fields.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs304-password.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs304-password_hu_22e4bd139f3a2eb3.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs304-password_hu_22e4bd139f3a2eb3.webp 400w, https://zerrrrrrro77.github.io/coursework/cs304-password_hu_768f6bbb6b4c3566.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1000" height="554" alt="Academic Assistant password-reset form." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Password-reset screen rendered from the original Vue front end with empty fields.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>Multimedia Information Processing</title><link>https://zerrrrrrro77.github.io/coursework/cs330/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs330/</guid><description>&lt;p&gt;Our team built a WeChat Mini Program prototype for retrieving and matching anterior-segment OCT images. I co-designed the interface and worked on the interactions for single-image input, paired-image input, and the results screens.&lt;/p&gt;
+&lt;p&gt;The front end provides two input flows. Single-image mode takes an anterior-segment OCT image for retrieval, while paired-image mode takes two images and displays a comparison. The pages connect image selection, upload, request submission, and output presentation.&lt;/p&gt;
+&lt;p&gt;My contributions covered visual interface design and interactions between these pages. The mode selector, input screens, and results screens form the Mini Program prototype presented in our final team demonstration.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs330.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs330_hu_3cccc59628ec995e.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs330_hu_3cccc59628ec995e.webp 400w, https://zerrrrrrro77.github.io/coursework/cs330_hu_a94cf3ab5bd1ec37.webp 800w, https://zerrrrrrro77.github.io/coursework/cs330_hu_8520e896be21aa24.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1711" height="839" alt="Three mini-program screens show paired anterior-segment OCT upload, preview, and matching." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Three interface excerpts from our final presentation show how a pair of OCT images moves from upload to the matching screen.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs330-mode-selection.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs330-mode-selection_hu_ae83bc64a726ed55.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs330-mode-selection_hu_ae83bc64a726ed55.webp 400w, https://zerrrrrrro77.github.io/coursework/cs330-mode-selection_hu_da618f28a1a730e6.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1109" height="2400" alt="Mini Program entry points for single-image and paired-image modes." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Mode selector from the final presentation, connected to the image-input and results screens.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>Artificial Intelligence</title><link>https://zerrrrrrro77.github.io/coursework/cs303/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs303/</guid><description>&lt;p&gt;In a lab I explored how a heuristic guides A* graph search. My three projects covered information exposure in social networks, learning from data, and knowledge graph recommendation. I evaluated the recommender with AUC and nDCG.&lt;/p&gt;
+&lt;p&gt;The three projects span search and optimization, supervised learning and retrieval, and recommendation. The exposure project studies choices in a network-propagation setting. The learning project implements softmax regression, nearest-neighbor search, and feature selection. The knowledge-graph project combines user preferences with graph information.&lt;/p&gt;
+&lt;p&gt;Each project uses its own evaluation setting. For recommendation, AUC and nDCG examine discrimination and ranking. The two figures come from Project 2 and show the role of feature selection and the query-image retrieval flow.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs303.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs303_hu_275e8696c55a0231.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs303_hu_275e8696c55a0231.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
+width="790" height="225" alt="The course report’s flowchart links image repositories, feature selection, a model, and retrieved images." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 4 from my second project report shows how feature selection fits into the image-retrieval workflow.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs303-retrieval.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs303-retrieval_hu_4fa1feee60275d16.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs303-retrieval_hu_4fa1feee60275d16.webp 400w, https://zerrrrrrro77.github.io/coursework/cs303-retrieval_hu_569adc89ffadae1a.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="837" height="193" alt="A query image enters the retrieval model and returns an image identifier." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 3 from the second project report shows the retrieval flow.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>Computer Networks</title><link>https://zerrrrrrro77.github.io/coursework/cs305/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs305/</guid><description>&lt;p&gt;Our team built an HTTP file server and inspected its requests and responses with Wireshark. I contributed to request dispatch, cookie-based session handling, and the web interface for browsing files.&lt;/p&gt;
+&lt;p&gt;The server parses HTTP methods, paths, headers, and bodies, then routes requests to file browsing, downloading, uploading, or deletion. Cookies and session identifiers connect successive requests, while connection management handles multiple clients and persistent connections.&lt;/p&gt;
+&lt;p&gt;I contributed to routing, sessions, and the file-browsing interface. The team inspected HEAD, GET, and POST exchanges in packet captures. The second figure is a POST-dispatch example from the team presentation, connecting the code with observable network behavior.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs305.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs305_hu_9cf0ad0d3f292976.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs305_hu_9cf0ad0d3f292976.webp 400w, https://zerrrrrrro77.github.io/coursework/cs305_hu_43616ca78516ad9d.webp 800w, https://zerrrrrrro77.github.io/coursework/cs305_hu_1df086764f5fc495.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="2400" height="486" alt="A Wireshark trace pairs local HTTP requests with the server’s status responses." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Excerpt from the trace in our presentation. It shows how the server responded to HEAD, GET, and POST requests.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs305-routing.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs305-routing_hu_a56a29d97281b494.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs305-routing_hu_a56a29d97281b494.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
+width="582" height="316" alt="Code routes POST requests to upload or delete handlers based on the path." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;POST-dispatch code excerpt from the team presentation.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>Object-oriented Analysis and Design</title><link>https://zerrrrrrro77.github.io/coursework/cs309/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs309/</guid><description>&lt;p&gt;I helped develop the Vue 3 front end for SUSTech’s graduate housing system. I worked on the team dashboard, dormitory search and comments, and connected the student-facing team APIs so students could find groups, apply to join, and browse dormitories.&lt;/p&gt;
+&lt;p&gt;The system organizes graduate housing around student teams and dormitory information. Students can browse teams, apply to join, search dormitories, and read comments. The front end turns team state, housing data, and API responses into usable screens.&lt;/p&gt;
+&lt;p&gt;I worked on the team dashboard, dormitory search and comments, and student-facing team APIs. The use-case figure describes the team’s role and feature design. The flow diagram summarizes the main student operations from those use cases.&lt;/p&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs309.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs309_hu_83e6115cb76b070b.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs309_hu_83e6115cb76b070b.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
+width="691" height="393" alt="A dormitory-selection use-case diagram separates student actions from administrative actions." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Use-case diagram from our proposal. Students search, save, review, and select dorms, while administrators maintain the listings.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[Student entry] --&gt; B[Browse teams and apply]
+A --&gt; C[Search dormitories and comments]
+B --&gt; D[Team state and members]
+C --&gt; E[Housing information and conditions]
+D --&gt; F[Team-based housing selection]
+E --&gt; F
+&lt;/div&gt;</description></item><item><title>Computer Organization</title><link>https://zerrrrrrro77.github.io/coursework/cs202/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs202/</guid><description>&lt;p&gt;Our team designed a single-cycle MIPS processor. I co-designed the CPU hardware and implemented the UART, seven-segment display, and VGA interfaces that connected it to the board’s peripherals.&lt;/p&gt;
+&lt;p&gt;The processor project connects instruction execution with peripherals. A single-cycle datapath coordinates instruction fetch, decoding, arithmetic, memory access, and write-back under the relevant control signals. Peripheral interfaces connect the program with board-level inputs and outputs.&lt;/p&gt;
+&lt;p&gt;I co-designed the CPU hardware and implemented UART, seven-segment, and VGA interfaces. The report preserves both synthesized circuit diagrams and hardware display photographs, linking the module structure with observable output.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs202.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs202.webp"
+width="307" height="102" alt="A close-up of the FPGA board’s seven-segment output display." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;The onboard display as shown in our report. The seven-segment display was one of the peripherals I implemented for the MIPS processor.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs202-cpu-design.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_99eaff3d432b21b1.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_99eaff3d432b21b1.webp 400w, https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_abc004c679ddebad.webp 800w, https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_c0bfe8d0513a1b6c.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1288" height="1022" alt="Synthesized module connections for the single-cycle CPU." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Synthesized CPU circuit from the team report.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs202-vga.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs202-vga_hu_7413fcf9672e6944.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs202-vga_hu_7413fcf9672e6944.webp 400w, https://zerrrrrrro77.github.io/coursework/cs202-vga_hu_644794e300d686d5.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1109" height="2400" alt="Photograph of VGA output from the FPGA project." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;VGA output recorded in the team report.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>Computer System Design and Applications A</title><link>https://zerrrrrrro77.github.io/coursework/cs209a/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs209a/</guid><description>&lt;p&gt;I built a JavaFX chat application with sockets and a multithreaded server for private messages, group conversations, and file transfers. For our two-person final project on Java questions on Stack Overflow, I analyzed and visualized answer counts, resolution times, and user participation.&lt;/p&gt;
+&lt;p&gt;The chat application connects interface events with network communication. Clients collect input and display messages, while the server maintains connections and routes private and group conversations. File transfer adds another payload type. Threaded processing and interface updates are central implementation concerns.&lt;/p&gt;
+&lt;p&gt;The separate final project analyzes Stack Overflow data. I handled statistics and visualization of answers, resolution times, and participation. The chart uses the sample recorded in our report, and the flow diagram summarizes the chat client, message, and server modules.&lt;/p&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs209a.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs209a_hu_3d4959bf3baffc14.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs209a_hu_3d4959bf3baffc14.webp 400w, https://zerrrrrrro77.github.io/coursework/cs209a_hu_89c3edc05713de92.webp 800w, https://zerrrrrrro77.github.io/coursework/cs209a_hu_bda7c5c788479cc4.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1522" height="623" alt="Of 500 Java questions in the course sample, 168 received an answer and 332 did not." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Replotted from our report on a sample of 500 Stack Overflow Java questions. I handled the analysis and visualization.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[JavaFX client] --&gt; B[Message objects and sockets]
+B --&gt; C[Multithreaded server]
+C --&gt; D{Message type}
+D --&gt; E[Private-message recipient]
+D --&gt; F[Group members]
+E --&gt; G[Receive and update the interface]
+F --&gt; G
+&lt;/div&gt;</description></item><item><title>C/C++ Program Design</title><link>https://zerrrrrrro77.github.io/coursework/cs205/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs205/</guid><description>&lt;p&gt;I built a command-line multiplier for numbers in scientific notation, then extended it into an expression calculator with variables and operator precedence. I went on to write a matrix library in C, explore OpenMP and SIMD for multiplication, and implement a templated C++ matrix class with overloaded operators.&lt;/p&gt;
+&lt;p&gt;The multiplier handles integer, decimal, and scientific-notation inputs, then validates, computes, and formats the result. The expression calculator adds variables and operator precedence, extending input from two operands to structured expressions.&lt;/p&gt;
+&lt;p&gt;The matrix projects shift attention to representation, memory management, and performance. The C version organizes matrix data and operations, optimization experiments explore OpenMP and SIMD, and the C++ version uses templates for different element types. The flow diagram summarizes the initial multiplier assignment.&lt;/p&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs205.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs205_hu_954f6ea30e4605e5.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs205_hu_954f6ea30e4605e5.webp 400w, https://zerrrrrrro77.github.io/coursework/cs205_hu_b13fb0789ffa38.webp 800w, https://zerrrrrrro77.github.io/coursework/cs205_hu_49cc6d63f561e57.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1522" height="623" alt="Two course-report inputs are paired with their normalized scientific notation." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Examples from my multiplier report, redrawn to show how the program normalizes the input notation.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[Read two operands] --&gt; B[Validate input format]
+B --&gt; C[Normalize values and exponents]
+C --&gt; D[Perform multiplication]
+D --&gt; E[Normalize digits and exponent]
+E --&gt; F[Apply the requested output format]
+&lt;/div&gt;</description></item><item><title>Digital Logic</title><link>https://zerrrrrrro77.github.io/coursework/cs207/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs207/</guid><description>&lt;p&gt;Our team built a driving project on the EGO1 FPGA board with manual and automatic modes. I drew the state diagram and designed and implemented the VGA display module.&lt;/p&gt;
+&lt;p&gt;The driving project organizes direction, operating modes, and idle behavior as a finite-state machine. Input signals trigger transitions, and output logic maps state to control and display information. The state diagram makes the permitted transitions explicit.&lt;/p&gt;
+&lt;p&gt;My VGA module turns project state into visible screen information, coordinating synchronization, pixel scanning, and display content. The state diagram and VGA circuit show the behavioral design and its display implementation.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs207.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs207_hu_85c4f0b45b983504.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs207_hu_85c4f0b45b983504.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
+width="708" height="1029" alt="State diagram of the FPGA driving project, with manual, semi-automatic, and automatic modes." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;State diagram from our report. Turning, moving forward, reversing, and waiting appear as distinct states.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs207-vga-circuit.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs207-vga-circuit.webp"
+width="325" height="745" alt="Circuit connections for the driving project VGA module." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;VGA-related circuit on page 22 of the team report.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>Principles of Database Systems</title><link>https://zerrrrrrro77.github.io/coursework/cs307/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs307/</guid><description>&lt;p&gt;We designed a database for a container shipping company. I co-designed and drew the entity–relationship diagram, designed database user provisioning and access permissions, and helped specify the core API.&lt;/p&gt;
+&lt;p&gt;The project starts from entities and relationships in container shipping, expresses them in an E–R diagram, and translates them into relational tables, keys, and constraints. This connects the business description with a database structure and its query and operation interfaces.&lt;/p&gt;
+&lt;p&gt;I co-designed and drew the E–R diagram, designed users and permissions, and helped specify the core API. The figures show conceptual and relational designs, following the transition from business modeling to implementation.&lt;/p&gt;
+&lt;div class="figure-gallery"&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs307.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs307_hu_c3a9ef0bf1dcc99e.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs307_hu_c3a9ef0bf1dcc99e.webp 400w, https://zerrrrrrro77.github.io/coursework/cs307_hu_499c13e96b8e957b.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="1016" height="884" alt="Entity–relationship diagram for the container-shipping database." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Figure 1 from our second project report. I helped design and draw the E–R model that informed the database schema.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs307-relations.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_3a2a5667d5429971.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_3a2a5667d5429971.webp 400w, https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_1e93af609d485b6d.webp 800w, https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_8aa38b0baf2da473.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1734" height="1800" alt="Relational database structure derived from the business entities." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Relational design on page 6 of the second project report.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;</description></item><item><title>Introduction to Computer Programming A</title><link>https://zerrrrrrro77.github.io/coursework/cs102a/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/coursework/cs102a/</guid><description>&lt;p&gt;A classmate and I built a chess game in Java Swing. I wrote the game-loading logic and wired up the controls for saving, loading, and undoing moves on the board.&lt;/p&gt;
+&lt;p&gt;The chess project combines piece representations, board state, game control, and a Swing interface. User actions enter through the window, the controller connects controls to board changes, and piece classes represent the behavior of different pieces.&lt;/p&gt;
+&lt;p&gt;I implemented game loading and connected save, load, and undo controls. These features move information between files, internal state, and the displayed board. The diagram summarizes the window, controller, and board components alongside the reconstructed opening position.&lt;/p&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs102a.webp" title="View full-size figure"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs102a_hu_8e72b9317e2f4cb2.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs102a_hu_8e72b9317e2f4cb2.webp 400w, https://zerrrrrrro77.github.io/coursework/cs102a_hu_693167d42f219ff1.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
+width="800" height="800" alt="The Java project’s light and dark chess pieces arranged in the starting position." loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Opening position reconstructed with the original piece artwork and board colors from our Swing application.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;div class="mermaid"&gt;flowchart TB
+A[Swing window and controls] --&gt; B[GameController]
+B --&gt; C[Board state and piece components]
+C --&gt; D[Refresh the board]
+B --&gt; E[Load and save game files]
+E --&gt; C
+&lt;/div&gt;</description></item><item><title>Frequency-Aware Diffusion for MRI-to-PET Synthesis in Alzheimer's Disease</title><link>https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/</link><pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/</guid><description>&lt;p&gt;I studied how low-frequency anatomy can guide the reconstruction of higher-frequency detail in synthetic PET. This first-author paper was accepted at the 7th International Conference on Intelligent Medicine and Health (ICIMH 2026).&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
 &lt;a href="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/featured.webp" title="View full-size figure"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/featured_hu_9c2952aab7a78bc2.webp" srcset="https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/featured_hu_9c2952aab7a78bc2.webp 480w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/featured_hu_90725d5a381358a5.webp 800w, https://zerrrrrrro77.github.io/publications/frequency-aware-mri-to-pet/featured_hu_7c2b1157a5d82c90.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
