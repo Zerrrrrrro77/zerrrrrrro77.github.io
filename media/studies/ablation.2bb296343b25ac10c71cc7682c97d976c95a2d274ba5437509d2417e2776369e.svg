@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>OCTA-500  /  Ablation of the two modules</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">OCTA-500  /  Ablation of the two modules</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="37" y="105" font-size="17" fill="#51657f" font-weight="550" text-anchor="start">Configuration</text>
+<text x="362" y="105" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">Dice</text>
+<text x="637" y="105" font-size="18" fill="#087973" font-weight="600" text-anchor="middle">IoU</text>
+<text x="37" y="150" font-size="17" fill="#162b49" font-weight="600" text-anchor="start">U-Net</text>
+<path d="M244 145L394 145" fill="none" stroke="#c9d8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="268" cy="145" r="6" fill="#175cc3" stroke="none"/>
+<text x="413" y="151" font-size="18" fill="#175cc3" font-weight="600" text-anchor="start">88.24</text>
+<path d="M518 145L668 145" fill="none" stroke="#c9d8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="570" cy="145" r="6" fill="#087973" stroke="none"/>
+<text x="687" y="151" font-size="18" fill="#087973" font-weight="600" text-anchor="start">79.04</text>
+<text x="37" y="194" font-size="17" fill="#162b49" font-weight="600" text-anchor="start">Multi-scale only</text>
+<path d="M244 189L394 189" fill="none" stroke="#c9d8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="321" cy="189" r="6" fill="#175cc3" stroke="none"/>
+<text x="413" y="195" font-size="18" fill="#175cc3" font-weight="600" text-anchor="start">88.77</text>
+<path d="M518 189L668 189" fill="none" stroke="#c9d8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="613" cy="189" r="6" fill="#087973" stroke="none"/>
+<text x="687" y="195" font-size="18" fill="#087973" font-weight="600" text-anchor="start">79.91</text>
+<text x="37" y="238" font-size="17" fill="#162b49" font-weight="600" text-anchor="start">Connectivity only</text>
+<path d="M244 233L394 233" fill="none" stroke="#c9d8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="312" cy="233" r="6" fill="#175cc3" stroke="none"/>
+<text x="413" y="239" font-size="18" fill="#175cc3" font-weight="600" text-anchor="start">88.68</text>
+<path d="M518 233L668 233" fill="none" stroke="#c9d8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="606" cy="233" r="6" fill="#087973" stroke="none"/>
+<text x="687" y="239" font-size="18" fill="#087973" font-weight="600" text-anchor="start">79.76</text>
+<text x="37" y="282" font-size="17" fill="#162b49" font-weight="600" text-anchor="start">Both modules</text>
+<path d="M244 277L394 277" fill="none" stroke="#c9d8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="353" cy="277" r="6" fill="#175cc3" stroke="none"/>
+<text x="413" y="283" font-size="18" fill="#175cc3" font-weight="600" text-anchor="start">89.09</text>
+<path d="M518 277L668 277" fill="none" stroke="#c9d8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="648" cy="277" r="6" fill="#087973" stroke="none"/>
+<text x="687" y="283" font-size="18" fill="#087973" font-weight="600" text-anchor="start">80.59</text>
+<path d="M244 304L394 304" fill="none" stroke="#51657f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="244" y="331" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">88</text>
+<text x="319" y="331" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">88.75</text>
+<text x="394" y="331" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">89.5</text>
+<path d="M518 304L668 304" fill="none" stroke="#51657f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="518" y="331" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">78</text>
+<text x="593" y="331" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">79.5</text>
+<text x="668" y="331" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">81</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>Dormitory selection  /  A team with no room assigned yet</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">Dormitory selection  /  A team with no room assigned yet</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="38" y="90" width="343" height="237" rx="14" fill="#fff" stroke="#c9d8e9"/>
+<text x="58" y="129" font-size="23" fill="#162b49" font-weight="600" text-anchor="start">Team</text>
+<circle cx="78" cy="182" r="23" fill="#dcf4f0" stroke="none"/>
+<circle cx="78" cy="175" r="6" fill="#087973" stroke="none"/>
+<path d="M66 194q12 -19 24 0" fill="none" stroke="#087973" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="139" cy="182" r="23" fill="#e4efff" stroke="none"/>
+<circle cx="139" cy="175" r="6" fill="#175cc3" stroke="none"/>
+<path d="M127 194q12 -19 24 0" fill="none" stroke="#175cc3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="200" cy="182" r="23" fill="#e4efff" stroke="none"/>
+<circle cx="200" cy="175" r="6" fill="#175cc3" stroke="none"/>
+<path d="M188 194q12 -19 24 0" fill="none" stroke="#175cc3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58" y="244" font-size="17" fill="#51657f" font-weight="500" text-anchor="start">Leader  ·  Members  ·  Capacity</text>
+<rect x="56" y="265" width="305" height="44" rx="9" fill="#e4efff" stroke="none"/>
+<text x="208.5" y="293" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">Team status</text>
+<path d="M388 209L413 209" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M406 203l7 6 -7 6" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="419" y="90" width="343" height="237" rx="14" fill="#fff" stroke="#c9d8e9"/>
+<text x="439" y="129" font-size="23" fill="#162b49" font-weight="600" text-anchor="start">Room</text>
+<text x="439" y="167" font-size="17" fill="#51657f" font-weight="500" text-anchor="start">Zone</text>
+<text x="718" y="167" font-size="17" fill="#51657f" font-weight="500" text-anchor="start">—</text>
+<text x="439" y="200" font-size="17" fill="#51657f" font-weight="500" text-anchor="start">Building</text>
+<text x="718" y="200" font-size="17" fill="#51657f" font-weight="500" text-anchor="start">—</text>
+<text x="439" y="233" font-size="17" fill="#51657f" font-weight="500" text-anchor="start">Room number</text>
+<text x="718" y="233" font-size="17" fill="#51657f" font-weight="500" text-anchor="start">—</text>
+<rect x="438" y="265" width="305" height="44" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="590.5" y="293" font-size="18" fill="#087973" font-weight="600" text-anchor="middle">Choose a room</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>FA-Diff  /  Reconstruction error by frequency band</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">FA-Diff  /  Reconstruction error by frequency band</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="100" font-size="18" fill="#51657f" font-weight="600" text-anchor="start">NMAE ↓</text>
+<text x="286" y="100" font-size="17" fill="#162b49" font-weight="600" text-anchor="middle">Spatial</text>
+<text x="474" y="100" font-size="17" fill="#162b49" font-weight="600" text-anchor="middle">Low frequency</text>
+<text x="662" y="100" font-size="17" fill="#162b49" font-weight="600" text-anchor="middle">High frequency</text>
+<text x="37" y="139" font-size="17" fill="#162b49" font-weight="600" text-anchor="start">Backbone</text>
+<rect x="195" y="114" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="285" y="141" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">3.188</text>
+<rect x="383" y="114" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="473" y="141" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">2.509</text>
+<rect x="571" y="114" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="661" y="141" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">1.694</text>
+<text x="37" y="185" font-size="17" fill="#162b49" font-weight="600" text-anchor="start">CFAM only</text>
+<rect x="195" y="160" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="285" y="187" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">3.086</text>
+<rect x="383" y="160" width="180" height="40" rx="6" fill="#dcf4f0" stroke="none"/>
+<text x="473" y="187" font-size="18" fill="#087973" font-weight="700" text-anchor="middle">2.383</text>
+<rect x="571" y="160" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="661" y="187" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">1.704</text>
+<text x="37" y="231" font-size="17" fill="#162b49" font-weight="600" text-anchor="start">HFEL only</text>
+<rect x="195" y="206" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="285" y="233" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">3.169</text>
+<rect x="383" y="206" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="473" y="233" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">2.529</text>
+<rect x="571" y="206" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="661" y="233" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">1.658</text>
+<text x="37" y="277" font-size="17" fill="#162b49" font-weight="600" text-anchor="start">SFGS only</text>
+<rect x="195" y="252" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="285" y="279" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">3.154</text>
+<rect x="383" y="252" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="473" y="279" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">2.466</text>
+<rect x="571" y="252" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="661" y="279" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">1.688</text>
+<text x="37" y="323" font-size="17" fill="#175cc3" font-weight="600" text-anchor="start">FA-Diff</text>
+<rect x="195" y="298" width="180" height="40" rx="6" fill="#dcf4f0" stroke="none"/>
+<text x="285" y="325" font-size="18" fill="#087973" font-weight="700" text-anchor="middle">3.081</text>
+<rect x="383" y="298" width="180" height="40" rx="6" fill="#e4efff" stroke="none"/>
+<text x="473" y="325" font-size="18" fill="#162b49" font-weight="400" text-anchor="middle">2.455</text>
+<rect x="571" y="298" width="180" height="40" rx="6" fill="#dcf4f0" stroke="none"/>
+<text x="661" y="325" font-size="18" fill="#087973" font-weight="700" text-anchor="middle">1.645</text>
+</svg>

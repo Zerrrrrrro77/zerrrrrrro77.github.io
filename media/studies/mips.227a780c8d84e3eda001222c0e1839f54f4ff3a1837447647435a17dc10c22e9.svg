@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>Memory-mapped output  /  One word, two interpretations</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">Memory-mapped output  /  One word, two interpretations</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="100" font-size="20" fill="#162b49" font-weight="600" text-anchor="middle">16-bit input   ·   0xFFFE</text>
+<rect x="82" y="115" width="36" height="40" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="100" y="141" font-size="18" fill="#087973" font-weight="600" text-anchor="middle">1</text>
+<rect x="122" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="140" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="162" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="180" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="202" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="220" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="242" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="260" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="282" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="300" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="322" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="340" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="362" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="380" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="402" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="420" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="442" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="460" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="482" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="500" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="522" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="540" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="562" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="580" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="602" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="620" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="642" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="660" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1</text>
+<rect x="682" y="115" width="36" height="40" rx="9" fill="#e4efff" stroke="none"/>
+<text x="700" y="141" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">0</text>
+<path d="M400 155V174H208V190M400 174H593V190" fill="none" stroke="#7197c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="41" y="190" width="344" height="148" rx="12" fill="#e4efff" stroke="none"/>
+<text x="213" y="219" font-size="18" fill="#175cc3" font-weight="550" text-anchor="middle">Unsigned</text>
+<text x="213" y="260" font-size="38" fill="#162b49" font-weight="650" text-anchor="middle">65,534</text>
+<text x="213" y="292" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">SEG    0xFFFF_FC50</text>
+<text x="213" y="318" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">VGA    0xFFFF_FC90</text>
+<rect x="415" y="190" width="344" height="148" rx="12" fill="#dcf4f0" stroke="none"/>
+<text x="587" y="219" font-size="18" fill="#087973" font-weight="550" text-anchor="middle">Signed</text>
+<text x="587" y="260" font-size="38" fill="#162b49" font-weight="650" text-anchor="middle">−2</text>
+<text x="587" y="292" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">SEG    0xFFFF_FC52</text>
+<text x="587" y="318" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">VGA    0xFFFF_FC92</text>
+</svg>

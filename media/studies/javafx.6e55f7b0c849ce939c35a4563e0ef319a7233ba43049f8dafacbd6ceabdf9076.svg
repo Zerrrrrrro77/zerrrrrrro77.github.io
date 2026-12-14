@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>Chat client  /  Network events and the UI thread</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">Chat client  /  Network events and the UI thread</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="36" y="87" width="728" height="44" rx="9" fill="#e4efff" stroke="none"/>
+<text x="400" y="115" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">Listener     ·     readObject( )     ·     incoming messages</text>
+<path d="M400 131V156M154 177V156H646V177M400 156V177" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="36" y="177" width="236" height="48" rx="9" fill="#e9eff8" stroke="none"/>
+<text x="154" y="207" font-size="17" fill="#162b49" font-weight="600" text-anchor="middle">Direct message</text>
+<rect x="282" y="177" width="236" height="48" rx="9" fill="#e9eff8" stroke="none"/>
+<text x="400" y="207" font-size="17" fill="#162b49" font-weight="600" text-anchor="middle">Group message</text>
+<rect x="528" y="177" width="236" height="48" rx="9" fill="#e9eff8" stroke="none"/>
+<text x="646" y="207" font-size="17" fill="#162b49" font-weight="600" text-anchor="middle">File prompt</text>
+<path d="M154 225V249H646V225M400 225V249" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 249L400 273" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M394 266l6 7 6 -7" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="36" y="274" width="728" height="54" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="400" y="307" font-size="19" fill="#087973" font-weight="600" text-anchor="middle">Platform.runLater( )     →     JavaFX Application Thread</text>
+</svg>

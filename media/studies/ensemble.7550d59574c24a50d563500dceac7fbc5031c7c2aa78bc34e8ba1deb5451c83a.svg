@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>In-domain classification  /  Three complementary inputs</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">In-domain classification  /  Three complementary inputs</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="39" y="90" width="258" height="69" rx="10" fill="#fff" stroke="#c9d8e9"/>
+<text x="57" y="118" font-size="18" fill="#162b49" font-weight="600" text-anchor="start">100 features</text>
+<text x="57" y="142" font-size="16" fill="#51657f" font-weight="500" text-anchor="start">Stability ranking</text>
+<path d="M299 124L329 124" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M322 118l7 6 -7 6" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="334" y="90" width="210" height="69" rx="9" fill="#e4efff" stroke="none"/>
+<text x="439" y="130.5" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">TabPFN specialist</text>
+<path d="M544 124H576V206" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="39" y="172" width="258" height="69" rx="10" fill="#fff" stroke="#c9d8e9"/>
+<text x="57" y="200" font-size="18" fill="#162b49" font-weight="600" text-anchor="start">24 × 500 features</text>
+<text x="57" y="224" font-size="16" fill="#51657f" font-weight="500" text-anchor="start">Feature subsets</text>
+<path d="M299 206L329 206" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M322 200l7 6 -7 6" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="334" y="172" width="210" height="69" rx="9" fill="#e4efff" stroke="none"/>
+<text x="439" y="212.5" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">TabPFN average</text>
+<path d="M544 206H576V206" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="39" y="254" width="258" height="69" rx="10" fill="#fff" stroke="#c9d8e9"/>
+<text x="57" y="282" font-size="18" fill="#162b49" font-weight="600" text-anchor="start">200 features</text>
+<text x="57" y="306" font-size="16" fill="#51657f" font-weight="500" text-anchor="start">Stability ranking</text>
+<path d="M299 288L329 288" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M322 282l7 6 -7 6" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="334" y="254" width="210" height="69" rx="9" fill="#e4efff" stroke="none"/>
+<text x="439" y="294.5" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">CatBoost</text>
+<path d="M544 288H576V206" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M576 206L605 206" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M598 200l7 6 -7 6" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="609" y="166" width="154" height="82" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="686" y="213" font-size="19" fill="#087973" font-weight="600" text-anchor="middle">Ensemble</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>English → Chinese translation  /  BLEU on the test split</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">English → Chinese translation  /  BLEU on the test split</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222 88L222 287" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="311" font-size="16" fill="#51657f" font-weight="550" text-anchor="middle">0.0</text>
+<path d="M398 88L398 287" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="398" y="311" font-size="16" fill="#51657f" font-weight="550" text-anchor="middle">0.1</text>
+<path d="M574 88L574 287" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="574" y="311" font-size="16" fill="#51657f" font-weight="550" text-anchor="middle">0.2</text>
+<path d="M750 88L750 287" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="750" y="311" font-size="16" fill="#51657f" font-weight="550" text-anchor="middle">0.3</text>
+<text x="37" y="127" font-size="18" fill="#162b49" font-weight="550" text-anchor="start">Baseline</text>
+<rect x="222" y="102" width="280.9" height="34" rx="4" fill="#51657f" stroke="none"/>
+<text x="515.896" y="126" font-size="18" fill="#162b49" font-weight="600" text-anchor="start">0.1596</text>
+<text x="37" y="196" font-size="18" fill="#162b49" font-weight="550" text-anchor="start">LR + warmup</text>
+<rect x="222" y="171" width="416.06" height="34" rx="4" fill="#175cc3" stroke="none"/>
+<text x="651.0640000000001" y="195" font-size="18" fill="#162b49" font-weight="600" text-anchor="start">0.2364</text>
+<text x="37" y="265" font-size="18" fill="#162b49" font-weight="550" text-anchor="start">d_model = 512</text>
+<rect x="222" y="240" width="419.41" height="34" rx="4" fill="#087973" stroke="none"/>
+<text x="654.408" y="264" font-size="18" fill="#162b49" font-weight="600" text-anchor="start">0.2383</text>
+<text x="38" y="342" font-size="16" fill="#51657f" font-weight="500" text-anchor="start">BLEU on the 0–1 scale. Each configuration builds on the previous row.</text>
+</svg>

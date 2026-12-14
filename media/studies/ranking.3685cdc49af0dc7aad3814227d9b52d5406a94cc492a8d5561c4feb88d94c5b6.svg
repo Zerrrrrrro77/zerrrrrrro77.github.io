@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>Recommendation  /  Two rankings with the same hits</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">Recommendation  /  Two rankings with the same hits</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="112" font-size="18" fill="#51657f" font-weight="500" text-anchor="start">Position</text>
+<text x="233" y="112" font-size="20" fill="#51657f" font-weight="550" text-anchor="middle">1</text>
+<text x="349" y="112" font-size="20" fill="#51657f" font-weight="550" text-anchor="middle">2</text>
+<text x="465" y="112" font-size="20" fill="#51657f" font-weight="550" text-anchor="middle">3</text>
+<text x="581" y="112" font-size="20" fill="#51657f" font-weight="550" text-anchor="middle">4</text>
+<text x="697" y="112" font-size="20" fill="#51657f" font-weight="550" text-anchor="middle">5</text>
+<text x="38" y="174" font-size="19" fill="#162b49" font-weight="600" text-anchor="start">Ranking A</text>
+<rect x="181" y="139" width="103" height="54" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="232.5" y="172" font-size="18" fill="#087973" font-weight="600" text-anchor="middle">Hit</text>
+<rect x="297" y="139" width="103" height="54" rx="9" fill="#ebf0f7" stroke="none"/>
+<text x="348.5" y="172" font-size="18" fill="#51657f" font-weight="600" text-anchor="middle">—</text>
+<rect x="413" y="139" width="103" height="54" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="464.5" y="172" font-size="18" fill="#087973" font-weight="600" text-anchor="middle">Hit</text>
+<rect x="529" y="139" width="103" height="54" rx="9" fill="#ebf0f7" stroke="none"/>
+<text x="580.5" y="172" font-size="18" fill="#51657f" font-weight="600" text-anchor="middle">—</text>
+<rect x="645" y="139" width="103" height="54" rx="9" fill="#ebf0f7" stroke="none"/>
+<text x="696.5" y="172" font-size="18" fill="#51657f" font-weight="600" text-anchor="middle">—</text>
+<text x="38" y="253" font-size="19" fill="#162b49" font-weight="600" text-anchor="start">Ranking B</text>
+<rect x="181" y="218" width="103" height="54" rx="9" fill="#ebf0f7" stroke="none"/>
+<text x="232.5" y="251" font-size="18" fill="#51657f" font-weight="600" text-anchor="middle">—</text>
+<rect x="297" y="218" width="103" height="54" rx="9" fill="#ebf0f7" stroke="none"/>
+<text x="348.5" y="251" font-size="18" fill="#51657f" font-weight="600" text-anchor="middle">—</text>
+<rect x="413" y="218" width="103" height="54" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="464.5" y="251" font-size="18" fill="#087973" font-weight="600" text-anchor="middle">Hit</text>
+<rect x="529" y="218" width="103" height="54" rx="9" fill="#ebf0f7" stroke="none"/>
+<text x="580.5" y="251" font-size="18" fill="#51657f" font-weight="600" text-anchor="middle">—</text>
+<rect x="645" y="218" width="103" height="54" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="696.5" y="251" font-size="18" fill="#087973" font-weight="600" text-anchor="middle">Hit</text>
+<path d="M38 292L758 292" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="328" font-size="17" fill="#51657f" font-weight="500" text-anchor="start">DCG weight</text>
+<text x="233" y="328" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">1.000</text>
+<text x="349" y="328" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">0.631</text>
+<text x="465" y="328" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">0.500</text>
+<text x="581" y="328" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">0.431</text>
+<text x="697" y="328" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">0.387</text>
+</svg>

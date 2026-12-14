@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>Account registration  /  Which event changes the screen?</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">Account registration  /  Which event changes the screen?</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="38" y="88" width="266" height="244" rx="14" fill="#fff" stroke="#c9d8e9"/>
+<text x="61" y="124" font-size="18" fill="#162b49" font-weight="600" text-anchor="start">Password</text>
+<rect x="61" y="143" width="220" height="48" rx="8" fill="#f4f8fc" stroke="#c9d8e9"/>
+<text x="75" y="176" font-size="23" fill="#51657f" font-weight="500" text-anchor="start">•</text>
+<text x="89" y="176" font-size="23" fill="#51657f" font-weight="500" text-anchor="start">•</text>
+<text x="103" y="176" font-size="23" fill="#51657f" font-weight="500" text-anchor="start">•</text>
+<text x="117" y="176" font-size="23" fill="#51657f" font-weight="500" text-anchor="start">•</text>
+<text x="131" y="176" font-size="23" fill="#51657f" font-weight="500" text-anchor="start">•</text>
+<text x="145" y="176" font-size="23" fill="#51657f" font-weight="500" text-anchor="start">•</text>
+<text x="159" y="176" font-size="23" fill="#51657f" font-weight="500" text-anchor="start">•</text>
+<text x="173" y="176" font-size="23" fill="#51657f" font-weight="500" text-anchor="start">•</text>
+<text x="187" y="176" font-size="23" fill="#51657f" font-weight="500" text-anchor="start">•</text>
+<rect x="61" y="207" width="40" height="6" rx="2" fill="#175cc3" stroke="none"/>
+<rect x="106" y="207" width="40" height="6" rx="2" fill="#175cc3" stroke="none"/>
+<rect x="151" y="207" width="40" height="6" rx="2" fill="#175cc3" stroke="none"/>
+<rect x="196" y="207" width="40" height="6" rx="2" fill="#deebff" stroke="none"/>
+<rect x="241" y="207" width="40" height="6" rx="2" fill="#deebff" stroke="none"/>
+<rect x="61" y="252" width="220" height="49" rx="9" fill="#e4efff" stroke="none"/>
+<text x="171" y="282.5" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">Continue</text>
+<path d="M304 165L360 165" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M353 159l7 6 -7 6" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M304 276L360 276" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M353 270l7 6 -7 6" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="363" y="98" width="398" height="107" rx="12" fill="#e4efff" stroke="none"/>
+<text x="384" y="133" font-size="18" fill="#175cc3" font-weight="650" text-anchor="start">Input change</text>
+<text x="384" y="168" font-size="17" fill="#162b49" font-weight="500" text-anchor="start">Watch the field and update the meter</text>
+<rect x="363" y="223" width="398" height="107" rx="12" fill="#dcf4f0" stroke="none"/>
+<text x="384" y="257" font-size="18" fill="#087973" font-weight="650" text-anchor="start">Submit</text>
+<text x="384" y="292" font-size="17" fill="#162b49" font-weight="500" text-anchor="start">Validate the form before sending it</text>
+</svg>

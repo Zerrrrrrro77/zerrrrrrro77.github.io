@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>Game state  /  Eight ranks and one turn marker</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">Game state  /  Eight ranks and one turn marker</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="42" y="84" width="241" height="250" rx="12" fill="#102945" stroke="none"/>
+<text x="62" y="111" font-size="15" fill="#96aacf" font-weight="500" text-anchor="start">1</text>
+<text x="100" y="111" font-size="17" fill="#e6f1ff" font-weight="500" text-anchor="start" font-family="monospace">r n b q k b n r</text>
+<text x="62" y="135" font-size="15" fill="#96aacf" font-weight="500" text-anchor="start">2</text>
+<text x="100" y="135" font-size="17" fill="#e6f1ff" font-weight="500" text-anchor="start" font-family="monospace">p p p p p p p p</text>
+<text x="62" y="159" font-size="15" fill="#96aacf" font-weight="500" text-anchor="start">3</text>
+<text x="100" y="159" font-size="17" fill="#e6f1ff" font-weight="500" text-anchor="start" font-family="monospace">_ _ _ _ _ _ _ _</text>
+<text x="62" y="183" font-size="15" fill="#96aacf" font-weight="500" text-anchor="start">4</text>
+<text x="100" y="183" font-size="17" fill="#e6f1ff" font-weight="500" text-anchor="start" font-family="monospace">_ _ _ _ _ _ _ _</text>
+<text x="62" y="207" font-size="15" fill="#96aacf" font-weight="500" text-anchor="start">5</text>
+<text x="100" y="207" font-size="17" fill="#e6f1ff" font-weight="500" text-anchor="start" font-family="monospace">_ _ _ _ _ _ _ _</text>
+<text x="62" y="231" font-size="15" fill="#96aacf" font-weight="500" text-anchor="start">6</text>
+<text x="100" y="231" font-size="17" fill="#e6f1ff" font-weight="500" text-anchor="start" font-family="monospace">_ _ _ _ _ _ _ _</text>
+<text x="62" y="255" font-size="15" fill="#96aacf" font-weight="500" text-anchor="start">7</text>
+<text x="100" y="255" font-size="17" fill="#e6f1ff" font-weight="500" text-anchor="start" font-family="monospace">P P P P P P P P</text>
+<text x="62" y="279" font-size="15" fill="#96aacf" font-weight="500" text-anchor="start">8</text>
+<text x="100" y="279" font-size="17" fill="#e6f1ff" font-weight="500" text-anchor="start" font-family="monospace">R N B Q K B N R</text>
+<path d="M62 292L256 292" fill="none" stroke="#486183" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="318" font-size="15" fill="#96aacf" font-weight="500" text-anchor="start">9</text>
+<text x="100" y="318" font-size="20" fill="#6fe2d7" font-weight="600" text-anchor="start">w</text>
+<text x="323" y="106" font-size="19" fill="#51657f" font-weight="600" text-anchor="start">Validation before loading</text>
+<rect x="322" y="130" width="75" height="44" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="359.5" y="158" font-size="18" fill="#087973" font-weight="600" text-anchor="middle">103</text>
+<text x="417" y="147" font-size="18" fill="#162b49" font-weight="600" text-anchor="start">Turn marker</text>
+<text x="417" y="171" font-size="17" fill="#51657f" font-weight="500" text-anchor="start">w  /  b</text>
+<rect x="322" y="197" width="75" height="44" rx="9" fill="#e4efff" stroke="none"/>
+<text x="359.5" y="225" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">101</text>
+<text x="417" y="214" font-size="18" fill="#162b49" font-weight="600" text-anchor="start">Board dimensions</text>
+<text x="417" y="238" font-size="17" fill="#51657f" font-weight="500" text-anchor="start">8 rows  ×  8 characters</text>
+<rect x="322" y="264" width="75" height="44" rx="9" fill="#e4efff" stroke="none"/>
+<text x="359.5" y="292" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">102</text>
+<text x="417" y="281" font-size="18" fill="#162b49" font-weight="600" text-anchor="start">Piece symbols</text>
+<text x="417" y="305" font-size="17" fill="#51657f" font-weight="500" text-anchor="start">R N B Q K P  ·  r n b q k p  ·  _</text>
+</svg>

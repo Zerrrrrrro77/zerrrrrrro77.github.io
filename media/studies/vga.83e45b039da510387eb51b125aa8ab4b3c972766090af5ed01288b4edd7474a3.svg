@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>Reading the EGO1 status LEDs</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">Reading the EGO1 status LEDs</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="36" y="89" width="354" height="240" rx="12" fill="#fff" stroke="#c9d8e9"/>
+<text x="53" y="124" font-size="17" fill="#162b49" font-weight="650" text-anchor="start">Drive mode</text>
+<text x="270" y="124" font-size="16" fill="#51657f" font-weight="550" text-anchor="middle">D11</text>
+<text x="343" y="124" font-size="16" fill="#51657f" font-weight="550" text-anchor="middle">D12</text>
+<path d="M50 143L376 143" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="180" font-size="17" fill="#162b49" font-weight="500" text-anchor="start">Manual</text>
+<circle cx="270" cy="173" r="16" fill="#175cc3" stroke="none"/>
+<text x="270" y="179" font-size="17" fill="#fff" font-weight="550" text-anchor="middle">1</text>
+<circle cx="343" cy="173" r="16" fill="#f0f4fa" stroke="none"/>
+<text x="343" y="179" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">0</text>
+<path d="M50 201L376 201" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="238" font-size="17" fill="#162b49" font-weight="500" text-anchor="start">Semi-automatic</text>
+<circle cx="270" cy="231" r="16" fill="#f0f4fa" stroke="none"/>
+<text x="270" y="237" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">0</text>
+<circle cx="343" cy="231" r="16" fill="#175cc3" stroke="none"/>
+<text x="343" y="237" font-size="17" fill="#fff" font-weight="550" text-anchor="middle">1</text>
+<path d="M50 259L376 259" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="296" font-size="17" fill="#162b49" font-weight="500" text-anchor="start">Automatic</text>
+<circle cx="270" cy="289" r="16" fill="#175cc3" stroke="none"/>
+<text x="270" y="295" font-size="17" fill="#fff" font-weight="550" text-anchor="middle">1</text>
+<circle cx="343" cy="289" r="16" fill="#175cc3" stroke="none"/>
+<text x="343" y="295" font-size="17" fill="#fff" font-weight="550" text-anchor="middle">1</text>
+<rect x="409" y="89" width="354" height="240" rx="12" fill="#fff" stroke="#c9d8e9"/>
+<text x="426" y="124" font-size="17" fill="#162b49" font-weight="650" text-anchor="start">Manual mode state</text>
+<text x="643" y="124" font-size="16" fill="#51657f" font-weight="550" text-anchor="middle">D13</text>
+<text x="716" y="124" font-size="16" fill="#51657f" font-weight="550" text-anchor="middle">D14</text>
+<path d="M423 143L749 143" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="429" y="180" font-size="17" fill="#162b49" font-weight="500" text-anchor="start">Not started</text>
+<circle cx="643" cy="173" r="16" fill="#087973" stroke="none"/>
+<text x="643" y="179" font-size="17" fill="#fff" font-weight="550" text-anchor="middle">1</text>
+<circle cx="716" cy="173" r="16" fill="#f0f4fa" stroke="none"/>
+<text x="716" y="179" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">0</text>
+<path d="M423 201L749 201" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="429" y="238" font-size="17" fill="#162b49" font-weight="500" text-anchor="start">Starting</text>
+<circle cx="643" cy="231" r="16" fill="#f0f4fa" stroke="none"/>
+<text x="643" y="237" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">0</text>
+<circle cx="716" cy="231" r="16" fill="#087973" stroke="none"/>
+<text x="716" y="237" font-size="17" fill="#fff" font-weight="550" text-anchor="middle">1</text>
+<path d="M423 259L749 259" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="429" y="296" font-size="17" fill="#162b49" font-weight="500" text-anchor="start">Moving</text>
+<circle cx="643" cy="289" r="16" fill="#087973" stroke="none"/>
+<text x="643" y="295" font-size="17" fill="#fff" font-weight="550" text-anchor="middle">1</text>
+<circle cx="716" cy="289" r="16" fill="#087973" stroke="none"/>
+<text x="716" y="295" font-size="17" fill="#fff" font-weight="550" text-anchor="middle">1</text>
+</svg>

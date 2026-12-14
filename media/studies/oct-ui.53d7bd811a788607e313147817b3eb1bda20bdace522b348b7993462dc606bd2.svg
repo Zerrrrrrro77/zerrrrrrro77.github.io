@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>OCT retrieval  /  Two paths through the mini program</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">OCT retrieval  /  Two paths through the mini program</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="36" y="90" width="350" height="232" rx="14" fill="#fff" stroke="#c9d8e9"/>
+<text x="56" y="128" font-size="19" fill="#162b49" font-weight="650" text-anchor="start">Retrieve a match</text>
+<rect x="56" y="148" width="135" height="96" rx="8" fill="#e4efff" stroke="none"/>
+<path d="M69 200q55 -60 109 0M69 206q55 -54 109 0" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="123" y="232" font-size="16" fill="#162b49" font-weight="550" text-anchor="middle">Input A</text>
+<rect x="229" y="148" width="135" height="96" rx="8" fill="#dcf4f0" stroke="none"/>
+<path d="M242 200q55 -60 109 0M242 206q55 -54 109 0" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="296" y="232" font-size="16" fill="#162b49" font-weight="550" text-anchor="middle">Retrieved</text>
+<path d="M199 198L221 198" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 192l7 6 -7 6" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="211" y="291" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">Display match and score</text>
+<rect x="415" y="90" width="350" height="232" rx="14" fill="#fff" stroke="#c9d8e9"/>
+<text x="435" y="128" font-size="19" fill="#162b49" font-weight="650" text-anchor="start">Compare a pair</text>
+<rect x="435" y="148" width="135" height="96" rx="8" fill="#e4efff" stroke="none"/>
+<path d="M448 200q55 -60 109 0M448 206q55 -54 109 0" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="502" y="232" font-size="16" fill="#162b49" font-weight="550" text-anchor="middle">Input A</text>
+<rect x="608" y="148" width="135" height="96" rx="8" fill="#e4efff" stroke="none"/>
+<path d="M621 200q55 -60 109 0M621 206q55 -54 109 0" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="675" y="232" font-size="16" fill="#162b49" font-weight="550" text-anchor="middle">Input B</text>
+<text x="589" y="206" font-size="23" fill="#175cc3" font-weight="550" text-anchor="middle">+</text>
+<text x="590" y="291" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">Display both inputs and score</text>
+</svg>

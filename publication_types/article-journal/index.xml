@@ -1,4 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Article-Journal | Junjie Lin</title><link>https://zerrrrrrro77.github.io/publication_types/article-journal/</link><atom:link href="https://zerrrrrrro77.github.io/publication_types/article-journal/index.xml" rel="self" type="application/rss+xml"/><description>Article-Journal</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 10 Apr 2026 00:00:00 +0000</lastBuildDate><image><url>https://zerrrrrrro77.github.io/media/sharing.png</url><title>Article-Journal</title><link>https://zerrrrrrro77.github.io/publication_types/article-journal/</link></image><item><title>An automated segmentation and biometry method for mouse axial OCT images based on Longitudinal Intensity Profile Analysis (LIPA) in mouse</title><link>https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/</link><pubDate>Fri, 10 Apr 2026 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/</guid><description>&lt;p&gt;This study uses longitudinal intensity profile analysis to locate ocular structure boundaries in mouse axial OCT images and automate the associated biometric measurements. I am the second author on this paper.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Article-Journal | Junjie Lin</title><link>https://zerrrrrrro77.github.io/publication_types/article-journal/</link><atom:link href="https://zerrrrrrro77.github.io/publication_types/article-journal/index.xml" rel="self" type="application/rss+xml"/><description>Article-Journal</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 10 Apr 2026 00:00:00 +0000</lastBuildDate><image><url>https://zerrrrrrro77.github.io/media/sharing.png</url><title>Article-Journal</title><link>https://zerrrrrrro77.github.io/publication_types/article-journal/</link></image><item><title>An automated segmentation and biometry method for mouse axial OCT images based on Longitudinal Intensity Profile Analysis (LIPA) in mouse</title><link>https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/</link><pubDate>Fri, 10 Apr 2026 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/</guid><description>&lt;p&gt;Ocular biometry starts with locating tissue boundaries along the same axis. As the second author, I contributed to the LIPA method and software, experimental validation, formal analysis, visualization and writing.&lt;/p&gt;
+&lt;h2 id="from-five-interfaces-to-axial-distances"&gt;From five interfaces to axial distances&lt;/h2&gt;
+&lt;p&gt;In axial OCT, a sudden intensity change may indicate either an interface or local noise. The method first identifies the region of interest and constructs an intensity profile along depth. Gradients suggest candidate boundaries. Anatomical ordering then constrains where the next search can start and end.&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
 &lt;a href="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured.webp" title="View full-size figure"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_25a5be28ef5624a2.webp" srcset="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_25a5be28ef5624a2.webp 480w, https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_7ea4f8a4e6dce403.webp 800w, https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_fe728eed4be11e37.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
@@ -6,8 +8,45 @@ width="1566" height="725" alt="An illustrative intensity profile along the depth
 &lt;/a&gt;
 &lt;figcaption&gt;Method schematic based on the published abstract. LIPA uses a longitudinal OCT intensity profile and constrained search windows to locate five tissue interfaces.&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;h2 id="automated-measurement"&gt;Automated measurement&lt;/h2&gt;
-&lt;p&gt;LIPA locates a region of interest, constructs a longitudinal intensity profile, and searches for five interfaces in anatomically constrained windows. Tissue-specific refractive indices are used to calculate axial lengths. This workflow summarizes the published abstract.&lt;/p&gt;
+&lt;p&gt;Adjacent interfaces define different ocular compartments. The algorithm accounts for their refractive indices when converting optical distances into physical lengths. A displaced shared boundary can lengthen one segment and shorten its neighbor, which motivates checking individual components as well as the full axis.&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/biometry.44cbfacd9b4d8b68634d8f63780d37b837ebd13bd7e84f7b7f7b37bf2cab4cdd.svg" title="View full-size diagram"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/biometry.44cbfacd9b4d8b68634d8f63780d37b837ebd13bd7e84f7b7f7b37bf2cab4cdd.svg" alt="Schematic of five interfaces along the optical axis, spanning the cornea, anterior chamber, lens and vitreous." width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;Conceptual diagram based on the published method. Numbers show interface order. Anatomy is schematic and not to scale.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="agreement-across-two-instruments"&gt;Agreement across two instruments&lt;/h2&gt;
+&lt;p&gt;We paired automated and manual measurements from two independent swept-source OCT systems. Pearson correlation assesses co-variation, the intraclass correlation coefficient (ICC) characterizes agreement, and Bland–Altman analysis examines measurement differences for systematic bias.&lt;/p&gt;
+&lt;figure class="study-table"&gt;
+&lt;div role="region" aria-label="Thresholds reported in the abstract. For the second instrument, the table lists the explicitly named lens-thickness result." tabindex="0"&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;System&lt;/th&gt;
+&lt;th style="text-align: right"&gt;Measurement&lt;/th&gt;
+&lt;th style="text-align: right"&gt;Pearson r&lt;/th&gt;
+&lt;th style="text-align: right"&gt;ICC&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Primary&lt;/td&gt;
+&lt;td style="text-align: right"&gt;Axial length and components&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&amp;gt; 0.900&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&amp;gt; 0.900&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Secondary&lt;/td&gt;
+&lt;td style="text-align: right"&gt;Lens thickness&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&amp;gt; 0.950&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&amp;gt; 0.950&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;
+&lt;figcaption&gt;Thresholds reported in the abstract. For the second instrument, the table lists the explicitly named lens-thickness result.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="measurement-workflow"&gt;Measurement workflow&lt;/h2&gt;
 &lt;div class="mermaid"&gt;flowchart TB
 A[Mouse axial OCT] --&gt; B[Locate region of interest]
 B --&gt; C[Construct intensity profile]
@@ -15,7 +54,14 @@ C --&gt; D[Locate five interfaces in constrained windows]
 D --&gt; E[Calculate refractive-index-corrected lengths]
 E --&gt; F[Compare with manual measurements]
 &lt;/div&gt;
-&lt;h2 id="validation"&gt;Validation&lt;/h2&gt;
-&lt;p&gt;Data from two independent swept-source OCT systems were compared with manual measurements using Pearson correlation, intraclass correlation, and Bland–Altman analysis. Both visuals here are method schematics based on the abstract.&lt;/p&gt;
-&lt;p&gt;
-&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;Published online on April 10, 2026 in &lt;em&gt;Experimental Eye Research&lt;/em&gt;, volume 268. See the
+and
+.&lt;/p&gt;
+&lt;aside class="study-reading" aria-label="Further reading"&gt;
+&lt;a href="https://github.com/scikit-image/scikit-image" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;Further reading&lt;/span&gt;
+&lt;strong&gt;scikit-image&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;The profile_line implementation illustrates sampling intensity along a specified line, a useful starting point for understanding the constrained search.&lt;/p&gt;
+&lt;/aside&gt;</description></item></channel></rss>

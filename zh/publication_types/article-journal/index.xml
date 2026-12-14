@@ -1,4 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Article-Journal | 林俊杰</title><link>https://zerrrrrrro77.github.io/zh/publication_types/article-journal/</link><atom:link href="https://zerrrrrrro77.github.io/zh/publication_types/article-journal/index.xml" rel="self" type="application/rss+xml"/><description>Article-Journal</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-Hans</language><lastBuildDate>Fri, 10 Apr 2026 00:00:00 +0000</lastBuildDate><image><url>https://zerrrrrrro77.github.io/media/sharing.png</url><title>Article-Journal</title><link>https://zerrrrrrro77.github.io/zh/publication_types/article-journal/</link></image><item><title>An automated segmentation and biometry method for mouse axial OCT images based on Longitudinal Intensity Profile Analysis (LIPA) in mouse</title><link>https://zerrrrrrro77.github.io/zh/publications/mouse-axial-oct-biometry/</link><pubDate>Fri, 10 Apr 2026 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/publications/mouse-axial-oct-biometry/</guid><description>&lt;p&gt;本文用纵向强度剖面分析定位小鼠轴向 OCT 图像中的眼部结构边界，并实现相关生物参数的自动测量。我是这篇论文的第二作者。&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Article-Journal | 林俊杰</title><link>https://zerrrrrrro77.github.io/zh/publication_types/article-journal/</link><atom:link href="https://zerrrrrrro77.github.io/zh/publication_types/article-journal/index.xml" rel="self" type="application/rss+xml"/><description>Article-Journal</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-Hans</language><lastBuildDate>Fri, 10 Apr 2026 00:00:00 +0000</lastBuildDate><image><url>https://zerrrrrrro77.github.io/media/sharing.png</url><title>Article-Journal</title><link>https://zerrrrrrro77.github.io/zh/publication_types/article-journal/</link></image><item><title>An automated segmentation and biometry method for mouse axial OCT images based on Longitudinal Intensity Profile Analysis (LIPA) in mouse</title><link>https://zerrrrrrro77.github.io/zh/publications/mouse-axial-oct-biometry/</link><pubDate>Fri, 10 Apr 2026 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/publications/mouse-axial-oct-biometry/</guid><description>&lt;p&gt;要从小鼠眼部 OCT 图像中测量眼轴，首先需要沿同一条轴线找到组织边界。我以第二作者参与这项研究，负责 LIPA 方法与软件实现中的部分工作，并参与实验验证、统计分析、可视化和论文撰写。&lt;/p&gt;
+&lt;h2 id="怎样从五个界面得到长度"&gt;怎样从五个界面得到长度&lt;/h2&gt;
+&lt;p&gt;在轴向 OCT 图像中，亮度突变既可能来自组织界面，也可能受局部噪声影响。我参与设计的流程先自适应定位感兴趣区域，再沿深度方向构建强度剖面。强度梯度提供候选边界，结构的先后关系则限制下一次搜索的范围。&lt;/p&gt;
 &lt;figure class="work-figure"&gt;
 &lt;a href="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_25a5be28ef5624a2.webp" srcset="https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_25a5be28ef5624a2.webp 480w, https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_7ea4f8a4e6dce403.webp 800w, https://zerrrrrrro77.github.io/publications/mouse-axial-oct-biometry/featured_hu_fe728eed4be11e37.webp 1200w" sizes="(max-width: 800px) 90vw, 800px"
@@ -6,8 +8,45 @@ width="1566" height="725" alt="示意曲线沿深度方向标出五个小鼠眼�
 &lt;/a&gt;
 &lt;figcaption&gt;根据论文公开摘要绘制的方法示意图。LIPA 沿深度分析 OCT 信号强度，在限定的搜索范围内依次定位五个组织界面。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;h2 id="自动测量流程"&gt;自动测量流程&lt;/h2&gt;
-&lt;p&gt;LIPA 根据解剖先验定位感兴趣区域，构建纵向强度剖面，在动态搜索窗口中依次寻找五个界面，再结合各组织折射率计算轴向长度。下图依据公开摘要梳理这一流程。&lt;/p&gt;
+&lt;p&gt;相邻界面之间的距离对应不同的眼部结构。由于光在不同组织中的传播速度不同，计算几何长度时还需考虑各段的折射率。若相邻两段共用的界面偏移，可能导致其中一段被高估、另一段被低估，因此验证时需要逐项比较。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/biometry.44cbfacd9b4d8b68634d8f63780d37b837ebd13bd7e84f7b7f7b37bf2cab4cdd.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/biometry.44cbfacd9b4d8b68634d8f63780d37b837ebd13bd7e84f7b7f7b37bf2cab4cdd.svg" alt="沿光轴示意五个边界与角膜、前房、晶状体和玻璃体之间的对应关系。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;根据论文所述方法绘制的解剖示意。编号表示界面顺序，图形不按比例绘制。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="怎样验证跨设备的一致性"&gt;怎样验证跨设备的一致性&lt;/h2&gt;
+&lt;p&gt;研究使用两套独立的扫频 OCT 系统，将自动结果与人工测量配对。Pearson 相关衡量两组数值是否同步变化，组内相关系数（ICC）用于评价一致性，Bland–Altman 分析则检查测量差是否存在系统性偏移。&lt;/p&gt;
+&lt;figure class="study-table"&gt;
+&lt;div role="region" aria-label="期刊摘要报告的阈值。第二套设备只列出摘要明确提到的晶状体厚度。" tabindex="0"&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;设备&lt;/th&gt;
+&lt;th style="text-align: right"&gt;测量项&lt;/th&gt;
+&lt;th style="text-align: right"&gt;Pearson r&lt;/th&gt;
+&lt;th style="text-align: right"&gt;ICC&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;主设备&lt;/td&gt;
+&lt;td style="text-align: right"&gt;总眼轴及各组成部分&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&amp;gt; 0.900&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&amp;gt; 0.900&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;第二套设备&lt;/td&gt;
+&lt;td style="text-align: right"&gt;晶状体厚度&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&amp;gt; 0.950&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&amp;gt; 0.950&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;
+&lt;figcaption&gt;期刊摘要报告的阈值。第二套设备只列出摘要明确提到的晶状体厚度。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="测量流程回顾"&gt;测量流程回顾&lt;/h2&gt;
 &lt;div class="mermaid"&gt;flowchart TB
 A[小鼠轴向 OCT] --&gt; B[定位感兴趣区域]
 B --&gt; C[构建纵向强度剖面]
@@ -15,7 +54,14 @@ C --&gt; D[约束窗口内依次定位五个界面]
 D --&gt; E[结合组织折射率计算长度]
 E --&gt; F[与人工测量比较]
 &lt;/div&gt;
-&lt;h2 id="验证方式"&gt;验证方式&lt;/h2&gt;
-&lt;p&gt;研究使用两套独立扫频 OCT 系统的数据，与人工测量比较，通过 Pearson 相关、组内相关系数及 Bland–Altman 分析检查一致性。上述配图为依据摘要整理的方法示意。&lt;/p&gt;
-&lt;p&gt;
-&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;论文于 2026 年 4 月 10 日在线发表，收录于 &lt;em&gt;Experimental Eye Research&lt;/em&gt; 第 268 卷。可查阅
+与
+。&lt;/p&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/scikit-image/scikit-image" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;scikit-image&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;可从 profile_line 的实现了解如何沿指定方向提取图像强度，再与解剖先验约束下的搜索流程对照。&lt;/p&gt;
+&lt;/aside&gt;</description></item></channel></rss>

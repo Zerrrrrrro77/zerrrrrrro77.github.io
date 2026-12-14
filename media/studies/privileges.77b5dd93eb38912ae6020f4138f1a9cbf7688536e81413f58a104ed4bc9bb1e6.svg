@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>Container shipping  /  Selected table privileges</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">Container shipping  /  Selected table privileges</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="37" y="110" font-size="17" fill="#51657f" font-weight="550" text-anchor="start">Database role</text>
+<text x="322" y="110" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">Item</text>
+<text x="448" y="110" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">Transport</text>
+<text x="574" y="110" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">Courier</text>
+<text x="700" y="110" font-size="17" fill="#51657f" font-weight="550" text-anchor="middle">Ship</text>
+<text x="37" y="153" font-size="17" fill="#162b49" font-weight="550" text-anchor="start">Courier</text>
+<rect x="264" y="126" width="116" height="39" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="322" y="151.5" font-size="16" fill="#087973" font-weight="600" text-anchor="middle">R + U</text>
+<rect x="390" y="126" width="116" height="39" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="448" y="151.5" font-size="16" fill="#087973" font-weight="600" text-anchor="middle">R + U</text>
+<rect x="516" y="126" width="116" height="39" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="574" y="151.5" font-size="16" fill="#087973" font-weight="600" text-anchor="middle">R + U</text>
+<rect x="642" y="126" width="116" height="39" rx="9" fill="#edf1f6" stroke="none"/>
+<text x="700" y="151.5" font-size="16" fill="#51657f" font-weight="600" text-anchor="middle">—</text>
+<text x="37" y="201" font-size="17" fill="#162b49" font-weight="550" text-anchor="start">Company manager</text>
+<rect x="264" y="174" width="116" height="39" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="322" y="199.5" font-size="16" fill="#087973" font-weight="600" text-anchor="middle">R + U</text>
+<rect x="390" y="174" width="116" height="39" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="448" y="199.5" font-size="16" fill="#087973" font-weight="600" text-anchor="middle">R + U</text>
+<rect x="516" y="174" width="116" height="39" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="574" y="199.5" font-size="16" fill="#087973" font-weight="600" text-anchor="middle">R + U</text>
+<rect x="642" y="174" width="116" height="39" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="700" y="199.5" font-size="16" fill="#087973" font-weight="600" text-anchor="middle">R + U</text>
+<text x="37" y="249" font-size="17" fill="#162b49" font-weight="550" text-anchor="start">Port officer</text>
+<rect x="264" y="222" width="116" height="39" rx="9" fill="#edf1f6" stroke="none"/>
+<text x="322" y="247.5" font-size="16" fill="#51657f" font-weight="600" text-anchor="middle">—</text>
+<rect x="390" y="222" width="116" height="39" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="448" y="247.5" font-size="16" fill="#087973" font-weight="600" text-anchor="middle">R + U</text>
+<rect x="516" y="222" width="116" height="39" rx="9" fill="#edf1f6" stroke="none"/>
+<text x="574" y="247.5" font-size="16" fill="#51657f" font-weight="600" text-anchor="middle">—</text>
+<rect x="642" y="222" width="116" height="39" rx="9" fill="#edf1f6" stroke="none"/>
+<text x="700" y="247.5" font-size="16" fill="#51657f" font-weight="600" text-anchor="middle">—</text>
+<text x="37" y="297" font-size="17" fill="#162b49" font-weight="550" text-anchor="start">Department manager</text>
+<rect x="264" y="270" width="116" height="39" rx="9" fill="#e4efff" stroke="none"/>
+<text x="322" y="295.5" font-size="16" fill="#175cc3" font-weight="600" text-anchor="middle">R</text>
+<rect x="390" y="270" width="116" height="39" rx="9" fill="#e4efff" stroke="none"/>
+<text x="448" y="295.5" font-size="16" fill="#175cc3" font-weight="600" text-anchor="middle">R</text>
+<rect x="516" y="270" width="116" height="39" rx="9" fill="#e4efff" stroke="none"/>
+<text x="574" y="295.5" font-size="16" fill="#175cc3" font-weight="600" text-anchor="middle">R</text>
+<rect x="642" y="270" width="116" height="39" rx="9" fill="#e4efff" stroke="none"/>
+<text x="700" y="295.5" font-size="16" fill="#175cc3" font-weight="600" text-anchor="middle">R</text>
+<text x="37" y="339" font-size="16" fill="#51657f" font-weight="500" text-anchor="start">R   SELECT              U   UPDATE              —   No grant in this role design</text>
+</svg>

@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>课程学习 | 林俊杰</title><link>https://zerrrrrrro77.github.io/zh/coursework/</link><atom:link href="https://zerrrrrrro77.github.io/zh/coursework/index.xml" rel="self" type="application/rss+xml"/><description>课程学习</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-Hans</language><image><url>https://zerrrrrrro77.github.io/media/sharing.png</url><title>课程学习</title><link>https://zerrrrrrro77.github.io/zh/coursework/</link></image><item><title>深度学习前沿</title><link>https://zerrrrrrro77.github.io/zh/coursework/cse5023/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cse5023/</guid><description>&lt;p&gt;我撰写了一篇关于大型视觉语言模型用于医学视觉问答的课程综述。另一项实验从零实现 PyTorch Transformer，用于英译中和情感分类，并在 CIFAR-10 上比较了 ViT 与 ResNet-50。&lt;/p&gt;
-&lt;p&gt;在 Transformer 实验中，我检查了学习率、warmup、网络层数、注意力头数和隐藏维度对训练的影响，并把不同配置的损失曲线放在一起比较。翻译、情感分类和视觉分类三个任务，提供了观察同类架构在不同输入与目标下表现的机会。&lt;/p&gt;
-&lt;p&gt;课程记录同时包含文献综述和实验报告。医学视觉问答综述梳理应用问题与模型路线，VGGT 课堂汇报则围绕已有论文展开。下面的曲线来自作业二，分别展示视觉模型对照、学习率配置与模型容量实验。&lt;/p&gt;
-&lt;div class="figure-gallery"&gt;
+&lt;h2 id="学习率调度与模型容量哪一步改变了翻译结果"&gt;学习率调度与模型容量，哪一步改变了翻译结果？&lt;/h2&gt;
+&lt;p&gt;英译中实验先以固定学习率 0.0001 训练，再把峰值学习率调到 0.001，并加入 4 个 epoch 的预热。选定调度后，我继续改变层数、注意力头数和隐藏维度。对照实验使用相同的分词和 BLEU 计算方式，先比较验证集，再查看选定配置的测试结果。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/bleu.549b1ca9b96404e2205191a3582bc3d67c23b4bac3dc6400efd728ff0554277f.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/bleu.549b1ca9b96404e2205191a3582bc3d67c23b4bac3dc6400efd728ff0554277f.svg" alt="测试集 BLEU 从 0.1596 提高到 0.2364，进一步将模型宽度增至 512 后达到 0.2383。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;作业二第 1.2 至 1.4 节。测试集 BLEU 沿用报告的 0–1 记法，第三组沿用第二组的学习率配置。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="怎样理解预训练带来的差异"&gt;怎样理解预训练带来的差异&lt;/h2&gt;
+&lt;p&gt;测试集 BLEU 从 0.1596 上升到 0.2364，再将隐藏维度增至 512 后为 0.2383。后一步只增加 0.0019，参数量却约为原配置的 3.6 倍。在这组试验里，学习率与预热的联合调整带来了更大的变化，单独改变哪一项最有效仍需进一步拆分。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5023.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cse5023_hu_45408e138e0b35b8.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5023_hu_45408e138e0b35b8.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5023_hu_9682401cb2b3d980.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5023_hu_83034eafdb4cf2ff.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -9,6 +16,7 @@ width="1740" height="721" alt="ViT 和 ResNet-50 在 CIFAR-10 上的训练损失
 &lt;/a&gt;
 &lt;figcaption&gt;作业二的训练曲线比较了从零训练的 ViT 和预训练的 ResNet-50。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;在 CIFAR-10 上，从头训练的 ViT 最高测试准确率为 69.17%，预训练 ResNet-50 为 96.83%。两组使用的预训练信息不同，差距中同时包含初始化和网络结构的影响。作业还包括情感分类。课程中的医学视觉问答综述与 VGGT 汇报分别梳理了已有的视觉语言模型与三维几何方法。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_2bb707c307832e93.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_2bb707c307832e93.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_28beecf0991f7760.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5023-learning-rates_hu_c870f4bc25947998.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -23,10 +31,24 @@ width="1650" height="825" alt="网络层数、注意力头数及隐藏维度变�
 &lt;/a&gt;
 &lt;figcaption&gt;作业二第 29 页，模型容量实验。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;/div&gt;</description></item><item><title>人脑智能与机器智能</title><link>https://zerrrrrrro77.github.io/zh/coursework/bme5012/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/bme5012/</guid><description>&lt;p&gt;我和组员在课程海报中展示了受人脑视觉启发的多模态视网膜血管自监督学习方法。我们根据血管结构选择遮盖区域，并通过非对称自蒸馏学习不同成像方式之间共有的血管特征。&lt;/p&gt;
-&lt;p&gt;课程项目把结构感知掩码、图像重建和教师—学生学习放进同一预训练思路中。掩码选择利用血管结构信息，学习目标同时关注局部细节和不同视图之间的表示一致性。&lt;/p&gt;
-&lt;p&gt;团队海报按照预训练与下游分割两个阶段展示方案，并用原图、人工标注、基线预测及团队方法的结果进行对照。我在这门课中参与的是团队方案与海报工作，图中的比较对应课程项目的实验展示。&lt;/p&gt;
-&lt;div class="figure-gallery"&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/pytorch/vision" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;TorchVision · Vision Transformer &amp;amp; ResNet&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;可以对照两种模型的实现和预训练权重说明，检查输入预处理与初始化如何影响比较。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>人脑智能与机器智能</title><link>https://zerrrrrrro77.github.io/zh/coursework/bme5012/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/bme5012/</guid><description>&lt;p&gt;我和组员在课程海报中展示了受人脑视觉启发的多模态视网膜血管自监督学习方法。我们根据血管结构选择遮盖区域，并通过非对称自蒸馏学习不同成像方式之间共有的血管特征。&lt;/p&gt;
+&lt;h2 id="为什么优先遮住血管密集的区域"&gt;为什么优先遮住血管密集的区域？&lt;/h2&gt;
+&lt;p&gt;眼底图像里的细血管只占很小的面积。若遮盖区域大多是背景，模型只需复原相对平坦的亮度。我们先从伪标签估计局部血管密度，优先遮住信息较多的区域，迫使模型根据分叉两端的上下文推断中间的结构。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/masking.111651fa192f6c77925043ef93772b4a3f22f60e119a6cce87b630f91621018d.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/masking.111651fa192f6c77925043ef93772b4a3f22f60e119a6cce87b630f91621018d.svg" alt="学生网络从被遮盖的血管图像重建像素，同时学习教师网络在完整视图上提取的特征。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;按 BME5012 课程海报绘制的双分支示意。学生分支接收受扰动的视图，教师分支提供较干净的表征目标。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="局部重建和跨视图一致性"&gt;局部重建和跨视图一致性&lt;/h2&gt;
+&lt;p&gt;海报汇总了 196,205 幅多尺度图像，覆盖眼底彩照、OCTA 与超广角眼底成像。我们把目标拆为像素重建和特征一致性两项。前者对局部细节提供监督，后者要求学生分支在模糊或噪声下仍能接近教师的表示。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/bme5012.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/bme5012_hu_9a36ef44735ea255.webp" srcset="https://zerrrrrrro77.github.io/coursework/bme5012_hu_9a36ef44735ea255.webp 400w, https://zerrrrrrro77.github.io/coursework/bme5012_hu_f321c217b203c83d.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
@@ -34,6 +56,7 @@ width="1160" height="570" alt="两排视网膜图像分别对照人工标注、�
 &lt;/a&gt;
 &lt;figcaption&gt;团队海报图 3。从左至右为原图、人工标注、基线预测与团队方法的预测。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;海报记录的下游分割配置冻结了编码器，可训练参数约占总参数的 7.5%。这个比例描述微调范围，不能据此推算训练时间。观察预测图时，我会同时检查末梢是否缺失，以及相邻支路是否被错误连通。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/bme5012-architecture.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_623b3468573d1195.webp" srcset="https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_623b3468573d1195.webp 400w, https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_c939c4428c63430b.webp 800w, https://zerrrrrrro77.github.io/coursework/bme5012-architecture_hu_c172396cd53bafc1.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -41,10 +64,24 @@ width="1536" height="827" alt="团队海报中预训练和下游微调两个阶�
 &lt;/a&gt;
 &lt;figcaption&gt;课程海报图 1，预训练到分割的完整流程。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;/div&gt;</description></item><item><title>高级人工智能</title><link>https://zerrrrrrro77.github.io/zh/coursework/cse5001/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cse5001/</guid><description>&lt;p&gt;我们研究了高维、小样本表格数据在不同域上的分类。我负责数据预处理和稳定性选择，并在同域分类任务中将 TabPFN 与 CatBoost 的预测集成。&lt;/p&gt;
-&lt;p&gt;我的数据处理部分包括缺失值填补、异常值处理、常量特征过滤与标准化。特征选择先利用互信息缩小候选集合，再通过重复采样检查特征的入选稳定性，减少高维、小样本条件下偶然相关带来的影响。&lt;/p&gt;
-&lt;p&gt;同域任务把关注精选特征的 TabPFN、覆盖更广特征集合的预测和正则化 CatBoost 组合起来。团队另研究了 CORAL 与最优传输等跨域对齐方法，由队友负责该部分。第二张图展示团队的域对齐分析，个人分工对应前面的预处理、特征选择与同域集成。&lt;/p&gt;
-&lt;div class="figure-gallery"&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/facebookresearch/mae" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;Masked Autoencoders&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;原始 MAE 实现提供了随机掩码和重建目标的参照，可以与基于血管密度的区域选择对读。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>高级人工智能</title><link>https://zerrrrrrro77.github.io/zh/coursework/cse5001/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cse5001/</guid><description>&lt;p&gt;我们研究了高维、小样本表格数据在不同域上的分类。我负责数据预处理和稳定性选择，并在同域分类任务中将 TabPFN 与 CatBoost 的预测集成。&lt;/p&gt;
+&lt;h2 id="小样本下特征怎样才算稳定"&gt;小样本下，特征怎样才算稳定？&lt;/h2&gt;
+&lt;p&gt;我先填补缺失值、处理异常值、剔除常量列并标准化，再以互信息筛出 2,000 个候选特征。对 100 组自助采样数据分别拟合随机化 Lasso，记录每个特征被选中的频率。报告采用超过 75% 的入选频率作为稳定性判据。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/ensemble.7550d59574c24a50d563500dceac7fbc5031c7c2aa78bc34e8ba1deb5451c83a.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/ensemble.7550d59574c24a50d563500dceac7fbc5031c7c2aa78bc34e8ba1deb5451c83a.svg" alt="两路 TabPFN 分别使用 100 个精选特征和 24 组各 500 个特征，CatBoost 使用 200 个特征，最后合并预测。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;按团队报告第 3.3 节整理。两路 TabPFN 分别使用精选特征和分组特征，第三路用正则化 CatBoost。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="同域与跨域的证据需要分开看"&gt;同域与跨域的证据需要分开看&lt;/h2&gt;
+&lt;p&gt;我将精选的 100 个特征交给第一路 TabPFN，另一路在 24 组、每组 500 个特征上分别预测并取平均，再加入使用 200 个特征的 CatBoost。在训练集分层五折交叉验证中，单路精选特征模型的准确率和 AUC 分别为 0.8977、0.9481，集成后为 &lt;strong&gt;0.9235、0.9727&lt;/strong&gt;。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5001.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cse5001_hu_b682ead5b8925916.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5001_hu_b682ead5b8925916.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5001_hu_c2822180654ea31a.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5001_hu_ffc0ddbe542d4c8d.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -52,6 +89,7 @@ width="1200" height="800" alt="多条曲线显示候选特征在稳定性选择�
 &lt;/a&gt;
 &lt;figcaption&gt;项目报告图 1。我用稳定性选择检查哪些特征在重复采样后仍被选中。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;跨域部分由队友负责，使用 CORAL 和最优传输等方法。下图是对齐前后的 t-SNE 投影，可以检查两域的分布变化。要判断目标域分类是否改善，仍需带标签的独立评估，不能沿用同域交叉验证的分数。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_bf3ce42afa7ff7d8.webp" srcset="https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_bf3ce42afa7ff7d8.webp 400w, https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_8141860929803c9e.webp 800w, https://zerrrrrrro77.github.io/coursework/cse5001-domain-alignment_hu_de440795cb78093a.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -59,10 +97,24 @@ width="1600" height="700" alt="域对齐前后源域与目标域的特征分布�
 &lt;/a&gt;
 &lt;figcaption&gt;团队报告中的域对齐可视化，该部分由队友负责。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;/div&gt;</description></item><item><title>高级非线性优化技术</title><link>https://zerrrrrrro77.github.io/zh/coursework/eee5021/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/eee5021/</guid><description>&lt;p&gt;我和一位同学用深圳南山区的路网模拟快递末端配送。我们把总里程、按优先级加权的延误和严重服务违约纳入同一模型，并比较了混合启发式算法与 NSGA-III 的优化结果。&lt;/p&gt;
-&lt;p&gt;项目将配送问题表达为多个相互影响的目标。更短的总里程、较低的优先级加权延误和较少的严重服务违约，可能对应不同的路线和停靠顺序。团队在同一路网与任务设置下比较 GA、PSO、SA 组成的混合方法和 NSGA-III。&lt;/p&gt;
-&lt;p&gt;结果通过路线地图、目标空间中的候选解及 Pareto 前沿一起呈现。路线图帮助理解车辆怎样移动，目标空间则显示不同方案在效率与服务质量之间的取舍。这里的路网实验属于课程模拟。&lt;/p&gt;
-&lt;div class="figure-gallery"&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/PriorLabs/TabPFN" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;TabPFN&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;可对照 TabPFN 的表格分类接口，理解向模型提供精选特征和分组特征时输入如何变化。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>高级非线性优化技术</title><link>https://zerrrrrrro77.github.io/zh/coursework/eee5021/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/eee5021/</guid><description>&lt;p&gt;我和一位同学用深圳南山区的路网模拟快递末端配送。我们把总里程、按优先级加权的延误和严重服务违约纳入同一模型，并比较了混合启发式算法与 NSGA-III 的优化结果。&lt;/p&gt;
+&lt;h2 id="为什么最短路线仍会迟到"&gt;为什么最短路线仍会迟到？&lt;/h2&gt;
+&lt;p&gt;每天的模拟订单都有位置与服务时限，优先级还会改变延误的代价。最近邻策略总先走向附近的站点。如果稍远处有一个即将超时的高优先级订单，节省的路程就可能换来更大的加权延误。我们在深圳南山区路网上连续模拟了 365 天，逐日比较不同算法。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/delivery.28fbc92ec4f4cf5d40a8b1df057cf78f997097933f7fc8700b8c2eb0d89c062e.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/delivery.28fbc92ec4f4cf5d40a8b1df057cf78f997097933f7fc8700b8c2eb0d89c062e.svg" alt="在图示的三种策略中，最近邻的平均总距离最短，为 285.32。混合算法的平均加权延误最低，为 16.97。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;团队报告图 5 中三种策略的均值与标准差。两个横轴分别表示总距离和加权延误，沿用原报告的量纲。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="从单条路线到多目标选择"&gt;从单条路线到多目标选择&lt;/h2&gt;
+&lt;p&gt;最近邻策略的平均总距离为 285.32，平均加权延误为 23.96。混合 GA–PSO–SA 算法的两项均值分别为 346.93 和 16.97。按图中的均值计算，混合算法多走了约 21.6% 的路程，加权延误减少了约 29.2%。选择方案时，要看为减少延误可以接受多少额外里程。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/eee5021.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/eee5021_hu_da14ac831fbf1320.webp" srcset="https://zerrrrrrro77.github.io/coursework/eee5021_hu_da14ac831fbf1320.webp 400w, https://zerrrrrrro77.github.io/coursework/eee5021_hu_16f628105d53f9a6.webp 800w, https://zerrrrrrro77.github.io/coursework/eee5021_hu_383cb04e75c5fda1.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -70,6 +122,7 @@ width="1343" height="629" alt="三幅南山区路网图显示课程项目模拟�
 &lt;/a&gt;
 &lt;figcaption&gt;团队报告图 6。在同一路网上比较配送方案，可以看出路线和停靠顺序的差异。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;路线图保留每条路线的空间含义，Pareto 前沿则把总里程、加权延误与严重违约放到同一个目标空间里。使用 NSGA-III 后，可以先排除在各项指标上都不占优势的路线，再按服务要求选择候选解。这些结果来自课程仿真。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/eee5021-optimization.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_be6a40db868bb90e.webp" srcset="https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_be6a40db868bb90e.webp 400w, https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_42890fff0b75fbcd.webp 800w, https://zerrrrrrro77.github.io/coursework/eee5021-optimization_hu_31d27347a5d15cad.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -84,9 +137,24 @@ width="614" height="500" alt="三维目标空间中的 Pareto 候选方案。" l
 &lt;/a&gt;
 &lt;figcaption&gt;团队报告中的 Pareto 前沿可视化，用于比较目标之间的取舍。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;/div&gt;</description></item><item><title>计算机操作系统</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs302/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs302/</guid><description>&lt;p&gt;我在三次作业中分析了操作系统怎样把虚拟地址映射到物理内存、怎样处理缺页，以及设备如何与内存交换数据，并比较了轮询、中断和直接内存访问的适用场景。&lt;/p&gt;
-&lt;p&gt;地址转换作业从虚拟地址的位划分入手，跟踪页表索引和页内偏移如何参与物理地址定位。缺页作业继续分析页面暂不在内存时的处理过程，涉及合法性检查、调入页面、更新映射与恢复指令。&lt;/p&gt;
-&lt;p&gt;设备 I/O 部分比较 CPU 主动查询设备状态与设备通过中断通知 CPU 的过程，再讨论程序控制数据搬运和 DMA 的分工。下面的地址拆分来自作业例题，流程图按缺页作业的内容整理。&lt;/p&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/the-dual-space/pymoo" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;pymoo · NSGA-III&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;可查看参考方向如何引导多目标优化中的种群选择，并对照项目的三目标设计。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>计算机操作系统</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs302/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs302/</guid><description>&lt;p&gt;我在四次作业中分析了操作系统怎样把虚拟地址映射到物理内存、怎样处理缺页，以及设备如何与内存交换数据，并比较了轮询、中断和直接内存访问的适用场景。&lt;/p&gt;
+&lt;h2 id="tlb-未命中一定会缺页吗"&gt;TLB 未命中一定会缺页吗？&lt;/h2&gt;
+&lt;p&gt;作业五给出了两次地址访问。访问 1333H 时，地址转换缓存（TLB）中没有映射，但页表表明目标页已驻留内存。按题设，检查 TLB 用 10 ns，读取页表和访问数据各用 100 ns，总计 210 ns。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/paging.068e8a9bf1834e3aa11ca15a0accdf23b50a6c3b5fc0c08f6e0c0957991b93c1.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/paging.068e8a9bf1834e3aa11ca15a0accdf23b50a6c3b5fc0c08f6e0c0957991b93c1.svg" alt="同为 TLB 未命中，页面驻留时访问需要 210 ns，缺页后重试需要 10⁸ &amp;#43; 220 ns。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;根据作业五的访问序列重绘。图块表示执行阶段，宽度不代表耗时。10⁸ ns 是题目设定的缺页服务时间。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="地址拆分与指令重试"&gt;地址拆分与指令重试&lt;/h2&gt;
+&lt;p&gt;访问 0555H 时，页表还指示目标页不在内存中。处理缺页后，指令重试并再次查找 TLB，最终访问数据。按作业中的重试假设，耗时为 &lt;strong&gt;10⁸ + 220 ns&lt;/strong&gt;。两次访问的第一步相同，差异出现在页表查询结果。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs302.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs302_hu_39d5e9bd0ccd1f02.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs302_hu_39d5e9bd0ccd1f02.webp 400w, https://zerrrrrrro77.github.io/coursework/cs302_hu_afdde83e833c9601.webp 800w, https://zerrrrrrro77.github.io/coursework/cs302_hu_6282b0b66aa5aed2.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -94,6 +162,7 @@ width="1522" height="623" alt="虚拟地址 0xC302C302 按 10、10、12 位拆�
 &lt;/a&gt;
 &lt;figcaption&gt;根据我的作业四例题重绘。两个页表索引分别为 780 和 44，页内偏移为 770。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;作业四的两级页表示例把虚拟地址拆成两个索引和一个偏移。作业六继续讨论缺页恢复，作业七转向设备 I/O。轮询与中断决定 CPU 如何获知设备就绪，程序控制 I/O 与 DMA 则区分由谁搬运数据。&lt;/p&gt;
 &lt;div class="mermaid"&gt;flowchart TB
 A[访问页面] --&gt; B{页面在内存中吗}
 B --&gt;|是| C[完成地址转换与访问]
@@ -102,10 +171,25 @@ D --&gt; E{访问是否合法}
 E --&gt;|是| F[调入页面并更新页表]
 E --&gt;|否| H[报告访问错误]
 F --&gt; G[重新执行被中断的指令]
-&lt;/div&gt;</description></item><item><title>软件工程</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs304/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs304/</guid><description>&lt;p&gt;我为南科大学业助手搭建了 Vue 3 和 TypeScript 前端，配置页面路由和 Pinia 状态管理，编写登录、注册和密码重置界面，并封装了这些操作的 API 请求。在另一项课程练习中，我为 Teedy 配置了 Jenkins 的 Maven 构建流程。&lt;/p&gt;
-&lt;p&gt;学业助手的团队设计包含课程信息、学习建议与咨询相关功能。我负责的前端工作聚焦页面基础结构与账户流程，把 Vue 组件、路由、Pinia 状态和 API 请求连接起来。登录、注册与密码重置需要各自的输入、校验和页面切换逻辑。&lt;/p&gt;
-&lt;p&gt;下方三张图分别展示这些账户界面的初始状态。课程中的 Teedy 练习还涉及把 Maven 构建接入 Jenkins，补充了从本地开发到自动化构建的实践。&lt;/p&gt;
-&lt;div class="figure-gallery"&gt;
+&lt;/div&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/remzi-arpacidusseau/ostep-homework" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;Operating Systems · Three Easy Pieces&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;教材配套的分页模拟器可以改变页表内容，逐次观察映射与访存开销。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>软件工程</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs304/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs304/</guid><description>&lt;p&gt;我为南科大学业助手搭建了 Vue 3 和 TypeScript 前端，配置页面路由和 Pinia 状态管理，编写登录、注册和密码重置界面，并封装了这些操作的 API 请求。&lt;/p&gt;
+&lt;h2 id="哪些反馈可以在提交前给出"&gt;哪些反馈可以在提交前给出？&lt;/h2&gt;
+&lt;p&gt;在南科大学业助手的注册流程中，用户输入、表单校验和服务器响应发生在三个不同的时刻。密码强度组件监听输入值的变化，表单组件在用户继续时检查字段，用户模块再负责把数据提交给后端。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/signup.07efb4593434b77b53fb414e75d2d1aff5d310795fd8cfcda42c49c353fa7eb4.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/signup.07efb4593434b77b53fb414e75d2d1aff5d310795fd8cfcda42c49c353fa7eb4.svg" alt="输入密码会更新强度提示，点击继续会先校验表单，校验通过后再发出请求。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;根据注册页与 PasswordStrength 组件绘制的事件关系。示意表单不包含真实账户数据。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="页面状态与账户状态"&gt;页面状态与账户状态&lt;/h2&gt;
+&lt;p&gt;我把账户操作拆成登录、注册和重置密码三个界面，并用 TypeScript 描述请求的数据结构。注册表单有自己的步骤索引，前进与返回是页面内操作。登录后的共享状态交给 Pinia 管理。一个步骤填完和后端已创建账户是两个需要分别验证的条件。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs304.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs304_hu_ac8bdf35176a40c9.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs304_hu_ac8bdf35176a40c9.webp 400w, https://zerrrrrrro77.github.io/coursework/cs304_hu_1fb650cd1c997ac8.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
@@ -113,6 +197,7 @@ width="1100" height="605" alt="南科大学业辅助系统的空白登录表单�
 &lt;/a&gt;
 &lt;figcaption&gt;从我参与开发的 Vue 前端截取的登录页，包含账号、密码和验证码输入框。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;下面的注册与重置界面呈现了不同操作所需的输入。另一项 Teedy 练习中，我把 Maven 构建接入 Jenkins。它验证代码能否重复构建，表单状态变化与接口返回仍需在交互层检查。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs304-registration.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs304-registration_hu_ec79600a8013d802.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs304-registration_hu_ec79600a8013d802.webp 400w, https://zerrrrrrro77.github.io/coursework/cs304-registration_hu_64d1bff2a2bd5cb.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
@@ -127,10 +212,24 @@ width="1000" height="554" alt="学业助手的密码重置表单。" loading="la
 &lt;/a&gt;
 &lt;figcaption&gt;原始 Vue 前端的密码重置页面，展示空白表单状态。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;/div&gt;</description></item><item><title>多媒体信息处理</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs330/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs330/</guid><description>&lt;p&gt;在「眼睛里有你」课程项目中，我们把眼前节 OCT 图像检索与匹配做成了微信小程序原型。我和一位队友共同设计界面，并参与实现了单图、双图输入以及匹配结果页的交互。&lt;/p&gt;
-&lt;p&gt;前端把两种输入组织成不同流程。单图模式接收一张眼前节 OCT 图像，用于检索匹配结果，双图模式接收两张图像并展示比较结果。页面需要完成选图、上传、提交请求和结果展示，输入方式与返回内容保持对应。&lt;/p&gt;
-&lt;p&gt;我参与的工作覆盖界面视觉设计以及这些页面之间的交互连接。模式选择页和图像输入、结果页共同构成了团队在终期答辩中展示的小程序原型。&lt;/p&gt;
-&lt;div class="figure-gallery"&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/vuejs/pinia" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;Pinia&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;可以从 Pinia 的 store、state 和 action 示例理解哪些状态需要跨页面共享。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>多媒体信息处理</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs330/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs330/</guid><description>&lt;p&gt;在「眼睛里有你」课程项目中，我们把眼前节 OCT 图像检索与匹配做成了微信小程序原型。我和一位队友共同设计界面，并参与实现了单图、双图输入以及匹配结果页的交互。&lt;/p&gt;
+&lt;h2 id="一张输入图与两张输入图的区别"&gt;一张输入图与两张输入图的区别&lt;/h2&gt;
+&lt;p&gt;在单图模式中，用户只提供查询图，结果页需要从服务端取回匹配对象的图像和描述。双图模式的两个对象都由用户选定，页面要保留两张图的顺序，并将它们与本次返回的分数一起展示。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/oct-ui.53d7bd811a788607e313147817b3eb1bda20bdace522b348b7993462dc606bd2.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/oct-ui.53d7bd811a788607e313147817b3eb1bda20bdace522b348b7993462dc606bd2.svg" alt="单图入口返回匹配图与分数，双图入口显示两张输入图及其相似度。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;根据单图、双图和结果页代码绘制的交互示意。线条只代表输入位置，实际原型界面见下图。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="图像数据如何到达结果页"&gt;图像数据如何到达结果页&lt;/h2&gt;
+&lt;p&gt;我参与前端视觉设计和交互实现。选择照片后，小程序保存本地临时路径并读取 Base64 数据，分别用于界面预览和请求提交。单图结果页将返回图像与描述组合，双图页则继续引用两张已选图像。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs330.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs330_hu_3cccc59628ec995e.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs330_hu_3cccc59628ec995e.webp 400w, https://zerrrrrrro77.github.io/coursework/cs330_hu_a94cf3ab5bd1ec37.webp 800w, https://zerrrrrrro77.github.io/coursework/cs330_hu_8520e896be21aa24.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -138,6 +237,7 @@ width="1711" height="839" alt="小程序的双图上传、OCT 预览与匹配结
 &lt;/a&gt;
 &lt;figcaption&gt;团队答辩中的三张界面节选，展示两张眼前节 OCT 图像从上传到结果页的操作过程。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;前端把返回的数值乘以 100 并保留两位小数。这个处理只改变显示格式。小程序展示的是课程检索原型中的匹配分数，不能据此推断医学诊断或人与人之间的关系。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs330-mode-selection.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs330-mode-selection_hu_ae83bc64a726ed55.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs330-mode-selection_hu_ae83bc64a726ed55.webp 400w, https://zerrrrrrro77.github.io/coursework/cs330-mode-selection_hu_da618f28a1a730e6.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
@@ -145,10 +245,24 @@ width="1109" height="2400" alt="小程序中的单图和双图模式入口。" l
 &lt;/a&gt;
 &lt;figcaption&gt;终期答辩中的模式选择页，与图像输入及结果页相连接。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;/div&gt;</description></item><item><title>人工智能</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs303/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs303/</guid><description>&lt;p&gt;我在实验课上用 A* 搜索观察启发函数如何影响图的探索顺序。三个项目分别研究社交网络中的信息曝光最大化、从数据中学习和知识图谱推荐，其中推荐实验用 AUC 和 nDCG 评估效果。&lt;/p&gt;
-&lt;p&gt;三个项目分别对应搜索与优化、监督学习与检索，以及推荐系统。信息曝光项目关注怎样在网络传播任务中选择方案，学习项目实现 Softmax 回归、近邻搜索和特征选择，知识图谱项目则把用户偏好与图结构信息结合起来。&lt;/p&gt;
-&lt;p&gt;我用各项目对应的实验设置检查方法效果，推荐任务中同时使用 AUC 和 nDCG 观察判别与排序表现。下面两张图来自项目二，分别说明特征选择的位置和查询图像进入检索流程的方式。&lt;/p&gt;
-&lt;div class="figure-gallery"&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/Zerrrrrrro77/CS330" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;CS330 · WeChat mini program&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;我的公开项目分支包含选图、提交及结果展示页面。可以对照 single 与 couple 两组页面的数据传递。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>人工智能</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs303/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs303/</guid><description>&lt;p&gt;我在实验课上用 A* 搜索观察启发函数如何影响图的探索顺序。三个项目分别研究社交网络中的信息曝光最大化、从数据中学习和知识图谱推荐，其中推荐实验用 AUC 和 nDCG 评估效果。&lt;/p&gt;
+&lt;h2 id="推荐命中数相同排序质量也相同吗"&gt;推荐命中数相同，排序质量也相同吗？&lt;/h2&gt;
+&lt;p&gt;在知识图谱推荐项目中，我用 TransE 表示实体与关系，并在 MovieLens 1M 上评估推荐结果。AUC 衡量模型能否把正例排在负例之前，nDCG@5 还关心相关条目是否进入前五名，以及具体位次。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/ranking.3685cdc49af0dc7aad3814227d9b52d5406a94cc492a8d5561c4feb88d94c5b6.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/ranking.3685cdc49af0dc7aad3814227d9b52d5406a94cc492a8d5561c4feb88d94c5b6.svg" alt="两个推荐列表分别在第 1、3 位和第 3、5 位命中，前者得到更高的折损累计增益。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;用于解释排序折扣的构造示例。两行各命中两次，越靠前的命中权重越大。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="三个项目三种目标"&gt;三个项目，三种目标&lt;/h2&gt;
+&lt;p&gt;项目三报告的测试 AUC 为 0.72，nDCG@5 为 0.17。两者的计算对象不同，不能直接相减。项目二的 Softmax 回归、近邻搜索与特征选择也涉及相似的问题。模型要学习哪些表示，检索时又应以什么标准判断两个样本接近？&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs303.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs303_hu_275e8696c55a0231.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs303_hu_275e8696c55a0231.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
@@ -156,6 +270,7 @@ width="790" height="225" alt="课程报告中的流程图将图像库、特征�
 &lt;/a&gt;
 &lt;figcaption&gt;项目二报告图 4，展示特征选择在图像检索流程中的位置。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;项目一要求两组信息在社交网络中尽量均衡地传播。目标函数统计同时接触两组信息或两组都未接触的节点期望数量。我比较启发式搜索和进化搜索，从候选种子的选择理解目标函数如何引导算法。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs303-retrieval.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs303-retrieval_hu_4fa1feee60275d16.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs303-retrieval_hu_4fa1feee60275d16.webp 400w, https://zerrrrrrro77.github.io/coursework/cs303-retrieval_hu_569adc89ffadae1a.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
@@ -163,10 +278,24 @@ width="837" height="193" alt="查询图像经过模型进入图库检索，输�
 &lt;/a&gt;
 &lt;figcaption&gt;项目二报告图 3，图像检索流程。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;/div&gt;</description></item><item><title>计算机网络</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs305/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs305/</guid><description>&lt;p&gt;我们实现了一个 HTTP 文件服务器并用 Wireshark 核对请求和响应。我参与编写了请求分发、基于 Cookie 的会话处理，以及浏览服务器文件的网页。&lt;/p&gt;
-&lt;p&gt;服务器把收到的 HTTP 消息解析成请求方法、路径、请求头和请求体，再分发到文件浏览、下载、上传或删除等处理逻辑。Cookie 和会话标识用于连接连续请求，连接管理则需要考虑多个客户端及持久连接。&lt;/p&gt;
-&lt;p&gt;我参与请求分发、会话处理和文件浏览页面。团队用抓包核对 HEAD、GET、POST 请求及其状态响应，并在答辩中展示相关代码。第二张图是团队代码中的 POST 分发示例，可与实际网络请求对照阅读。&lt;/p&gt;
-&lt;div class="figure-gallery"&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/RUCAIBox/RecBole" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;RecBole&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;可对照开源推荐框架中的知识图谱模型与排序指标，确认评估时的候选集合和截断位置。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>计算机网络</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs305/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs305/</guid><description>&lt;p&gt;我们实现了一个 HTTP 文件服务器并用 Wireshark 核对请求和响应。我参与编写了请求分发、基于 Cookie 的会话处理，以及浏览服务器文件的网页。&lt;/p&gt;
+&lt;h2 id="head-请求省去了哪一部分"&gt;HEAD 请求省去了哪一部分？&lt;/h2&gt;
+&lt;p&gt;在小组的文件服务器中，GET 请求读取文件并生成响应。处理 HEAD 时，服务器复用普通 GET 的处理结果，保留状态码与响应头，把返回给客户端的消息体置空。这使同一资源的两种请求有了直接的对照。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/http.714b522b90a305d0d21318c2beea377f93c992d4a8f2f511602cb8d2c3785cb7.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/http.714b522b90a305d0d21318c2beea377f93c992d4a8f2f511602cb8d2c3785cb7.svg" alt="GET 和 HEAD 均报告长度为五字节，只有 GET 响应附带 hello 正文。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;根据服务器实现构造的五字节文本示例。两侧的 Content-Length 描述相同资源，只有 GET 返回正文。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="从代码分发到网络抓包"&gt;从代码分发到网络抓包&lt;/h2&gt;
+&lt;p&gt;我参与实现请求分发、Cookie 会话和文件浏览页。答辩时，小组用 Wireshark 把请求方法、资源路径和响应码逐一配对。对于同一条持久连接上的多次请求，还要区分连接的存续和用户会话的延续。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs305.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs305_hu_9cf0ad0d3f292976.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs305_hu_9cf0ad0d3f292976.webp 400w, https://zerrrrrrro77.github.io/coursework/cs305_hu_43616ca78516ad9d.webp 800w, https://zerrrrrrro77.github.io/coursework/cs305_hu_1df086764f5fc495.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -174,6 +303,7 @@ width="2400" height="486" alt="Wireshark 抓包中的本地 HTTP 请求及状态
 &lt;/a&gt;
 &lt;figcaption&gt;团队答辩中的实际抓包节选。HEAD、GET 和 POST 请求旁可以看到服务器返回的状态码。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;这个实现还有一个值得分析的成本。HEAD 在发送前丢弃正文，能减少传输字节，但复用 GET 的路径仍可能先读取文件。若要衡量服务器端开销，除了观察抓包，还需要独立记录文件读取量。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs305-routing.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs305-routing_hu_a56a29d97281b494.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs305-routing_hu_a56a29d97281b494.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
@@ -181,9 +311,24 @@ width="582" height="316" alt="按路径将 POST 请求分发到上传或删除�
 &lt;/a&gt;
 &lt;figcaption&gt;团队答辩中的 POST 请求分发代码示例。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;/div&gt;</description></item><item><title>面向对象分析与设计</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs309/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs309/</guid><description>&lt;p&gt;我参与开发了南方科技大学研究生宿舍选房系统的 Vue 3 前端，编写了队伍首页和宿舍查询、点评界面，并对接学生组队相关接口，让学生可以查找队伍、申请加入和浏览宿舍信息。&lt;/p&gt;
-&lt;p&gt;选房系统围绕学生组队与宿舍信息组织功能。学生可以浏览队伍、提出加入申请，也可以查询宿舍并查看点评。前端需要把队伍状态、房源信息和接口返回结果转化为可操作的页面。&lt;/p&gt;
-&lt;p&gt;我参与队伍首页、宿舍查询与点评界面，以及学生组队接口的对接。用例图展示团队对系统角色和功能的设计，下面的流程图依据这些用例整理学生端的主要操作。&lt;/p&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/wireshark/wireshark" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;Wireshark&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;开源协议分析器的 HTTP 解析实现可以帮助理解请求与响应字段在抓包视图中的对应关系。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>面向对象分析与设计</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs309/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs309/</guid><description>&lt;p&gt;我参与开发了南方科技大学研究生宿舍选房系统的 Vue 3 前端，编写了队伍首页和宿舍查询、点评界面，并对接学生组队相关接口，让学生可以查找队伍、申请加入和浏览宿舍信息。&lt;/p&gt;
+&lt;h2 id="已经组队但还没有选房"&gt;已经组队，但还没有选房&lt;/h2&gt;
+&lt;p&gt;研究生选房系统里，队伍和宿舍有不同的生命周期。队伍成立时，队长、成员、容量和开放状态已经存在，但园区、楼栋和房间号可能尚未分配。前端需要允许这种中间状态，否则正常的组队记录就会被当作缺失数据。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/housing.8c7a6674073cb49e5a3709d546d2a60fab9e2eb588643bc8e6af14016436e20d.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/housing.8c7a6674073cb49e5a3709d546d2a60fab9e2eb588643bc8e6af14016436e20d.svg" alt="队伍已有队长与成员，宿舍区域、楼栋和房号仍为空。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;按学生端队伍首页的数据对象绘制。成员图标是示例，右侧空值表示尚未分配宿舍。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="把用例变成界面状态"&gt;把用例变成界面状态&lt;/h2&gt;
+&lt;p&gt;我编写了队伍首页、宿舍查询和点评页面，并对接组队接口。队伍组件根据成员列表更新室友信息，将队伍状态和容量映射为不同标签。宿舍字段则从单独的关联对象读取，这样可以先显示已有队伍。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs309.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs309_hu_83e6115cb76b070b.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs309_hu_83e6115cb76b070b.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
@@ -191,6 +336,7 @@ width="691" height="393" alt="研究生宿舍选择系统用例图分别列出�
 &lt;/a&gt;
 &lt;figcaption&gt;团队方案中的用例图。学生可以查询、收藏、点评和选择宿舍，管理端负责维护房源。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;从用例图回到实际页面，学生可以查找队伍、申请加入，再查看宿舍和点评。每个操作都涉及不同对象。查询界面反映房源信息，队伍首页显示成员关系，选房结果则把两者关联起来。&lt;/p&gt;
 &lt;div class="mermaid"&gt;flowchart TB
 A[学生端入口] --&gt; B[浏览队伍与申请加入]
 A --&gt; C[查询宿舍与查看点评]
@@ -198,10 +344,25 @@ B --&gt; D[组队状态与成员信息]
 C --&gt; E[房源信息与选择条件]
 D --&gt; F[组队选房流程]
 E --&gt; F
-&lt;/div&gt;</description></item><item><title>计算机组成原理</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs202/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs202/</guid><description>&lt;p&gt;我们设计了一颗单周期 MIPS 处理器。我参与 CPU 硬件设计，负责实现 UART 串口、数码管显示和 VGA 接口，将处理器连接到板上的输入输出设备。&lt;/p&gt;
-&lt;p&gt;处理器项目把指令执行与外设连接起来。单周期数据通路需要协调取指、译码、运算、访存和写回，控制信号决定每条指令怎样经过这些模块。外设则提供程序与板上输入输出设备之间的通路。&lt;/p&gt;
-&lt;p&gt;我参与 CPU 硬件设计，并实现 UART、数码管和 VGA 接口。报告同时保留了综合后的电路图和板上显示照片，可以从模块连接一路看到实际输出。&lt;/p&gt;
-&lt;div class="figure-gallery"&gt;
+&lt;/div&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/Cara-Zinc/dormiselect-backend" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;Dormiselect · Team backend&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;团队公开的后端项目可用于对照组队申请、成员查询与前端调用。我的主要工作在学生端。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>计算机组成原理</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs202/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs202/</guid><description>&lt;p&gt;我们设计了一颗单周期 MIPS 处理器。我参与 CPU 硬件设计，负责实现 UART 串口、数码管显示和 VGA 接口，将处理器连接到板上的输入输出设备。&lt;/p&gt;
+&lt;h2 id="同样的-16-位数据为什么得到两个十进制数"&gt;同样的 16 位数据，为什么得到两个十进制数？&lt;/h2&gt;
+&lt;p&gt;在单周期 MIPS 处理器中，我们把板上外设放进内存映射的地址空间。写入同一组低 16 位数据时，地址同时决定目标设备和有符号、无符号解释。以十六进制 FFFE 为例，无符号值为 65,534，按 16 位补码解释则为 −2。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/mips.227a780c8d84e3eda001222c0e1839f54f4ff3a1837447647435a17dc10c22e9.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/mips.227a780c8d84e3eda001222c0e1839f54f4ff3a1837447647435a17dc10c22e9.svg" alt="同一组 16 位输入 0xFFFE 经不同地址写入显示设备，可显示为无符号的 65,534 或有符号的 −2。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;按项目报告的外设地址表推演。数码管和 VGA 各有一对地址，图中的输入用于说明编码差异。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="从指令执行到板上输出"&gt;从指令执行到板上输出&lt;/h2&gt;
+&lt;p&gt;我参与 CPU 硬件设计，并实现 UART 串口、数码管与 VGA 接口。执行写指令时，处理器生成目标地址，译码逻辑选择外设，显示模块再把收到的值转换成十进制输出。地址选择和数值格式因此可以分别检查。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs202.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs202.webp"
@@ -209,6 +370,7 @@ width="307" height="102" alt="实物 FPGA 板上的数码管显示处理器输�
 &lt;/a&gt;
 &lt;figcaption&gt;团队报告中记录的板载数码管。数码管显示是我在单周期 MIPS 项目中实现的外设之一。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;如果两个显示设备收到相同的位模式，却只有其中一个显示负数，就可以先核对写入地址是否选择了相同的解释方式。报告里的综合电路与实物输出为这一检查提供了两个观察位置。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs202-cpu-design.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_99eaff3d432b21b1.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_99eaff3d432b21b1.webp 400w, https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_abc004c679ddebad.webp 800w, https://zerrrrrrro77.github.io/coursework/cs202-cpu-design_hu_c0bfe8d0513a1b6c.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -223,15 +385,21 @@ width="1109" height="2400" alt="开发板连接显示器后的 VGA 输出照片�
 &lt;/a&gt;
 &lt;figcaption&gt;团队报告中的 VGA 输出记录。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;/div&gt;</description></item><item><title>计算机系统设计及应用 A</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs209a/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs209a/</guid><description>&lt;p&gt;我用 JavaFX、Socket 和多线程实现了支持私聊、群聊和文件传输的聊天室。期末我和同学合作分析 Stack Overflow 上的 Java 问答，我负责统计和可视化，考察了回答数量、问题解决时间和用户参与度。&lt;/p&gt;
-&lt;p&gt;聊天室把界面交互与网络通信连接起来。客户端负责输入与消息显示，服务端维护连接并分发私聊和群聊消息，文件传输扩展了需要交换的数据类型。多线程处理与界面更新构成了这项作业中的主要实现问题。&lt;/p&gt;
-&lt;p&gt;期末项目另以 Stack Overflow 数据为对象。我负责对采集结果进行统计和可视化，比较回答情况、解决时间及用户参与度。下方统计图对应团队报告中的样本，通信流程图依据聊天室的客户端、消息与服务端模块整理。&lt;/p&gt;
-&lt;figure class="course-figure"&gt;
-&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs209a.webp" title="查看大图"&gt;
-&lt;img src="https://zerrrrrrro77.github.io/coursework/cs209a_hu_3d4959bf3baffc14.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs209a_hu_3d4959bf3baffc14.webp 400w, https://zerrrrrrro77.github.io/coursework/cs209a_hu_89c3edc05713de92.webp 800w, https://zerrrrrrro77.github.io/coursework/cs209a_hu_bda7c5c788479cc4.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
-width="1522" height="623" alt="柱状图显示课程样本中 168 个 Java 问题有回答，332 个没有回答。" loading="lazy" decoding="async"&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/verilator/verilator" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;Verilator&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
 &lt;/a&gt;
-&lt;figcaption&gt;按团队报告重绘。我们采集了 500 个 Stack Overflow Java 问题，我负责这部分数据分析和可视化。&lt;/figcaption&gt;
+&lt;p&gt;可借助硬件仿真工具理解如何在波形里对照地址、片选和数据，不必依赖显示结果反推所有内部信号。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>计算机系统设计及应用 A</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs209a/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs209a/</guid><description>&lt;p&gt;我用 JavaFX、Socket 和多线程实现了支持私聊、群聊和文件传输的聊天室。期末我和同学合作分析 Stack Overflow 上的 Java 问答，我负责统计和可视化，考察了回答数量、问题解决时间和用户参与度。&lt;/p&gt;
+&lt;h2 id="收到消息后由谁更新界面"&gt;收到消息后，由谁更新界面？&lt;/h2&gt;
+&lt;p&gt;在聊天室里，读取网络消息可能一直等待。将阻塞读取放在 JavaFX 界面线程上会影响按钮和列表响应。我把监听和界面更新分开，监听器识别私聊、群聊和文件提示，再通过 Platform.runLater 把界面工作交回应用线程。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/javafx.6e55f7b0c849ce939c35a4563e0ef319a7233ba43049f8dafacbd6ceabdf9076.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/javafx.6e55f7b0c849ce939c35a4563e0ef319a7233ba43049f8dafacbd6ceabdf9076.svg" alt="监听线程把私聊、群聊和文件提示通过 Platform.runLater 交给 JavaFX 界面线程。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;根据聊天作业中 Listener 与控制器的分工整理。图中三类事件最终回到同一个 JavaFX 界面线程。&lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;div class="mermaid"&gt;flowchart TB
 A[JavaFX 客户端] --&gt; B[消息对象与 Socket 连接]
@@ -241,9 +409,35 @@ D --&gt; E[私聊目标客户端]
 D --&gt; F[群聊成员客户端]
 E --&gt; G[接收消息并更新界面]
 F --&gt; G
-&lt;/div&gt;</description></item><item><title>C/C++ 程序设计</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs205/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs205/</guid><description>&lt;p&gt;我先写了一个支持科学计数法的命令行乘法器，再扩展成能处理变量和运算优先级的计算器。后续作业从 C 语言矩阵库入手，用 OpenMP 和 SIMD 改写矩阵乘法，最后用 C++ 模板与运算符重载实现矩阵类。&lt;/p&gt;
-&lt;p&gt;乘法器首先处理整数、小数和科学计数法的输入表示，再完成格式检查、数值计算和输出整理。表达式计算器进一步加入变量与运算优先级，使输入从两个操作数扩展为有结构的表达式。&lt;/p&gt;
-&lt;p&gt;矩阵作业把关注点转向数据表示、内存管理和计算性能。C 语言版本组织矩阵结构及运算接口，性能实验探索 OpenMP 与 SIMD，C++ 版本再用模板支持不同元素类型。下面的流程图总结第一项乘法器作业的处理步骤。&lt;/p&gt;
+&lt;/div&gt;
+&lt;h2 id="从第一次回答到被采纳的回答"&gt;从第一次回答到被采纳的回答&lt;/h2&gt;
+&lt;p&gt;期末项目由同学负责数据获取与存储，我负责统计和可视化。采集的 500 个 Java 问题中，168 个获得了回答，332 个没有回答。33.6% 是这批样本的回答覆盖率，计算时保留了零回答的问题。&lt;/p&gt;
+&lt;figure class="course-figure"&gt;
+&lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs209a.webp" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/coursework/cs209a_hu_3d4959bf3baffc14.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs209a_hu_3d4959bf3baffc14.webp 400w, https://zerrrrrrro77.github.io/coursework/cs209a_hu_89c3edc05713de92.webp 800w, https://zerrrrrrro77.github.io/coursework/cs209a_hu_bda7c5c788479cc4.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
+width="1522" height="623" alt="柱状图显示课程样本中 168 个 Java 问题有回答，332 个没有回答。" loading="lazy" decoding="async"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;按团队报告重绘。我们采集了 500 个 Stack Overflow Java 问题，我负责这部分数据分析和可视化。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;分析时间分布时，我先选出有采纳回答的问题，再计算提问时间与该回答发布时间的差。这个时间差不包含提问者随后点击采纳前的等待，也无法代表未解决问题。区分样本范围后，回答数量、等待时间和用户参与度才有各自清晰的解释。&lt;/p&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/openjdk/jfx" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;OpenJFX&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;JavaFX 的开放实现可用于跟踪事件调度与可观察列表的更新过程。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>C/C++ 程序设计</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs205/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs205/</guid><description>&lt;p&gt;我先写了一个支持科学计数法的命令行乘法器，再扩展成能处理变量和运算优先级的计算器。后续作业从 C 语言矩阵库入手，用 OpenMP 和 SIMD 改写矩阵乘法，最后用 C++ 模板与运算符重载实现矩阵类。&lt;/p&gt;
+&lt;h2 id="怎样让矩阵乘法的两路读取都连续"&gt;怎样让矩阵乘法的两路读取都连续？&lt;/h2&gt;
+&lt;p&gt;行主序存储下，计算一个输出元素需要依次读取 A 的一行和 B 的一列。前者地址连续，后者每次跨过一整行。我在第四个项目里先转置 B，把一行与一列的内积改写成两段连续数组的内积。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/simd.ad264b81629a3600f1dba0d618b4ecf00de29b7c29b8397700e93a80de5810b2.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/simd.ad264b81629a3600f1dba0d618b4ecf00de29b7c29b8397700e93a80de5810b2.svg" alt="将 B 的一列转置成一行后，AVX 可以连续读取两组各八个浮点数，逐项相乘后累加。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;按矩阵乘法源文件绘制。图中高亮 A 的一行和 B 的一列，以及转置后对应的连续读取位置。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="向量化的收益和前置成本"&gt;向量化的收益和前置成本&lt;/h2&gt;
+&lt;p&gt;AVX 版本一次加载 8 个单精度浮点数，逐通道相乘累加，再把各通道的部分和合并。OpenMP 版本在更外层划分循环。评价这种实现时，需要同时记录转置成本，并检查内维度不能整除 8 时的剩余元素。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs205.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs205_hu_954f6ea30e4605e5.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs205_hu_954f6ea30e4605e5.webp 400w, https://zerrrrrrro77.github.io/coursework/cs205_hu_b13fb0789ffa38.webp 800w, https://zerrrrrrro77.github.io/coursework/cs205_hu_49cc6d63f561e57.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -251,16 +445,32 @@ width="1522" height="623" alt="两组示例输入与对应的规范化科学计�
 &lt;/a&gt;
 &lt;figcaption&gt;按我的乘法器报告例题重排，展示程序怎样把不同输入转换成统一的科学计数法。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;同样的思路也出现在最初的乘法器里。普通小数与科学计数法的输入格式不同，但都能拆成有效数字和指数。先统一内部表示，乘法运算就能复用同一套逻辑，只在最后根据用户选择调整输出格式。&lt;/p&gt;
 &lt;div class="mermaid"&gt;flowchart TB
 A[读取两个操作数] --&gt; B[检查输入格式]
 B --&gt; C[统一数值与指数表示]
 C --&gt; D[进行乘法运算]
 D --&gt; E[整理有效数字与指数]
 E --&gt; F[按用户选择的格式输出]
-&lt;/div&gt;</description></item><item><title>数字逻辑</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs207/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs207/</guid><description>&lt;p&gt;我们在 EGO1 开发板上实现了一个支持手动和自动驾驶的小车项目。我绘制了状态图，并设计、实现了 VGA 显示模块。&lt;/p&gt;
-&lt;p&gt;小车项目将方向、运行模式与待机等行为组织为有限状态机。输入信号触发状态变化，输出逻辑再把当前状态映射到运动控制和显示信息。状态图用于明确不同操作之间允许的转换。&lt;/p&gt;
-&lt;p&gt;我负责的 VGA 模块把项目状态转成屏幕可见的信息，需要协调同步、像素扫描与显示内容。下面的状态图和 VGA 电路图分别呈现行为设计与显示实现两个层面。&lt;/p&gt;
-&lt;div class="figure-gallery"&gt;
+&lt;/div&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/OpenMathLib/OpenBLAS" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;OpenBLAS&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;可以对照通用矩阵乘法的实现，进一步研究分块、数据打包与体系结构相关的内核。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>数字逻辑</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs207/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs207/</guid><description>&lt;p&gt;我们在 EGO1 开发板上实现了一个支持手动和自动驾驶的小车项目。我绘制了状态图，并设计、实现了 VGA 显示模块。&lt;/p&gt;
+&lt;h2 id="两个指示灯能表达几种运行状态"&gt;两个指示灯能表达几种运行状态？&lt;/h2&gt;
+&lt;p&gt;团队用 EGO1 开发板上的 D11、D12 表示手动、半自动和自动模式，另用 D13、D14 表示当前模式下的运行状态。例如在手动模式下，后两位的 10、01、11 分别表示尚未启动、正在启动和行驶。换到半自动模式后，00 表示等待命令。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/vga.83e45b039da510387eb51b125aa8ab4b3c972766090af5ed01288b4edd7474a3.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/vga.83e45b039da510387eb51b125aa8ab4b3c972766090af5ed01288b4edd7474a3.svg" alt="D11、D12 区分手动、半自动与自动驾驶。手动模式下，D13、D14 指示未启动、启动中或行驶中。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;依据团队报告整理的指示灯编码。左表选择驾驶模式，右表只解释手动模式，1 表示点亮。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="把状态变化画到屏幕上"&gt;把状态变化画到屏幕上&lt;/h2&gt;
+&lt;p&gt;我绘制了状态图并负责 VGA 显示。状态机需要描述输入何时改变方向或进入待机，VGA 则按行同步与场同步时序不断扫描，把当前车况和里程映射到屏幕上的位置。两者的更新节奏不同。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs207.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs207_hu_85c4f0b45b983504.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs207_hu_85c4f0b45b983504.webp 400w" sizes="(max-width: 600px) 90vw, 760px"
@@ -268,6 +478,7 @@ width="708" height="1029" alt="FPGA 驾驶项目的状态图展示手动、半�
 &lt;/a&gt;
 &lt;figcaption&gt;团队报告中的状态图。转向、直行、倒车和待机属于不同状态。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;结合这两类输出，可以区分两种现象。如果指示灯和屏幕同时显示错误状态，要回到状态转移条件。如果指示灯变化正确而画面错位，则应检查像素计数与同步信号的对应关系。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs207-vga-circuit.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs207-vga-circuit.webp"
@@ -275,10 +486,24 @@ width="325" height="745" alt="驾驶项目 VGA 显示模块的电路连接。" l
 &lt;/a&gt;
 &lt;figcaption&gt;团队报告第 22 页，VGA 显示相关电路。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;/div&gt;</description></item><item><title>数据库原理</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs307/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs307/</guid><description>&lt;p&gt;我们为一家集装箱运输公司的管理部门设计了数据库。我参与设计并绘制实体关系图，设计数据库用户与权限方案，也参与编写了基础 API 规范。&lt;/p&gt;
-&lt;p&gt;项目从集装箱运输业务中的实体与联系出发，先用 E–R 图表达业务概念，再转换成关系表、键与约束。这样可以把业务叙述落实到数据库结构，并为后续查询与操作接口提供依据。&lt;/p&gt;
-&lt;p&gt;我参与 E–R 设计与绘制，同时设计数据库用户及权限方案，并参与基础 API 规范。两张图分别展示概念设计和关系结构，体现项目从业务建模到数据库实现的过程。&lt;/p&gt;
-&lt;div class="figure-gallery"&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/Mark4551124015/SUSTech_CS207_Project" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;A Real Car · Team repository&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;课程小组的公开仓库。状态图和 VGA 是我负责的部分，仓库中还包含组员完成的其他模块。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>数据库原理</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs307/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs307/</guid><description>&lt;p&gt;我们为一家集装箱运输公司的管理部门设计了数据库。我参与设计并绘制实体关系图，设计数据库用户与权限方案，也参与编写了基础 API 规范。&lt;/p&gt;
+&lt;h2 id="同一条运输记录由谁更新"&gt;同一条运输记录由谁更新？&lt;/h2&gt;
+&lt;p&gt;我们把货物的基本信息与运输过程拆成不同的关系。快递员要处理取件和派送，港口工作人员要更新检查状态，公司经理还要安排船只。三类操作会接触同一条运输记录，但需要访问的其他表并不相同。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/privileges.77b5dd93eb38912ae6020f4138f1a9cbf7688536e81413f58a104ed4bc9bb1e6.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/privileges.77b5dd93eb38912ae6020f4138f1a9cbf7688536e81413f58a104ed4bc9bb1e6.svg" alt="四种物流角色的权限矩阵。公司经理可读写全部四表，部门经理只读，港口人员只能读写运输表。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;按项目二报告第 2.2.4 节的角色设计重排。只展示四张表的查询与更新授权，未列出全部数据库操作。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="把业务关系落实到表与权限"&gt;把业务关系落实到表与权限&lt;/h2&gt;
+&lt;p&gt;我参与设计并绘制 E–R 图、设计用户权限并编写部分基础 API 规范。在角色方案中，港口工作人员可读写运输信息，管理部门可以跨表查询但没有直接写入权限。把角色与表交叉列出后，业务需求中哪些操作涉及多张表就很清楚了。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs307.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs307_hu_c3a9ef0bf1dcc99e.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs307_hu_c3a9ef0bf1dcc99e.webp 400w, https://zerrrrrrro77.github.io/coursework/cs307_hu_499c13e96b8e957b.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
@@ -286,6 +511,7 @@ width="1016" height="884" alt="集装箱物流数据库的实体关系图用连�
 &lt;/a&gt;
 &lt;figcaption&gt;项目二报告图 1。这是我参与设计和绘制的 E–R 图，用来确定物流数据库的表和关系。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;表级权限只说明一类用户能在某张表上做什么。业务要求里的“自己的货物”或“所在港口”还需要在具体查询中限定记录范围。这个区别是从概念模型走向接口设计时需要单独检查的一步。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs307-relations.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_3a2a5667d5429971.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_3a2a5667d5429971.webp 400w, https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_1e93af609d485b6d.webp 800w, https://zerrrrrrro77.github.io/coursework/cs307-relations_hu_8aa38b0baf2da473.webp 1200w" sizes="(max-width: 600px) 90vw, 760px"
@@ -293,9 +519,24 @@ width="1734" height="1800" alt="由业务实体关系转换得到的数据库关
 &lt;/a&gt;
 &lt;figcaption&gt;项目二报告第 6 页，关系结构设计。&lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;/div&gt;</description></item><item><title>计算机程序设计基础 A</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs102a/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs102a/</guid><description>&lt;p&gt;我和一位同学用 Java Swing 做了一款国际象棋游戏。我编写了棋局载入逻辑，并把存档、读档和悔棋操作接入图形界面。&lt;/p&gt;
-&lt;p&gt;国际象棋项目把棋子表示、棋盘状态、游戏控制和 Swing 界面组合起来。用户通过图形界面操作棋局，控制器把按钮与棋盘上的变化连接起来，棋子相关类表达不同棋子的行为。&lt;/p&gt;
-&lt;p&gt;我实现棋局载入，并接入存档、读档和悔棋按钮。这些功能需要在文件内容、内部状态与界面显示之间传递信息。下方结构图按项目中的窗口、控制器和棋盘组件整理，配合开局棋盘展示程序的组织方式。&lt;/p&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/postgres/postgres" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;PostgreSQL&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;可从 PostgreSQL 的角色授权与行级策略实现继续理解两种约束的作用范围。&lt;/p&gt;
+&lt;/aside&gt;</description></item><item><title>计算机程序设计基础 A</title><link>https://zerrrrrrro77.github.io/zh/coursework/cs102a/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://zerrrrrrro77.github.io/zh/coursework/cs102a/</guid><description>&lt;p&gt;我和一位同学用 Java Swing 做了一款国际象棋游戏。我编写了棋局载入逻辑，并把存档、读档和悔棋操作接入图形界面。&lt;/p&gt;
+&lt;h2 id="怎样判断一个存档可以安全载入"&gt;怎样判断一个存档可以安全载入？&lt;/h2&gt;
+&lt;p&gt;棋盘上的 64 个格子并不能完全描述接下来的操作。即使棋子位置相同，轮到哪一方行棋也会改变下一步允许的输入。项目用八行字符编码棋盘，以大小写区分双方，下划线表示空格，最后一行单独记录行棋方。&lt;/p&gt;
+&lt;figure class="study-figure"&gt;
+&lt;a href="https://zerrrrrrro77.github.io/media/studies/chess.41194980085e44154c5b08b5ef213029da13012921efc38553426582beaa57b7.svg" title="查看大图"&gt;
+&lt;img src="https://zerrrrrrro77.github.io/media/studies/chess.41194980085e44154c5b08b5ef213029da13012921efc38553426582beaa57b7.svg" alt="棋局存档的前八行描述棋盘，第九行指定行棋方。载入前依次检查行棋方、棋盘尺寸和棋子字符。" width="800" height="360" decoding="async" loading="lazy"&gt;
+&lt;/a&gt;
+&lt;figcaption&gt;根据 GameController 的读取逻辑绘制。左侧是示例存档，右侧标出三类错误码。&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id="先验证再更新棋盘"&gt;先验证，再更新棋盘&lt;/h2&gt;
+&lt;p&gt;我在读取函数中先检查末行是否为 w 或 b，再检查棋盘行数和每行长度，最后逐格核对字符。缺少行棋方、尺寸错误和非法棋子分别对应 103、101、102。只有全部通过后，控制器才把数据交给棋盘组件。&lt;/p&gt;
 &lt;figure class="course-figure"&gt;
 &lt;a class="work-thumbnail" href="https://zerrrrrrro77.github.io/coursework/cs102a.webp" title="查看大图"&gt;
 &lt;img src="https://zerrrrrrro77.github.io/coursework/cs102a_hu_8e72b9317e2f4cb2.webp" srcset="https://zerrrrrrro77.github.io/coursework/cs102a_hu_8e72b9317e2f4cb2.webp 400w, https://zerrrrrrro77.github.io/coursework/cs102a_hu_693167d42f219ff1.webp 800w" sizes="(max-width: 600px) 90vw, 760px"
@@ -303,10 +544,19 @@ width="800" height="800" alt="两组项目棋子按国际象棋开局排列在�
 &lt;/a&gt;
 &lt;figcaption&gt;按项目中的棋子图像和棋盘配色重建的开局局面。原程序用 Java Swing 实现。&lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;p&gt;这组检查解决了格式问题。判断一个局面能否由合法走法到达则需要更多信息，例如王车易位权和上一步的走法。把这两个层次分开后，界面可以指出存档的具体问题，规则模块也有明确的职责。&lt;/p&gt;
 &lt;div class="mermaid"&gt;flowchart TB
 A[Swing 窗口与操作按钮] --&gt; B[GameController]
 B --&gt; C[棋盘状态与棋子组件]
 C --&gt; D[棋盘显示更新]
 B --&gt; E[棋局文件读取与保存]
 E --&gt; C
-&lt;/div&gt;</description></item></channel></rss>
+&lt;/div&gt;
+&lt;aside class="study-reading" aria-label="延伸阅读"&gt;
+&lt;a href="https://github.com/bhlangonijr/chesslib" target="_blank" rel="noopener noreferrer"&gt;
+&lt;span&gt;延伸阅读&lt;/span&gt;
+&lt;strong&gt;chesslib&lt;/strong&gt;
+&lt;svg width=16 height=16 aria-hidden=true xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;p&gt;可以对照 Java 棋局库中棋盘状态与 FEN 表示的处理，比较双方需要保存的字段。&lt;/p&gt;
+&lt;/aside&gt;</description></item></channel></rss>

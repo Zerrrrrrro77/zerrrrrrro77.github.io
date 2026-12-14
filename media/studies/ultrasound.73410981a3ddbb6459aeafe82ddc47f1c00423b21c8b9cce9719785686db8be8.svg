@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>Ultrasound robotics  /  Information flow</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">Ultrasound robotics  /  Information flow</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="41" y="106" width="201" height="192" rx="13" fill="#e4efff" stroke="none"/>
+<rect x="76" y="236" width="75" height="10" rx="2" fill="#162b49" stroke="none"/>
+<path d="M110 236L83 174 155 142 184 180" fill="none" stroke="#162b49" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="83" cy="174" r="10" fill="#fff" stroke="#175cc3"/>
+<circle cx="155" cy="142" r="10" fill="#fff" stroke="#175cc3"/>
+<path d="M176 185l19 -11 6 12 -20 10Z" fill="#087973" stroke="#087973" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184 198l15 -8 24 24q-13 12 -33 12Z" fill="#aed1ff" stroke="#175cc3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="141" y="278" font-size="17" fill="#175cc3" font-weight="550" text-anchor="middle">Position &amp; motion</text>
+<path d="M246 204L290 204" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M283 198l7 6 -7 6" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="298" y="106" width="201" height="192" rx="13" fill="#fff" stroke="#c9d8e9"/>
+<rect x="328" y="127" width="141" height="107" rx="9" fill="#142f52" stroke="none"/>
+<path d="M398 138L344 202Q398 240 452 202Z" fill="#254875" stroke="#80c7f5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M369 196q17 -28 46 -15t-14 27t-32 -12Z" fill="#297e88" stroke="#88e2d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="398" y="278" font-size="17" fill="#162b49" font-weight="550" text-anchor="middle">Image analysis</text>
+<path d="M503 204L545 204" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M538 198l7 6 -7 6" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="552" y="106" width="204" height="192" rx="13" fill="#dcf4f0" stroke="none"/>
+<path d="M594 150l6 6 11 -14" fill="none" stroke="#087973" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M625 150L713 150" fill="none" stroke="#087973" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M594 182l6 6 11 -14" fill="none" stroke="#087973" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M625 182L704 182" fill="none" stroke="#087973" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M594 214l6 6 11 -14" fill="none" stroke="#087973" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M625 214L695 214" fill="none" stroke="#087973" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="654" y="278" font-size="17" fill="#087973" font-weight="550" text-anchor="middle">Quality review</text>
+<text x="400" y="334" font-size="16" fill="#51657f" font-weight="550" text-anchor="middle">Conceptual illustration</text>
+</svg>

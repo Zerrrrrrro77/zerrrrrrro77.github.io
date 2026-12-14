@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>LIPA  /  Five interfaces along the optical axis</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">LIPA  /  Five interfaces along the optical axis</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 165C78 62 373 78 573 86Q719 92 719 165Q719 238 573 244C373 252 78 268 77 165Z" fill="#e5f1ff" stroke="#6584a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 165Q78 112 219 94Q108 165 219 236Q78 218 77 165Z" fill="#c6defa" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M333 165C333 65 529 65 529 165C529 265 333 265 333 165Z" fill="#cceef1" stroke="#429aa7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M581 86Q719 92 719 165Q719 238 581 244" fill="none" stroke="#2c6598" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41 165L756 165" fill="none" stroke="#597899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M749 159l7 6 -7 6" fill="none" stroke="#597899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 172V279" fill="none" stroke="#7b8ea9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<circle cx="77" cy="165" r="6" fill="#162b49" stroke="none"/>
+<circle cx="77" cy="136" r="14" fill="#162b49" stroke="none"/>
+<text x="77" y="142" font-size="16" fill="white" font-weight="650" text-anchor="middle">1</text>
+<path d="M165 172V279" fill="none" stroke="#7b8ea9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<circle cx="165" cy="165" r="6" fill="#162b49" stroke="none"/>
+<circle cx="165" cy="136" r="14" fill="#162b49" stroke="none"/>
+<text x="165" y="142" font-size="16" fill="white" font-weight="650" text-anchor="middle">2</text>
+<path d="M333 172V279" fill="none" stroke="#7b8ea9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<circle cx="333" cy="165" r="6" fill="#162b49" stroke="none"/>
+<circle cx="333" cy="136" r="14" fill="#162b49" stroke="none"/>
+<text x="333" y="142" font-size="16" fill="white" font-weight="650" text-anchor="middle">3</text>
+<path d="M529 172V279" fill="none" stroke="#7b8ea9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<circle cx="529" cy="165" r="6" fill="#162b49" stroke="none"/>
+<circle cx="529" cy="136" r="14" fill="#162b49" stroke="none"/>
+<text x="529" y="142" font-size="16" fill="white" font-weight="650" text-anchor="middle">4</text>
+<path d="M719 172V279" fill="none" stroke="#7b8ea9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<circle cx="719" cy="165" r="6" fill="#162b49" stroke="none"/>
+<circle cx="719" cy="136" r="14" fill="#162b49" stroke="none"/>
+<text x="719" y="142" font-size="16" fill="white" font-weight="650" text-anchor="middle">5</text>
+<path d="M80 278L162 278" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 273L80 283" fill="none" stroke="#175cc3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M162 273L162 283" fill="none" stroke="#175cc3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="121" y="306" font-size="16" fill="#162b49" font-weight="600" text-anchor="middle">Cornea</text>
+<path d="M168 278L330 278" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168 273L168 283" fill="none" stroke="#175cc3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330 273L330 283" fill="none" stroke="#175cc3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="249" y="306" font-size="16" fill="#162b49" font-weight="600" text-anchor="middle">Anterior chamber</text>
+<path d="M336 278L526 278" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M336 273L336 283" fill="none" stroke="#175cc3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M526 273L526 283" fill="none" stroke="#175cc3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="431" y="306" font-size="16" fill="#162b49" font-weight="600" text-anchor="middle">Lens</text>
+<path d="M532 278L716 278" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M532 273L532 283" fill="none" stroke="#175cc3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M716 273L716 283" fill="none" stroke="#175cc3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="624" y="306" font-size="16" fill="#162b49" font-weight="600" text-anchor="middle">Vitreous</text>
+<text x="400" y="341" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">Schematic only   ·   Not to scale</text>
+</svg>

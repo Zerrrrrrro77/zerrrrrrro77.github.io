@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>Virtual memory  /  Cost of a TLB miss</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">Virtual memory  /  Cost of a TLB miss</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="106" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">1333H</text>
+<text x="162" y="106" font-size="18" fill="#51657f" font-weight="500" text-anchor="start">Resident page</text>
+<text x="760" y="106" font-size="21" fill="#175cc3" font-weight="650" text-anchor="end">210 ns</text>
+<rect x="38" y="123" width="155" height="51" rx="9" fill="#e4efff" stroke="none"/>
+<text x="115.5" y="154.5" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">TLB   10 ns</text>
+<rect x="201" y="123" width="248" height="51" rx="9" fill="#e4efff" stroke="none"/>
+<text x="325" y="154.5" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">Page table   100 ns</text>
+<rect x="457" y="123" width="303" height="51" rx="9" fill="#e4efff" stroke="none"/>
+<text x="608.5" y="154.5" font-size="18" fill="#175cc3" font-weight="600" text-anchor="middle">Memory   100 ns</text>
+<path d="M38 196L760 196" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="231" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">0555H</text>
+<text x="162" y="231" font-size="18" fill="#51657f" font-weight="500" text-anchor="start">Page fault and retry</text>
+<text x="760" y="231" font-size="21" fill="#087973" font-weight="650" text-anchor="end">10⁸ + 220 ns</text>
+<rect x="38" y="248" width="138" height="50" rx="9" fill="#e4efff" stroke="none"/>
+<text x="107" y="279" font-size="16" fill="#175cc3" font-weight="600" text-anchor="middle">TLB   10</text>
+<rect x="184" y="248" width="138" height="50" rx="9" fill="#e4efff" stroke="none"/>
+<text x="253" y="279" font-size="16" fill="#175cc3" font-weight="600" text-anchor="middle">Table   100</text>
+<rect x="330" y="248" width="138" height="50" rx="9" fill="#dcf4f0" stroke="none"/>
+<text x="399" y="279" font-size="16" fill="#087973" font-weight="600" text-anchor="middle">Fault   10⁸</text>
+<rect x="476" y="248" width="138" height="50" rx="9" fill="#e4efff" stroke="none"/>
+<text x="545" y="279" font-size="16" fill="#175cc3" font-weight="600" text-anchor="middle">TLB   10</text>
+<rect x="622" y="248" width="138" height="50" rx="9" fill="#e4efff" stroke="none"/>
+<text x="691" y="279" font-size="16" fill="#175cc3" font-weight="600" text-anchor="middle">Memory   100</text>
+<text x="38" y="332" font-size="16" fill="#51657f" font-weight="500" text-anchor="start">Time in nanoseconds. Block widths indicate stages only.</text>
+</svg>

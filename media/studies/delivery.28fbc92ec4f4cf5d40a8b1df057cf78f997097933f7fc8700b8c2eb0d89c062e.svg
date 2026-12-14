@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Inter,Arial,sans-serif">
+<title>Nanshan  /  Daily delivery simulation over 365 days</title>
+<rect x="0" y="0" width="800" height="360" rx="0" fill="#f8fbff" stroke="none"/>
+<text x="36" y="45" font-size="22" fill="#162b49" font-weight="650" text-anchor="start">Nanshan  /  Daily delivery simulation over 365 days</text>
+<path d="M36 65L764 65" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="35" y="151" font-size="16" fill="#162b49" font-weight="600" text-anchor="start">Nearest neighbor</text>
+<text x="35" y="213" font-size="16" fill="#162b49" font-weight="600" text-anchor="start">MO greedy</text>
+<text x="35" y="275" font-size="16" fill="#162b49" font-weight="600" text-anchor="start">GA–PSO–SA</text>
+<text x="327" y="100" font-size="18" fill="#51657f" font-weight="600" text-anchor="middle">Total distance</text>
+<path d="M203 117L203 289" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="203" y="316" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">240</text>
+<path d="M327 117L327 289" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="327" y="316" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">320</text>
+<path d="M451 117L451 289" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="451" y="316" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">400</text>
+<path d="M243 151L303 151" fill="none" stroke="#51657f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M243 145L243 157" fill="none" stroke="#51657f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M303 145L303 157" fill="none" stroke="#51657f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="273" cy="151" r="6" fill="#51657f" stroke="none"/>
+<text x="273" y="138" font-size="16" fill="#51657f" font-weight="600" text-anchor="middle">285.32</text>
+<path d="M329 213L411 213" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329 207L329 219" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M411 207L411 219" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="370" cy="213" r="6" fill="#175cc3" stroke="none"/>
+<text x="370" y="200" font-size="16" fill="#175cc3" font-weight="600" text-anchor="middle">347.44</text>
+<path d="M321 275L417 275" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M321 269L321 281" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M417 269L417 281" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="369" cy="275" r="6" fill="#087973" stroke="none"/>
+<text x="369" y="262" font-size="16" fill="#087973" font-weight="600" text-anchor="middle">346.93</text>
+<text x="618" y="100" font-size="18" fill="#51657f" font-weight="600" text-anchor="middle">Weighted delay</text>
+<path d="M494 117L494 289" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="494" y="316" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">10</text>
+<path d="M618 117L618 289" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="618" y="316" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">25</text>
+<path d="M742 117L742 289" fill="none" stroke="#c9d8e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="742" y="316" font-size="15" fill="#51657f" font-weight="550" text-anchor="middle">40</text>
+<path d="M566 151L652 151" fill="none" stroke="#51657f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M566 145L566 157" fill="none" stroke="#51657f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M652 145L652 157" fill="none" stroke="#51657f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="609" cy="151" r="6" fill="#51657f" stroke="none"/>
+<text x="609" y="138" font-size="16" fill="#51657f" font-weight="600" text-anchor="middle">23.96</text>
+<path d="M581 213L699 213" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M581 207L581 219" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M699 207L699 219" fill="none" stroke="#175cc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="640" cy="213" r="6" fill="#175cc3" stroke="none"/>
+<text x="640" y="200" font-size="16" fill="#175cc3" font-weight="600" text-anchor="middle">27.70</text>
+<path d="M519 275L585 275" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M519 269L519 281" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M585 269L585 281" fill="none" stroke="#087973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="552" cy="275" r="6" fill="#087973" stroke="none"/>
+<text x="552" y="262" font-size="16" fill="#087973" font-weight="600" text-anchor="middle">16.97</text>
+</svg>
