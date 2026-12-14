@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 224" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".75">
+      <stop stop-color="#f4f5ff"/><stop offset=".65" stop-color="#e0e6ff"/><stop offset="1" stop-color="#e6f1ff"/>
+    </linearGradient>
+    <linearGradient id="pane" x2=".65" y2="1">
+      <stop stop-color="#f8fcff" stop-opacity=".93"/><stop offset=".4" stop-color="#b1c4ff" stop-opacity=".62"/>
+      <stop offset=".9" stop-color="#6882f0" stop-opacity=".54"/><stop offset="1" stop-color="#91bdfa" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".6" y2="1">
+      <stop stop-color="white"/><stop offset=".42" stop-color="#fff"/><stop offset="1" stop-color="#8082df"/>
+    </linearGradient>
+    <radialGradient id="scan" cx=".57" cy=".41" r=".56">
+      <stop stop-color="#233bb3"/><stop offset=".61" stop-color="#536ada"/><stop offset=".85" stop-color="#a2beff"/><stop offset="1" stop-color="#6b7dda"/>
+    </radialGradient>
+    <radialGradient id="shade">
+      <stop stop-color="#465bd9" stop-opacity=".32"/><stop offset="1" stop-color="#6678d8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="matrix(1 -.33 .65 .5 0 0)">
+      <path d="M0 18V0H18" stroke="#919fe6" stroke-width=".9" opacity=".28"/>
+    </pattern>
+    <path id="outline" d="M-1 -66 C-19 -72 -48 -55 -55 -28 C-62 -10 -61 10 -51 33 C-41 58 -29 69 0 68 C30 69 43 56 52 32 C60 6 62 -9 54 -31 C46 -53 22 -71 -1 -66Z"/>
+    <g id="half" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-3 -57 C-11 -63 -26 -51 -30 -46 Q-36 -48 -41 -39 Q-49 -33 -47 -25 Q-56 -16 -50 -8 Q-56 6 -50 13 Q-52 27 -42 31 Q-44 43 -31 47 Q-21 61 -10 56 Q-5 57 -3 48 L-4 22 Q-2 12 -5 2Z" fill="#a0cbff" stroke="#e8f6ff" stroke-width="2.4"/>
+      <path d="M-15 -55Q-11 -44 -23 -44 T-28 -33 Q-17 -35 -21 -25 T-10 -14 M-41 -39 Q-28 -41 -32 -27 T-21 -15 Q-14 -5 -30 -10 T-44 -7 M-49 -24 Q-48 -13 -36 -20 M-6 -40 Q-18 -40 -15 -30 M-8 7 Q-9 16 -18 17 T-31 26 T-42 31 M-11 26 Q-21 23 -25 36 T-37 40 M-18 55 Q-25 46 -16 43 T-8 35 M-50 13 Q-37 24 -35 6 T-50 -1 M-31 44Q-35 37 -27 31 M-43 19Q-43 5 -38 5" stroke="#455ed1" stroke-width="4"/>
+      <path d="M-6 -1 C-14 -10 -25 -1 -21 7 S-11 16 -10 27 Q-5 29 -6 16 L-2 8Z" fill="#2445b0" stroke="#e5f5ff" stroke-width="1.6"/>
+    </g>
+    <g id="brain">
+      <use xlink:href="#outline" fill="url(#scan)" stroke="white" stroke-width="2.8"/>
+      <use xlink:href="#half"/>
+      <use xlink:href="#half" transform="scale(-1 1)"/>
+      <path d="M0 -45V54" stroke="#d4edff" stroke-width=".9"/>
+    </g>
+    <g id="plane">
+      <rect x="-75" y="-80" width="150" height="160" rx="12" fill="url(#pane)" stroke="#7086e2" stroke-width="1.2"/>
+      <rect x="-73.5" y="-78.5" width="147" height="157" rx="11" stroke="url(#edge)" stroke-width="2"/>
+      <path d="M-64 -58V-69H-52 M52 -69H64V-58 M-64 58V69H-52 M52 69H64V58" stroke="#fff" stroke-width="2"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h480v224H0z"/>
+  <path fill="url(#grid)" d="M0 0h480v224H0z"/>
+  <ellipse cx="231" cy="192" rx="169" ry="26" fill="url(#shade)"/>
+  <g opacity=".44" stroke="#8a9adb" stroke-width="1.2" stroke-dasharray="4 5">
+    <path d="M42 125L443 42 M43 184L444 101 M132 194L359 148"/>
+  </g>
+    <g transform="translate(325 92) matrix(.72 .29 0 .82 0 0)">
+      <use xlink:href="#plane"/>
+        <g opacity=".65">
+          <use xlink:href="#outline" fill="url(#scan)" stroke="#e0e9ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.1)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.2)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.3)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.4)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.5)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.6)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.7)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.8)" stroke="#e6f6ff" stroke-width="2"/>
+          <use xlink:href="#brain" transform="scale(.8)" opacity=".48"/>
+        </g>
+    </g>
+    <g transform="translate(283 102) matrix(.72 .29 0 .82 0 0)">
+      <use xlink:href="#plane"/>
+        <g opacity=".48">
+          <use xlink:href="#outline" fill="url(#scan)" stroke="#e0e9ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.1)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.2)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.3)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.4)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.5)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.6)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.7)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.8)" stroke="#e6f6ff" stroke-width="2"/>
+          <use xlink:href="#brain" transform="scale(.8)" opacity=".48"/>
+        </g>
+    </g>
+    <g transform="translate(241 112) matrix(.72 .29 0 .82 0 0)">
+      <use xlink:href="#plane"/>
+        <g opacity=".48">
+          <use xlink:href="#outline" fill="url(#scan)" stroke="#e0e9ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.1)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.2)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.3)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.4)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.5)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.6)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.7)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.8)" stroke="#e6f6ff" stroke-width="2"/>
+          <use xlink:href="#brain" transform="scale(.8)" opacity=".48"/>
+        </g>
+    </g>
+    <g transform="translate(199 122) matrix(.72 .29 0 .82 0 0)">
+      <use xlink:href="#plane"/>
+        <g opacity=".48">
+          <use xlink:href="#outline" fill="url(#scan)" stroke="#e0e9ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.1)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.2)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.3)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.4)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.5)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.6)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.7)" stroke="#e6f6ff" stroke-width="2"/>
+            <use xlink:href="#outline" transform="scale(.8)" stroke="#e6f6ff" stroke-width="2"/>
+          <use xlink:href="#brain" transform="scale(.8)" opacity=".48"/>
+        </g>
+    </g>
+    <g transform="translate(157 132) matrix(.72 .29 0 .82 0 0)">
+      <use xlink:href="#plane"/>
+        <use xlink:href="#brain"/>
+    </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 224" fill="none">
+  <defs>
+    <linearGradient id="sky" x2=".9" y2="1">
+      <stop stop-color="#f4faff"/><stop offset="1" stop-color="#d7eaff"/>
+    </linearGradient>
+    <radialGradient id="orb" cx=".34" cy=".26" r=".79">
+      <stop stop-color="#dcf7ff"/><stop offset=".45" stop-color="#a2d7ff"/>
+      <stop offset=".8" stop-color="#69a2f1"/><stop offset=".96" stop-color="#4486e5"/>
+      <stop offset="1" stop-color="#cce9ff"/>
+    </radialGradient>
+    <radialGradient id="light">
+      <stop stop-color="white"/><stop offset="1" stop-color="#effcff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vessel" x2=".7" y2="1">
+      <stop stop-color="#2770cf"/><stop offset=".58" stop-color="#1157ca"/><stop offset="1" stop-color="#183b9b"/>
+    </linearGradient>
+    <linearGradient id="halo" x2=".45" y2=".9">
+      <stop stop-color="#4390e6" stop-opacity=".5"/><stop offset=".6" stop-color="#8ed3fa" stop-opacity="0"/><stop offset="1" stop-color="#408ae7" stop-opacity=".4"/>
+    </linearGradient>
+    <clipPath id="disc"><circle cx="240" cy="112" r="90"/></clipPath>
+    <pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#649fe7" opacity=".3"/></pattern>
+    <g id="tree" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M201 109 Q197 98 205 88 C210 81 212 73 221 70 S235 55 248 54 S270 58 291 64" stroke-width="3.4"/>
+      <path d="M201 110 C190 90 191 78 182 68 Q173 57 181 29 M201 110 C186 99 170 99 165 85 S151 60 132 59" stroke-width="2.8"/>
+      <path d="M205 89 C221 83 231 82 236 76 S257 67 268 71 S287 80 296 76 S320 66 340 89 M223 69 C235 68 238 63 256 63 S287 69 307 49 M246 54 Q249 44 261 39 T280 12 M206 87 C203 73 207 59 214 50 S217 33 216 13" stroke-width="1.65"/>
+      <path d="M291 64 C305 66 308 79 317 84 S330 85 344 96 M193 84 C194 71 193 65 189 51 S194 29 208 14 M200 108 C207 103 220 96 229 96 S247 93 253 88 Q262 82 276 86 M169 92 C165 103 145 97 130 89" stroke-width="1.8"/>
+      <path d="M178 59 Q169 58 166 45 M174 73 C186 79 178 87 185 95 M213 50 Q226 50 234 39 T251 16 M234 39 L235 22 M224 48 Q239 46 244 38 M226 66 C223 47 205 43 203 20 M265 37 Q284 42 288 26 M272 38 Q291 56 312 41 M292 50 Q304 48 316 55 M246 54 C260 47 275 49 283 53 M282 62 C292 56 298 58 316 63 M269 71 C279 68 291 70 311 91 S338 104 344 103 M306 87 Q302 94 318 104 M321 87 L341 86 M291 78 Q300 81 302 89 M265 71 C258 78 249 72 244 78 M250 74 Q244 80 232 86 T209 94 M233 78 C237 74 230 72 219 74 M209 86 Q215 78 222 80 M229 96 Q242 101 247 96 M214 100 Q223 102 227 106 M275 86 Q283 92 294 88 M267 85 Q272 96 284 97 T304 109 M290 97 L305 99 M165 82 Q165 70 156 66 M188 95 Q183 84 173 86 M182 68 Q190 68 189 63 M182 99 Q159 116 145 103 M198 93 Q202 86 199 76 T204 57 M153 93 Q157 93 160 84" stroke-width="1.05"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h480v224H0z"/>
+  <path fill="url(#grid)" d="M0 0h480v224H0z"/>
+  <ellipse cx="246" cy="200" rx="97" ry="19" fill="url(#light)" opacity=".85"/>
+  <g transform="rotate(-25 240 112)" stroke="url(#halo)">
+    <ellipse cx="240" cy="112" rx="121" ry="83"/><ellipse cx="240" cy="112" rx="129" ry="85"/><ellipse cx="240" cy="112" rx="137" ry="87"/><ellipse cx="240" cy="112" rx="145" ry="89"/><ellipse cx="240" cy="112" rx="153" ry="91"/><ellipse cx="240" cy="112" rx="161" ry="93"/><ellipse cx="240" cy="112" rx="169" ry="95"/><ellipse cx="240" cy="112" rx="177" ry="97"/><ellipse cx="240" cy="112" rx="185" ry="99"/><ellipse cx="240" cy="112" rx="193" ry="101"/><ellipse cx="240" cy="112" rx="201" ry="103"/><ellipse cx="240" cy="112" rx="209" ry="105"/><ellipse cx="240" cy="112" rx="217" ry="107"/>
+  </g>
+  <circle cx="240" cy="112" r="102" stroke="#6198db" stroke-dasharray="1 4" stroke-width="1.5"/>
+  <circle cx="240" cy="112" r="94" stroke="white" stroke-width="2" opacity=".95"/>
+  <circle cx="240" cy="112" r="90" fill="url(#orb)"/>
+  <g clip-path="url(#disc)">
+    <g transform="rotate(-18 240 112)" stroke="white" opacity=".34" stroke-width=".7">
+      <ellipse cx="240" cy="112" rx="10" ry="90"/><ellipse cx="240" cy="112" rx="90" ry="10"/><ellipse cx="240" cy="112" rx="20" ry="90"/><ellipse cx="240" cy="112" rx="90" ry="20"/><ellipse cx="240" cy="112" rx="30" ry="90"/><ellipse cx="240" cy="112" rx="90" ry="30"/><ellipse cx="240" cy="112" rx="40" ry="90"/><ellipse cx="240" cy="112" rx="90" ry="40"/><ellipse cx="240" cy="112" rx="50" ry="90"/><ellipse cx="240" cy="112" rx="90" ry="50"/><ellipse cx="240" cy="112" rx="60" ry="90"/><ellipse cx="240" cy="112" rx="90" ry="60"/><ellipse cx="240" cy="112" rx="70" ry="90"/><ellipse cx="240" cy="112" rx="90" ry="70"/><ellipse cx="240" cy="112" rx="80" ry="90"/><ellipse cx="240" cy="112" rx="90" ry="80"/>
+    </g>
+    <g transform="rotate(8 240 112)">
+      <ellipse cx="201" cy="109" rx="32" ry="41" fill="url(#light)"/>
+      <ellipse cx="201" cy="109" rx="10" ry="14" fill="#f4fcff" stroke="#9accfc" stroke-width="2"/>
+      <g stroke="white" opacity=".92" transform="translate(-2 -1)"><use xlink:href="#tree"/><use xlink:href="#tree" transform="translate(29 224) scale(.85 -1.04)"/></g>
+      <g stroke="url(#vessel)"><use xlink:href="#tree"/><use xlink:href="#tree" transform="translate(29 224) scale(.85 -1.04)"/></g>
+      <g stroke="#f6fcff" stroke-width="1.45">
+        <path d="M198 109 Q211 138 235 142 T287 165 T336 164 M197 108 Q184 139 171 144 T152 161 M216 133 Q225 149 242 153 T263 176 T294 191 M251 156 Q274 163 282 176 T310 188 M185 130 C189 160 171 153 165 177"/>
+      </g>
+    </g>
+    <ellipse cx="204" cy="50" rx="74" ry="28" fill="url(#light)" opacity=".72" transform="rotate(-27 204 50)"/>
+    <path d="M160 85 A85 85 0 0 1 238 27" stroke="white" stroke-width="2" opacity=".8"/>
+  </g>
+</svg>
